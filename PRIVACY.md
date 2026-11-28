@@ -1,6 +1,6 @@
 # artbip privacy policy
 
-**Last updated:** 21 November 2026. Applies from artbip 0.1.0.
+**Last updated:** 28 November 2026. Applies from artbip 0.1.0.
 
 artbip is an app for Mac, iPhone and iPad made by Alexander McGinn. It is
 free to download. The App Store versions offer an optional subscription,
@@ -159,6 +159,12 @@ your iCloud account; the developer can't see them. Without iCloud, nothing syncs
 everything else works.
 
 **Subscription.** See [Subscription](#subscription) above.
+
+**Feedback.** Request a Feature, Browse Open Requests and Report a Problem open a
+GitHub page in your browser, pre-filled as on the Mac (with your iOS version in
+place of macOS). Email artbip opens a draft in your mail app addressed to
+contact@artbip.app, with your artbip and iOS versions filled in. Nothing is sent
+unless you submit the form or send the email yourself.
 
 **Photos.** If you save a wallpaper to Photos, artbip asks for access to your photo
 library to keep its wallpapers in its own "artbip" album. It doesn't read or send
