@@ -133,6 +133,22 @@ public enum Compositor {
     /// returns the art with it made transparent, or nil when there is no such
     /// ground (or it covers too little or too much to be a ground).
     public static func cutOutGround(_ img: CGImage) -> CGImage? {
+        guard let softMask = groundMask(img),
+              let out = CGContext(data: nil, width: img.width, height: img.height, bitsPerComponent: 8,
+                                  bytesPerRow: 0, space: srgb,
+                                  bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
+        else { return nil }
+        let full = CGRect(x: 0, y: 0, width: img.width, height: img.height)
+        out.clip(to: full, mask: softMask)
+        out.draw(img, in: full)
+        return out.makeImage()
+    }
+
+    /// The keep-mask behind `cutOutGround` (white = painting, black =
+    /// ground), at most 480 px on its long side, to be stretched over the
+    /// image; nil when there is no ground. Lets a crop cut the same ground
+    /// without cutting the whole full-size image first.
+    public static func groundMask(_ img: CGImage) -> CGImage? {
         let scale = min(1, 480 / Double(max(img.width, img.height)))
         let w = max(1, Int(Double(img.width) * scale)), h = max(1, Int(Double(img.height) * scale))
         var px = [UInt8](repeating: 0, count: w * h * 4)
@@ -202,15 +218,7 @@ public enum Compositor {
         guard let maskImage else { return nil }
         let soft = CIImage(cgImage: maskImage).clampedToExtent().applyingGaussianBlur(sigma: 0.6)
             .cropped(to: CGRect(x: 0, y: 0, width: w, height: h))
-        guard let softMask = ciContext.createCGImage(soft, from: soft.extent, format: .L8, colorSpace: gray),
-              let out = CGContext(data: nil, width: img.width, height: img.height, bitsPerComponent: 8,
-                                  bytesPerRow: 0, space: srgb,
-                                  bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
-        else { return nil }
-        let full = CGRect(x: 0, y: 0, width: img.width, height: img.height)
-        out.clip(to: full, mask: softMask)
-        out.draw(img, in: full)
-        return out.makeImage()
+        return ciContext.createCGImage(soft, from: soft.extent, format: .L8, colorSpace: gray)
     }
 
     /// A real ground is a smooth profile in from each edge (an arch corner, a
