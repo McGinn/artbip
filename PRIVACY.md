@@ -160,11 +160,16 @@ everything else works.
 
 **Subscription.** See [Subscription](#subscription) above.
 
-**Feedback.** Request a Feature, Browse Open Requests and Report a Problem open a
-GitHub page in your browser, pre-filled as on the Mac (with your iOS version in
-place of macOS). Email artbip opens a draft in your mail app addressed to
-contact@artbip.app, with your artbip and iOS versions filled in. Nothing is sent
-unless you submit the form or send the email yourself.
+**Feedback.** Request a Feature and Report a Problem write an email to
+contact@artbip.app, in Mail or your usual mail app, with your artbip version,
+device type and iOS version filled in; a report about a painting adds the
+painting's title, artist, museum and artbip id. Nothing is sent unless you send
+the email yourself. See Others' Requests opens the public GitHub issues page in
+your browser.
+
+**Rotation log.** Test builds (TestFlight) keep a short list of which painting
+was shown when, on your device only, to help trace bugs. The App Store version
+doesn't show it, and it never leaves your device unless you copy it.
 
 **Photos.** If you save a wallpaper to Photos, artbip asks for access to your photo
 library to keep its wallpapers in its own "artbip" album. It doesn't read or send
