@@ -15,8 +15,16 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/hero.jpg" alt="Bruegel's The Hunters in the Snow as a desktop wallpaper, framed on a blurred copy of itself, with a small wall label giving the title, artist and date">
+  <img src="assets/readme/hero.jpg" alt="Turner's The Fighting Temeraire as a desktop wallpaper, framed on a blurred copy of itself, with a small wall label giving the title, artist and date">
 </p>
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/readme/wall-starry-night.jpg" alt="Van Gogh's The Starry Night as a wallpaper"></td>
+    <td width="33%"><img src="assets/readme/wall-klimt.jpg" alt="Klimt's tall portrait Adele Bloch-Bauer II, shown whole on a wide screen with a blurred backdrop"></td>
+    <td width="33%"><img src="assets/readme/wall-aurora.jpg" alt="Frederic Edwin Church's Aurora Borealis as a wallpaper"></td>
+  </tr>
+</table>
 
 artbip is a menu-bar app that sets a painting as your desktop wallpaper and
 changes it on a schedule you choose. The collection runs from a Roman wall
@@ -26,7 +34,7 @@ fitted whole to your screen, with an optional wall label in the corner.
 
 There is no account, no subscription and no analytics.
 
-**[Download the latest release](https://github.com/McGinn/artbip/releases/latest)** · macOS 15 Sequoia or later
+**[Download the latest release](https://github.com/McGinn/artbip/releases/latest)** · macOS 15 Sequoia or later · [artbip.app](https://artbip.app)
 
 Also on the **[Mac App Store](https://apps.apple.com/app/id6828039900)**.
 
@@ -65,7 +73,7 @@ Also on the **[Mac App Store](https://apps.apple.com/app/id6828039900)**.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/readme/menubar.png" alt="The artbip menu: Next Artwork, Pause Rotation, Restore Original Wallpaper, Favourite, Never Show Again, About This Artwork, View at Kunsthistorisches Museum, Report a Problem">
+      <img src="assets/readme/menubar.png" alt="The artbip menu: Next Artwork, Pause Rotation, Restore Original Wallpaper, Favourite, Never Show Again, About This Artwork, View at National Gallery, Report a Problem">
     </td>
     <td width="50%" valign="top">
       <p><b>Everything day to day is in the menu bar:</b> next, pause,
@@ -90,7 +98,7 @@ Also on the **[Mac App Store](https://apps.apple.com/app/id6828039900)**.
       on the painting, what to look for and, often, the artist.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/readme/info-panel.png" alt="The About This Artwork panel for Caspar David Friedrich's Wanderer above the Sea of Fog, with a description, notes and a Look for list">
+      <img src="assets/readme/info-panel.png" alt="The About This Artwork panel for Turner's The Fighting Temeraire, with a description, notes and a Look for list">
     </td>
   </tr>
 </table>
@@ -106,8 +114,9 @@ Also on the **[Mac App Store](https://apps.apple.com/app/id6828039900)**.
    in the menu. It is off until you choose it.
 
 You can also get artbip from the
-[Mac App Store](https://apps.apple.com/app/id6828039900). It is the same free
-app, updated by the App Store. It runs in Apple's app sandbox, so it has no
+[Mac App Store](https://apps.apple.com/app/id6828039900), updated by the App
+Store. That version starts with 100 free works and offers an optional
+subscription for the rest. It runs in Apple's app sandbox, so it has no
 `artbip` command-line tool and no built-in update check.
 
 artbip needs **macOS 15 Sequoia or later**. Releases are signed with a
