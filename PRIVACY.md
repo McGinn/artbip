@@ -1,6 +1,6 @@
 # artbip privacy policy
 
-**Last updated:** 28 November 2026. Applies from artbip 0.1.0.
+**Last updated:** 4 December 2026. Applies from artbip 0.1.0.
 
 artbip is an app for Mac, iPhone and iPad made by Alexander McGinn. It is
 free to download. The App Store versions offer an optional subscription,
@@ -164,8 +164,7 @@ everything else works.
 contact@artbip.app, in Mail or your usual mail app, with your artbip version,
 device type and iOS version filled in; a report about a painting adds the
 painting's title, artist, museum and artbip id. Nothing is sent unless you send
-the email yourself. See Others' Requests opens the public GitHub issues page in
-your browser.
+the email yourself.
 
 **Rotation log.** Test builds (TestFlight) keep a short list of which painting
 was shown when, on your device only, to help trace bugs. The App Store version
