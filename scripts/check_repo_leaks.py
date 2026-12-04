@@ -12,6 +12,8 @@ Checks every file git tracks (staged state, so it also catches a bad `git add`):
   * no editorial bookkeeping in shipped data: published records carry no
     drafting-process fields, and no field holds long verbatim source text
     (evidence, basis or quote fields belong in the private ledgers);
+  * full notes only for the approved works in scripts/public_notes.txt, and
+    only in data/education/starter.json (notes are proprietary);
   * none of the paid-content code removed before the first public release
     (store, purchase and entitlement code, the pack service and catalogue,
     StoreKit configuration) has come back. It lives in the private
@@ -60,6 +62,35 @@ def tracked():
     return [ROOT / p for p in out.decode().split('\0') if p]
 
 
+PUBLIC_NOTES = 'data/education/starter.json'
+NOTE_KEYS = {'context', 'details'}
+
+
+def approved_notes():
+    lines = (ROOT / 'scripts' / 'public_notes.txt').read_text().splitlines()
+    return {l.strip() for l in lines if l.strip() and not l.startswith('#')}
+
+
+def notes_problems(rel, value):
+    """Full notes for works outside the approved list, or anywhere but the starter file."""
+    entries = value.get('info', {}).get('entries') if isinstance(value, dict) else None
+    if rel.as_posix() == PUBLIC_NOTES:
+        extra = sorted(set(entries or {}) - approved_notes())
+        if extra:
+            yield f'{rel}: notes for {len(extra)} works not in scripts/public_notes.txt (e.g. {extra[0]})'
+        return
+    if isinstance(value, dict) and value.get('format') == 'artbip-notes':
+        yield f'{rel}: a notes file outside {PUBLIC_NOTES}'
+    def walk(v):
+        if isinstance(v, dict):
+            if NOTE_KEYS <= set(v) and any(isinstance(v[k], list) and v[k] for k in NOTE_KEYS):
+                return True
+            return any(walk(x) for x in v.values())
+        return isinstance(v, list) and any(walk(x) for x in v)
+    if walk(value):
+        yield f'{rel}: holds context/details notes'
+
+
 def json_problems(rel, value, path=''):
     if isinstance(value, dict):
         for k, v in value.items():
@@ -95,7 +126,9 @@ def main():
             if re.search(pat, data):
                 problems.append(f'{rel}: matches secret pattern {pat.decode()}')
         if rel.parts[0] == 'data' and f.suffix == '.json':
-            problems.extend(json_problems(rel, json.loads(data)))
+            value = json.loads(data)
+            problems.extend(json_problems(rel, value))
+            problems.extend(notes_problems(rel, value))
     if problems:
         print('\n'.join(problems), file=sys.stderr)
         sys.exit(1)
