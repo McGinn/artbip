@@ -1021,9 +1021,12 @@
   },
   "met-436576": {
     "tags": [
+      "nsfw",
+      "nude",
       "religious"
     ],
-    "movement": "Mannerism"
+    "movement": "Mannerism",
+    "caption": "A huge figure in a pale blue robe fills the left edge, face tipped back and both arms flung up into a dark, cloudy sky. Beside him seven naked figures stand, kneel and reach upwards in front of great sheets of yellow and green cloth. Small children fly overhead, one tangled in a white cloth."
   },
   "met-436616": {
     "tags": [
@@ -1274,8 +1277,11 @@
   },
   "met-437536": {
     "tags": [
-      "animals"
-    ]
+      "animals",
+      "hunting"
+    ],
+    "caption": "Wolves and foxes are cornered at the end of a hunt. At left a man in red thrusts two spears at a wolf that bites one blade, while hounds grapple with another wolf and a man blows a horn. At right a rider in green on a dapple-grey horse sits beside a lady with a hook-beaked bird at her shoulder, and a fox snaps up from under the horse's hoof.",
+    "year": 1616
   },
   "met-437549": {
     "tags": [
@@ -1576,8 +1582,11 @@
   },
   "met-747607": {
     "tags": [
-      "portrait"
-    ]
+      "figure",
+      "music"
+    ],
+    "caption": "A woman with dark red curls and drop earrings plays a guitar, her eyes glancing sideways. Light from the left falls on her face, bare shoulder and chest. An olive-gold satin wrap slips from her shoulder, and red drapery covers her lap against a dark background.",
+    "year": 1618
   },
   "met-78193": {
     "tags": [
@@ -1759,9 +1768,13 @@
   },
   "nga-33253": {
     "tags": [
-      "mythological"
+      "cityscape",
+      "mythological",
+      "nsfw",
+      "nude"
     ],
-    "movement": "Mannerism"
+    "movement": "Mannerism",
+    "caption": "Naked figures struggle with snakes on rocky ground under a stormy sky. At left a standing man grips a snake bent into a loop; in the centre an old bearded man and a younger one lie side by side. Behind them a small pale horse stands below a city on a hill. At right stand two more nudes, with a third head between them."
   },
   "nga-35080": {
     "tags": [
@@ -1891,8 +1904,11 @@
   "nga-46434": {
     "tags": [
       "figure",
-      "music"
-    ]
+      "music",
+      "still-life"
+    ],
+    "caption": "A young woman in a gold dress and white blouse sits on red drapery, seen from behind, her head bent close to a lute as her raised hand holds its neck. On the table beside her lie a violin, wind instruments and sheets of music, while a slanting band of light crosses the dark wall above.",
+    "movement": "Caravaggisti"
   },
   "nga-46437": {
     "tags": [
@@ -1958,8 +1974,10 @@
   },
   "nga-50298": {
     "tags": [
+      "animals",
       "religious"
-    ]
+    ],
+    "caption": "A nearly naked man sits in a rocky den, a white cloth across his lap and a red cloak behind him. His hands are clasped and his eyes are turned upward. Lions with and without manes crowd around him, bones and a skull lie on the ground in front, and a gap in the rock above shows sky."
   },
   "nga-50299": {
     "tags": [
@@ -2262,9 +2280,11 @@
   "rijks-200108163": {
     "tags": [
       "everyday-life",
-      "landscape"
+      "landscape",
+      "sport"
     ],
-    "caption": "Crowds of skaters, walkers and a horse-drawn red sledge fill a frozen waterway that runs between snowy houses and bare trees into a misty distance. A church with a blue-grey roof and tower stands at the left, and in the left foreground a dog and crows pick at a dead horse."
+    "caption": "Crowds of skaters, walkers and a horse-drawn red sledge fill a frozen waterway that runs between snowy houses and bare trees into a misty distance. A church with a blue-green roof and a tower stands at the left, and in the left foreground a dog and crows pick at a dead horse.",
+    "title": "Winter Landscape with Ice Skaters"
   },
   "rijks-200108165": {
     "tags": [
@@ -3215,18 +3235,22 @@
     "tags": [
       "religious"
     ],
-    "caption": "Two large gravediggers bend over Lucy’s body, with mourners gathered behind them and a bishop at the right. A towering brown wall and a dark arched recess occupy much of the space above the burial.",
+    "caption": "Saint Lucy's body lies on the ground near the bottom of the canvas, between two big gravediggers bent over their work. Behind her a young man in red stands among a cluster of mourners, and at the right are a bishop in a white mitre and a man in armour. A bare wall with a dark arch fills the upper half.",
     "dateDisplay": "1608",
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "collection": "Basilica of Santa Lucia al Sepolcro, Syracuse",
+    "collectionURL": "https://www.interno.gov.it/it/notizie/caravaggio-mart-rovereto-mostra-seppellimento-santa-lucia"
   },
   "wikidata-Q1132486": {
     "tags": [
       "religious",
       "self-portrait"
     ],
-    "caption": "Ursula lowers her head towards the arrow in her chest, her hands gathered around the wound. The bowman faces her from the left, while witnesses emerge from the dark background.",
+    "caption": "Light from the left picks five figures out of a black background. On the left a man in armour and a red cloak holds a bow. On the right a young woman in a red cloak looks down at an arrow in her chest, both hands at the wound. Behind her are an older man in a headcloth, a man with his face turned up, and a soldier in a helmet.",
     "dateDisplay": "1610",
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "collection": "Gallerie d'Italia, Naples",
+    "collectionURL": "https://gallerieditalia.com/en/online-museums/masterpieces/martyrdom-of-saint-ursula-caravaggio/"
   },
   "wikidata-Q1132723": {
     "tags": [
@@ -5727,10 +5751,9 @@
     "tags": [
       "animals",
       "mythological",
-      "nsfw",
-      "nude"
+      "nsfw"
     ],
-    "caption": "Prometheus lies twisted across rocks, his raised legs and chained wrist pulling in opposite directions. An eagle spreads its wings above him, pressing a talon against his face and tearing at his side; white and blue cloth gathers beneath his bare body.",
+    "caption": "Prometheus sprawls head-down across rocks, his bent legs raised toward the top left and one wrist chained at lower right. A huge eagle with outspread wings clamps one foot on his face and tears a bleeding strip from his side with its beak. White and deep blue cloth lies beneath his hips.",
     "dateDisplay": "Begun c. 1611–1612, completed by 1618",
     "year": 1611,
     "collectionURL": "https://www.philamuseum.org/objects/104468",
@@ -5871,10 +5894,9 @@
     "tags": [
       "animals",
       "mythological",
-      "nsfw",
-      "nude"
+      "nsfw"
     ],
-    "caption": "Juno, crowned and dressed in red, reaches toward a peacock’s spread tail as an attendant holds Argus’s severed head. His headless body stretches across the foreground beside the gilded chariot; children gather among the birds at the left, and a rainbow arcs through the cloudy sky.",
+    "caption": "A crowned woman in a red dress holds out an open hand with small eyes resting on her fingers. Beside her, a woman in blue grips a bearded severed head in a bloodstained cloth. A headless nude body sprawls across the foreground by a carved gold wheel. At left, three small children play around a peacock with its tail fanned out, a second peacock stands in front, and a rainbow arcs through the clouds above.",
     "dateDisplay": "c. 1610",
     "year": 1610,
     "collectionURL": "https://www.wallraf.museum/en/collections/baroque/masterpieces/peter-paul-rubens-juno-and-argus-c-1610/the-highlight/"
@@ -7000,7 +7022,10 @@
     "tags": [
       "still-life"
     ],
-    "caption": "A stack of cheeses and curls of butter rises above pretzels, dried fruit and almonds. Beside them, a lidded Venetian glass and a brown jug catch the light, while the blue-and-white dish brings a cool accent to Peeters's warm palette."
+    "caption": "Three cheeses are stacked on a pewter plate, with a smaller plate of butter curls balanced on top. At the front of the table lie two pretzels, a few almonds and a knife with an ornate silver handle, beside a blue-and-white dish of dried figs, almonds and raisins. Behind them stand a brown stoneware jug with a metal lid, a tall lidded glass banded in gold, and a bread roll.",
+    "dateDisplay": "c. 1615",
+    "collection": "Mauritshuis, The Hague",
+    "collectionURL": "https://artsandculture.google.com/asset/still-life-with-cheeses-almonds-and-pretzels-peeters-clara/XwHCwXIzJKP_nw"
   },
   "wikidata-Q19361572": {
     "tags": [
@@ -8570,9 +8595,10 @@
   },
   "wikidata-Q2270778": {
     "tags": [
+      "narrative",
       "religious"
     ],
-    "caption": "Peter holds both hands against his chest as a helmeted soldier and a woman point toward him. Light catches their faces and hands against a dark background, bringing the three closely grouped figures into sharp focus.",
+    "caption": "Three half-length figures crowd together in a dim room. At left a soldier in an ornate helmet turns toward a young woman in a pale headscarf. At right an old bearded man draws both hands back to his chest as two pointing fingers reach toward him. Behind them a fire throws sparks.",
     "dateDisplay": "1610",
     "year": 1610,
     "collectionURL": "https://www.metmuseum.org/art/collection/search/437986",
@@ -8741,10 +8767,9 @@
   },
   "wikidata-Q2277635": {
     "tags": [
-      "nude",
       "religious"
     ],
-    "caption": "Christ extends an arm toward Lazarus, whose pale body is supported above a hanging burial cloth. One of Lazarus’s hands rises while the other hangs down, and surrounding figures lean toward him or look toward Christ. A vast dark wall fills the space above them; bones and a skull lie below.",
+    "caption": "Christ, a red sleeve over a dark green mantle, stretches out an arm and points across a crowd toward Lazarus. A man holds up Lazarus's lit, almost naked body above a white cloth; one of Lazarus's arms is raised with the palm open, the other hangs toward a skull and bones on the floor. Two women bend over his head. A tall, dark wall fills the space above.",
     "dateDisplay": "1608–1609",
     "year": 1608,
     "collectionURL": "https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/beniinamovibili/MeLazzaro.html",
@@ -8911,11 +8936,12 @@
       "nsfw",
       "religious"
     ],
-    "caption": "The executioner holds John the Baptist’s severed head by the hair above a platter supported by Salome. She looks aside at left, while an older woman bows her head behind her. Light catches the faces, the executioner’s bare shoulder and Salome’s white drapery against the dark background.",
+    "caption": "A man with one shoulder and arm bare holds John the Baptist's severed head by the hair, its face resting on a metal platter. Salome holds the platter's rim with a white cloth but turns her face away, eyes sliding sideways. Behind her an old woman in a white headcloth looks down, her hands drawn up under her chin. At right the man's other hand grips a sword hilt. The background is dark.",
     "dateDisplay": "c. 1609–1610",
     "year": 1609,
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-salome-receives-the-head-of-john-the-baptist",
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "title": "Salome receives the Head of John the Baptist"
   },
   "wikidata-Q2318957": {
     "tags": [
@@ -8976,7 +9002,7 @@
       "interior",
       "religious"
     ],
-    "caption": "Mary reclines on straw at lower left, holding the infant against her red robe. Four men lean toward them from the right, one clasping his hands and another gripping a staff. A donkey stands in shadow behind Mary, while wooden beams, scattered straw and a bundle of belongings fill the dark shelter.",
+    "caption": "Mary half-lies on the straw at lower left, propped against a wooden ledge, holding the infant to her face in her red-sleeved arms. Four men lean toward them from the right: one in a red cloak reaches out an open hand, and the farthest grips a staff. A donkey's head looms out of the dark behind her, under the beams of a bare shelter. A white cloth, a loaf and tools lie in the left foreground.",
     "dateDisplay": "1609",
     "year": 1609,
     "collectionURL": "https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/beniinamovibili/MeCaravaggio.html",
@@ -9236,10 +9262,13 @@
   },
   "wikidata-Q2381716": {
     "tags": [
+      "landscape",
+      "night",
       "religious"
     ],
-    "caption": "The Holy Family travels through the dark beside a still body of water, where the moon has a bright reflection. A fire glows among people and animals farther left, and a band of tiny stars arches above the trees: Elsheimer makes the night itself the setting's great presence.",
-    "movement": "Baroque"
+    "caption": "Under a starry night sky, a woman holding a child rides a donkey at the edge of a dark wood, while a man in red walks beside them with a burning torch. Far left, figures crouch and stand at a blazing fire near cattle and sheep. On the right the moon shines out of the clouds and again in a still lake, and a broad band of tiny stars crosses the sky.",
+    "movement": "Baroque",
+    "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/7yxYYEbxYm"
   },
   "wikidata-Q2388965": {
     "tags": [
@@ -9591,7 +9620,7 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Cupid sleeps on his side, his head at the right and bent legs extending left. Light picks out his face, rounded torso and limbs against a dark background. One hand rests above his body, while the other lies near an arrow; a feathered wing spreads beneath his arm.",
+    "caption": "A plump, naked young Cupid sleeps on his back over a dark feathered wing, head tipped back at the right, eyes shut and mouth open. One hand rests on his chest; the other lies on an arrow beside what looks like a bow, with a loose string. Light falls on his body against a black background, and a pale curved feather shows above his head.",
     "dateDisplay": "1608",
     "year": 1608,
     "collectionURL": "https://www.uffizi.it/en/pitti-palace/palatine-gallery",
@@ -11053,7 +11082,7 @@
     "year": 1610,
     "collection": "Kimbell Art Museum, Fort Worth",
     "collectionURL": "https://kimbellart.org/collection/ap-197705",
-    "caption": "Pisa’s pale face and hands emerge above a dark, fur-trimmed robe, with both hands resting on an open book laid across a blue-green tablecloth."
+    "caption": "An old man with short grey hair, a white beard and a pale, thin face is shown half-length in a black robe with a broad brown fur collar. Both his hands rest on a large open book on a table covered with dark blue-green cloth, and a pinkish-red ribbon marker hangs over the page edges."
   },
   "wikidata-Q2842584": {
     "tags": [
@@ -11231,20 +11260,25 @@
   },
   "wikidata-Q28796715": {
     "tags": [
-      "nude",
+      "figure",
       "religious"
     ],
     "dateDisplay": "1615–1616",
     "year": 1615,
     "collection": "Capitoline Museums, Rome",
-    "collectionURL": "https://museicapitolini.org/it/opera/san-sebastiano?tema=1",
-    "caption": "Sebastian raises his bound wrists against a dark tree and looks upward, his pale torso pierced by arrows above a white waistcloth, with small figures in the distant landscape."
+    "collectionURL": "https://museicapitolini.org/it/opera/san-sebastiano",
+    "caption": "Sebastian, his crossed wrists tied above his head against a dark tree trunk, looks upward. Three arrows pierce his bare torso, and a white cloth is knotted at his hips. Small figures move through the distant landscape at right."
   },
   "wikidata-Q28803764": {
     "tags": [
+      "figure",
       "religious"
     ],
-    "caption": "Sebastian looks upwards with his wrists bound above his head and arrows piercing his sides. His pale torso stands out against the dark tree and blue-grey sky, while a white cloth twists into a knot at his waist."
+    "caption": "A young man, bare to the hips, stands before a dark tree trunk, his crossed wrists tied with cord above his head. He gazes upwards. Two arrows are lodged in his chest, a few drops of red at each wound, and a white cloth is knotted round his hips. Behind him lie a deep blue sky, broken trees and, far off on the right, two tiny figures, one walking away.",
+    "dateDisplay": "c. 1615–1616",
+    "year": 1615,
+    "collection": "Musei di Strada Nuova – Palazzo Rosso, Genoa",
+    "collectionURL": "https://www.museidigenova.it/en/san-sebastiano"
   },
   "wikidata-Q2883671": {
     "tags": [
@@ -11304,11 +11338,15 @@
   },
   "wikidata-Q2894005": {
     "tags": [
-      "historical",
+      "animals",
+      "group-portrait",
       "portrait",
       "self-portrait"
     ],
-    "caption": "Rubens stands at the left beside three scholars gathered around a table of books. A red curtain hangs above them, and a stone bust occupies a niche at the right; hands, open pages and turned heads give the group the feeling of a conversation paused."
+    "caption": "Four bearded men in dark clothes gather at a table covered with a red patterned carpet and piled with books. The man at the left stands back beneath a red curtain; another holds a pen, and a man in a spotted fur collar points into an open book. A bust sits in a niche above, beside a vase of tulips, and a dog looks up from the corner.",
+    "dateDisplay": "c. 1611–12",
+    "year": 1611,
+    "collectionURL": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16212526"
   },
   "wikidata-Q2898121": {
     "tags": [
@@ -11356,8 +11394,8 @@
     "dateDisplay": "c. 1615–1617",
     "year": 1615,
     "collection": "Gallerie degli Uffizi, Florence",
-    "collectionURL": "https://www.nationalgallery.org.uk/paintings/catalogues/national-gallery-2024/self-portrait-as-saint-catherine-of-alexandria",
-    "caption": "Saint Catherine looks upwards beneath a jeweled crown, holding a palm frond against her chest with her other arm extended over a spiked wheel.",
+    "collectionURL": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16218719",
+    "caption": "A woman in a red dress and a jewelled gold crown, seen half-length against a dark background, turns her eyes upward. One hand holds a long palm frond to her chest. Her outstretched arm ends in a hand resting on a wheel with a wooden rim and iron bands; the left edge of the picture cuts the wheel off.",
     "artistDeathYear": 1654
   },
   "wikidata-Q29018074": {
@@ -13931,8 +13969,10 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Danaë reclines with one arm behind her head and the other hand closed near her thigh as gold falls over the bed. Behind her, a servant lifts a fold of blue cloth to catch the shower, turning her back on the pale figure stretched across the dark red bedding.",
-    "artistDeathYear": 1654
+    "caption": "A naked woman with long red-gold hair lies back on white pillows and a dark red cover, one arm bent over her head, eyes closed. Gold coins fall through the dark air onto her body; her other hand is clenched on her thigh. Behind the bed a figure with a white cloth over the head, back to us, holds out a fold of blue cloth in the path of the coins.",
+    "artistDeathYear": 1654,
+    "dateDisplay": "c. 1612",
+    "collectionURL": "https://www.slam.org/collection/objects/15612/"
   },
   "wikidata-Q37027299": {
     "tags": [
@@ -15384,7 +15424,10 @@
     "tags": [
       "religious"
     ],
-    "caption": "Christ emerges from the tomb with a white banner as the guards recoil below him. John the Baptist and Saint Martina occupy the side panels, their still poses framing the sudden movement at the centre."
+    "caption": "Three panels. In the centre Christ stands nearly nude, a white cloth around him, a palm in one hand and a tall staff with a red banner in the other, rays of light around his head. Soldiers crowd the lower left, some staring up, one pressing a hand to his brow. John the Baptist stands on the left wing with a sword on the ground by his feet; Saint Martina, on the right, holds a palm.",
+    "dateDisplay": "1611–1612",
+    "year": 1611,
+    "collectionURL": "https://artinflanders.be/en/artwork/epitaaftriptiek-van-jan-moretus-en-martina-plantin-0"
   },
   "wikidata-Q3933578": {
     "tags": [
@@ -18209,7 +18252,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "Saint Ildefonsus stands in gold-brocade vestments, a white pallium marked with black crosses and a tall gold mitre, looking down at an open book. In his white-gloved right hand he holds a gold crozier hung with a green cloth, and grey-blue clouds fill the sky behind him."
+    "caption": "Ildefonso stands in gold-brocade vestments under a tall gold mitre, his eyes lowered to an open book in his gloved left hand. A white band marked with black crosses lies over his shoulders. His other gloved hand grips a gold crozier hung with a green cloth, and white cloud streaks a blue sky behind him."
   },
   "wikidata-Q6119715": {
     "tags": [
@@ -18253,9 +18296,14 @@
   },
   "wikidata-Q6163991": {
     "tags": [
-      "cityscape"
+      "allegorical",
+      "cityscape",
+      "religious"
     ],
-    "caption": "A young man presents a detailed plan beside the panoramic view of Toledo. Above the city, a heavenly group hovers in the clouds; the map and the shifting painted streets offer two very different ways to look at the same place."
+    "caption": "Toledo spreads across its hill under a cloudy blue sky. In front of the city a single building rests on a cloud, a gold-toned nude figure sits against a heap of fruit at lower left, and a young man in a green doublet holds out a large pale sheet at right. Above, a group of winged figures and a woman in blue and pink float in the clouds.",
+    "dateDisplay": "1610–1614",
+    "collection": "Museo del Greco, Toledo",
+    "collectionURL": "https://www.cultura.gob.es/mgreco/la-coleccion/colecciones/seleccion-de-piezas/pintura/vista-plano.html"
   },
   "wikidata-Q617629": {
     "tags": [
@@ -18789,8 +18837,11 @@
     "tags": [
       "religious"
     ],
-    "caption": "A great red curtain hangs across the top of the canvas above the Virgin, who sits with the infant Jesus on her arm and gestures towards St Dominic at left. He holds out strings of rosary beads in both hands to a crowd of kneeling people, two of them barefoot, who reach up towards him. At right St Peter Martyr, with a bleeding wound on his head, looks out at us and points back towards the Child, and at the far left an older man in a white ruff peers out from under Dominic's black cloak.",
-    "movement": "Baroque"
+    "caption": "A great red curtain is looped across the top of the canvas. Below it the Virgin sits holding the Child and gestures towards St Dominic at left, who holds out strings of beads in both hands to a kneeling crowd reaching up, two of whom turn bare soles towards us. At right St Peter Martyr, a red cut on his head, looks out and points back towards the Child. At far left a bald man in a white ruff looks out from under Dominic's black cloak.",
+    "movement": "Baroque",
+    "dateDisplay": "c. 1603",
+    "year": 1603,
+    "collectionURL": "https://www.khm.at/en/artworks/madonna-of-the-rosary-425"
   },
   "wikidata-Q698254": {
     "tags": [
@@ -19474,18 +19525,26 @@
   },
   "wikidata-Q9015206": {
     "tags": [
+      "animals",
       "religious"
     ],
-    "caption": "The young John the Baptist sits on a long red cloth in a dark setting, naked except for a white loincloth, his folded arms resting on a mound of the red cloth at his side and a thin reed staff in his hand. He looks out at us with his head tilted. Behind him at the left a ram raises its head towards dark leaves overhead.",
-    "movement": "Baroque"
+    "caption": "A young man sits on a long red cloth in a dark, leafy setting, naked but for a white cloth across his lap. His arms are folded on a heap of the red cloth, the lower hand loosely holding a thin reed staff, and his head tilts as his eyes turn out towards the viewer. At the left a ram lifts its horned head into the shadows, and one of his bare feet rests on a sawn log.",
+    "movement": "Baroque",
+    "dateDisplay": "1609–1610",
+    "collection": "Galleria Borghese, Rome",
+    "collectionURL": "https://www.collezionegalleriaborghese.it/en/opere/saint-john-the-baptist"
   },
   "wikidata-Q9019417": {
     "tags": [
+      "animals",
       "mythological",
       "nsfw",
       "nude"
     ],
-    "caption": "The dead Adonis lies stretched on a dark blue cloth at the edge of a wood, blood at his side and a spear on the ground below him. Four naked women gather round in grief: one kneels at the left and touches his face, another lifts a white cloth from his body. Cupid, in tears, stands at the right pulling at a cord over his head, with a quiver of arrows beside him, and at the far right two hounds wait calmly, one sniffing the ground."
+    "caption": "The dead Adonis lies on a dark blue cloth at the edge of a wood, a spear on the ground beneath him and a trail of blood across the earth. Venus and the three Graces, bare-breasted, gather round him, one with a dark drape across her lap. One kneels at the left with a hand at his face; another lifts a white cloth from his bloodied thigh. Cupid, crying, tugs at a cord above his head, and at the far right two hounds wait, one with its nose to the ground.",
+    "dateDisplay": "c. 1614",
+    "collectionURL": "https://www.imj.org.il/en/exhibitions/rubens-venus-and-adonis",
+    "movement": "Baroque"
   },
   "wikidata-Q9019496": {
     "tags": [
@@ -19958,7 +20017,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "The friar and poet Hortensio Félix Paravicino, with short dark hair and a beard, sits in a high-backed leather chair studded with nails and looks straight at us. He wears his black and white habit: a wide black cape over a white tunic marked on the chest with a red and blue cross, and a broad white collar. His right hand hangs loosely over the arm of the chair, and his left holds two books against his side.",
+    "caption": "The friar Hortensio Félix Paravicino, with dark tousled hair and a short beard, sits in a dark high-backed chair edged with round studs and looks straight out. A broad white collar rises above a heavy black cape worn over a white habit, which carries a cross in blue and pinkish red on the chest. His right hand hangs over the end of the chair arm; his left rests on two books held against his side.",
     "movement": "Mannerism"
   },
   "wikidata-Q9500247": {
@@ -20692,7 +20751,7 @@
     "tags": [
       "still-life"
     ],
-    "caption": "A white-clothed table holds a ham, a herring on a red dish, trotters on pewter, butter, and blue-and-white bowls beside a wicker basket of artichokes, asparagus, cherries, and peaches.",
+    "caption": "A cut ham on a dark platter sits on a white cloth between a sliced fish on a red dish and a plate of trotters. At the back left, a wicker basket is heaped with artichokes, asparagus, peaches, plums and cherries, and a glass lies on its side in front of it. Butter, berries, half a lemon and bread rolls are spread across the foreground.",
     "title": "Still Life with Meat, Fish, Vegetables, and Fruit",
     "artist": "Jacob van Hulsdonck",
     "artistSort": "Hulsdonck, Jacob van",
