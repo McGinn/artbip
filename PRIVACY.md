@@ -72,8 +72,8 @@ is on by default so that corrections to the collection reach you.
 **Check Now** checks immediately, and the command-line `artbip update`
 checks whenever you run it, whatever the setting.
 
-A version of artbip distributed through the Mac App Store would not perform
-this check; updates there come through the App Store.
+The Mac App Store version of artbip does not perform this check; its updates
+come through the App Store.
 
 ### Links you choose to open
 
@@ -123,7 +123,8 @@ above.
 The **Sponsor artbip** link opens
 [GitHub Sponsors](https://github.com/sponsors/McGinn). Sponsorship is handled
 entirely by GitHub under its own privacy statement, unlocks nothing in the
-app, and is never linked to your copy of artbip.
+app, and is never linked to your copy of artbip. The Mac App Store version has
+no Sponsor link.
 
 ## Subscription
 

@@ -28,6 +28,8 @@ There is no account, no subscription and no analytics.
 
 **[Download the latest release](https://github.com/McGinn/artbip/releases/latest)** · macOS 15 Sequoia or later
 
+Also on the **[Mac App Store](https://apps.apple.com/app/id6828039900)**.
+
 ## Features
 
 - **The whole painting.** Each work is scaled to fit your
@@ -102,6 +104,11 @@ There is no account, no subscription and no analytics.
    painting straight away.
 4. To keep the pictures changing after a restart, turn on **Launch at Login**
    in the menu. It is off until you choose it.
+
+You can also get artbip from the
+[Mac App Store](https://apps.apple.com/app/id6828039900). It is the same free
+app, updated by the App Store. It runs in Apple's app sandbox, so it has no
+`artbip` command-line tool and no built-in update check.
 
 artbip needs **macOS 15 Sequoia or later**. Releases are signed with a
 Developer ID and notarized by Apple, so macOS opens them without warnings.
