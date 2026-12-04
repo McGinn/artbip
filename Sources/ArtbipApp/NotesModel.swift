@@ -35,6 +35,10 @@ final class NotesModel: ObservableObject {
         return nil
     }
 
+    /// Replaces the notes with a fuller file a build loads after launch
+    /// (Edition.swift). Nothing in this repository calls it.
+    func replace(with info: InfoFile) { self.info = info }
+
     /// A work's own notes, if it has any.
     func entry(for workID: String) -> WorkInfo? { info.entries[workID] }
 }

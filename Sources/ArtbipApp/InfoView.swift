@@ -8,6 +8,7 @@ import SwiftUI
 struct WorkInfoPanel: View {
     @EnvironmentObject var controller: RotationController
     @EnvironmentObject var notes: NotesModel
+    @EnvironmentObject var edition: Edition
     let work: ManifestWork
     /// Extra headroom so content clears the traffic lights when the panel is
     /// shown in a hidden-title-bar window. The gallery sheet has real chrome
@@ -20,6 +21,8 @@ struct WorkInfoPanel: View {
     private var artist: ArtistInfo? { notes.info.artist(forSort: work.artistSort) }
     private var school: SchoolInfo? { notes.info.school(forMovement: work.movement) }
     private var symbols: [SymbolInfo] { entry == nil ? [] : notes.info.symbols(forWorkId: work.id) }
+    /// Always full in this repository's builds (Edition.swift).
+    private var full: Bool { edition.noteAccess(work.id) == .full }
 
     /// Persisted rather than @State: the same school text recurs for every work
     /// in a tradition, so collapsing it once should stay collapsed.
@@ -59,7 +62,14 @@ struct WorkInfoPanel: View {
                     Text(caption).italic().foregroundStyle(.secondary)
                 }
 
-                if let entry {
+                if let entry, !full {
+                    // The opening paragraph only, then the edition's footer.
+                    if let first = entry.context.first ?? entry.details.first {
+                        Divider()
+                        Text(first.text)
+                    }
+                    if let footer = edition.noteFooter(for: work) { footer }
+                } else if let entry {
                     if !entry.context.isEmpty {
                         Divider()
                         ForEach(entry.context.indices, id: \.self) { i in
@@ -82,7 +92,7 @@ struct WorkInfoPanel: View {
                 // above the artist because it is about this canvas rather than
                 // background, and left uncollapsed because it changes from work
                 // to work — unlike the two sections below it.
-                if !symbols.isEmpty {
+                if full, !symbols.isEmpty {
                     Divider()
                     Text("Symbols").font(.headline)
                     // Phrased throughout as what the object means in the
@@ -102,14 +112,14 @@ struct WorkInfoPanel: View {
                 // in front of you. Both are collapsible: they are background
                 // rather than news about this picture, and they repeat for
                 // every work by the same hand or in the same school.
-                if let artist {
+                if full, let artist {
                     CollapsibleInfoSection(
                         title: artist.name, subtitle: artist.subtitle,
                         paragraphs: artist.context, expanded: artistExpanded,
                         hint: "artist")
                 }
 
-                if let school {
+                if full, let school {
                     CollapsibleInfoSection(
                         title: school.name, subtitle: school.subtitle,
                         paragraphs: school.context, expanded: schoolExpanded,

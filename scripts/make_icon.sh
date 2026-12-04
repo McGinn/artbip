@@ -1,7 +1,6 @@
 #!/bin/bash
-# Pack the approved Gallery at Sunset master into the macOS icon family.
-# assets/icon-1024.png is the canonical RGBA source; do not regenerate it
-# from the retired parametric icon.
+# Pack assets/icon-1024.png (rendered from assets/AppIcon.icon with ictool)
+# into the fallback icns used when actool is missing.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 

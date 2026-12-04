@@ -10,7 +10,12 @@ private enum RotationChoice: Hashable {
 
 struct SettingsView: View {
     @EnvironmentObject var controller: RotationController
+    @EnvironmentObject var edition: Edition
+    @Environment(\.openWindow) private var openWindow
     @State private var confirmClearCache = false
+
+    /// " 🔒" after a choice this build locks.
+    private func lock(_ locked: Bool) -> String { locked ? " 🔒" : "" }
 
     private let budgets = [512, 1024, 2048, 4096, 8192]
     private var budgetOptions: [Int] { Array(Set(budgets + [controller.settings.cacheBudgetMB])).sorted() }
@@ -81,6 +86,7 @@ struct SettingsView: View {
     }
 
     private func apply(_ choice: RotationChoice) {
+        if case .interval = choice, !edition.allowsFrequentRotation { openWindow.unlock(); return }
         controller.updateSettings { s in
             switch choice {
             case .interval(let m): s.scheduleMode = "interval"; s.intervalMinutes = m
@@ -124,7 +130,7 @@ struct SettingsView: View {
                     get: { currentChoice },
                     set: { apply($0) })) {
                     ForEach(intervalOptions, id: \.self) { m in
-                        Text(intervalLabel(m)).tag(RotationChoice.interval(m))
+                        Text(intervalLabel(m) + lock(!edition.allowsFrequentRotation)).tag(RotationChoice.interval(m))
                     }
                     Text("Every day").tag(RotationChoice.daily)
                     Text("Every week").tag(RotationChoice.weekly)
@@ -156,14 +162,17 @@ struct SettingsView: View {
 
                 Picker("Rotate from", selection: Binding(
                     get: { controller.rotationSource },
-                    set: { controller.selectRotationSource($0) })) {
+                    set: { source in
+                        if source != "all", !edition.allowsChosenSources { openWindow.unlock() }
+                        else { controller.selectRotationSource(source) }
+                    })) {
                     Text("All artworks").tag("all")
-                    Text("Favourites").tag("favourites")
+                    Text("Favourites" + lock(!edition.allowsChosenSources)).tag("favourites")
                     ForEach(controller.state.collections) { collection in
-                        Text(collection.name).tag(collection.id.uuidString)
+                        Text(collection.name + lock(!edition.allowsChosenSources)).tag(collection.id.uuidString)
                     }
                 }
-                if Rotator.eligible(controller.manifest, state: controller.state, settings: controller.settings).isEmpty {
+                if Rotator.eligible(controller.rotationManifest, state: controller.state, settings: controller.settings).isEmpty {
                     Text("No artworks available in this rotation source. Add works or choose another source.")
                         .font(.caption).foregroundStyle(.orange)
                 }
@@ -242,6 +251,8 @@ struct SettingsView: View {
                 }
             }
 
+            if let section = edition.settingsSection() { section }
+
             #if ARTBIP_APP_STORE
             // Mac App Store builds update only through the App Store
             // (App Review 2.4.5(vii)), and carry no external payment or
@@ -257,8 +268,10 @@ struct SettingsView: View {
                     Button("Rate artbip on the App Store…") { Feedback.rateOnAppStore() }
                 }
                 Button("Request a Feature…") { Feedback.requestFeature() }
-                Text("artbip is free, with no account or subscription.")
-                    .font(.caption).foregroundStyle(.secondary)
+                if edition.settingsSection() == nil {
+                    Text("artbip is free, with no account or subscription.")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
             }
             #else
             Section("Updates") {

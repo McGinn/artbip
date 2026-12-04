@@ -75,11 +75,18 @@ checks whenever you run it, whatever the setting.
 The Mac App Store version of artbip does not perform this check; its updates
 come through the App Store.
 
+### Notes from Apple (Mac App Store version)
+
+With a subscription, the Mac App Store version downloads the full notes on
+every work from Apple's servers, as a download that is part of the app,
+exactly as the iPhone and iPad app does. Apple handles that download under
+its own privacy policy; it carries nothing about you to the developer.
+
 ### Links you choose to open
 
 Some menu items open a page in your web browser: the work's page at its
 museum, the GitHub release page, GitHub Sponsors, and the GitHub issue forms
-described below. Those pages are visited by your browser, under the
+described below. The Mac App Store version has only the museum links. Those pages are visited by your browser, under the
 website's own privacy policy, just as if you had typed the address.
 
 ## Reporting a problem or requesting a feature
@@ -95,6 +102,11 @@ form, and nothing leaves your Mac unless you submit it on GitHub. If you do,
 the issue is posted publicly under your GitHub account, and GitHub's
 [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 applies.
+
+In the Mac App Store version, the same two items write an email to
+contact@artbip.app instead, in your mail app, with the same details filled
+in. Nothing is sent unless you send the email yourself, and it reaches only
+the developer.
 
 ## Information stored on your Mac
 

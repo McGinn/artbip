@@ -15,6 +15,7 @@ struct ArtbipApp: App {
         MenuBarExtra {
             MenuContent()
                 .environmentObject(controller)
+                .environmentObject(controller.edition)
         } label: {
             MenuBarLabel()
                 .environmentObject(controller)
@@ -24,6 +25,7 @@ struct ArtbipApp: App {
             MainWindow()
                 .environmentObject(controller)
                 .environmentObject(controller.notes)
+                .environmentObject(controller.edition)
         }
         .defaultSize(width: 1080, height: 720)
         // Don't pop the window open when the app launches at login — it lives
@@ -38,10 +40,21 @@ struct ArtbipApp: App {
             CurrentWorkInfoWindow()
                 .environmentObject(controller)
                 .environmentObject(controller.notes)
+                .environmentObject(controller.edition)
         }
         .windowStyle(.hiddenTitleBar)
         .windowResizability(.contentMinSize)
         .defaultSize(width: 400, height: 560)
+        .defaultLaunchBehavior(.suppressed)
+
+        // Opened only by a build whose edition locks something
+        // (Edition.swift); never by a build from this repository.
+        Window("artbip", id: Edition.unlockWindowID) {
+            controller.edition.unlockView()
+                .environmentObject(controller)
+                .environmentObject(controller.edition)
+        }
+        .windowResizability(.contentSize)
         .defaultLaunchBehavior(.suppressed)
     }
 }
@@ -196,7 +209,9 @@ struct MenuContent: View {
             }
             #endif
             Button("Request a Feature…") { Feedback.requestFeature() }
+            #if !ARTBIP_APP_STORE
             Button("Browse Open Requests…") { Feedback.browseIssues() }
+            #endif
         }
         Button("About artbip") { showAbout() }
         Divider()
@@ -276,10 +291,10 @@ struct MenuContent: View {
 
             """,
             attributes: plain))
+        #if !ARTBIP_APP_STORE
         credits.append(NSAttributedString(
             string: "github.com/McGinn/artbip",
             attributes: [.font: body, .link: URL(string: "https://github.com/McGinn/artbip")!]))
-        #if !ARTBIP_APP_STORE
         credits.append(NSAttributedString(string: "\n", attributes: plain))
         credits.append(NSAttributedString(
             string: "Sponsor artbip",

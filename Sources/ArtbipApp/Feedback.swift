@@ -21,12 +21,28 @@ enum Feedback {
     /// (`work`, `detail`, … in .github/ISSUE_TEMPLATE) — a `body` parameter
     /// is ignored for forms.
     private static func url(template: String, title: String, fields: [String: String]) -> URL? {
+        #if ARTBIP_APP_STORE
+        // The Mac App Store build sends reports by email, as the iPhone app
+        // does: its listing and its screens point nowhere outside the store.
+        var mail = URLComponents()
+        mail.scheme = "mailto"
+        mail.path = "contact@artbip.app"
+        mail.queryItems = [
+            URLQueryItem(name: "subject", value: title.isEmpty ? "artbip feature request" : title),
+            URLQueryItem(name: "body", value: fields.sorted { $0.key < $1.key }
+                .map { $0.key == "detail" ? $0.value : "\($0.key): \($0.value)" }
+                .joined(separator: "\n\n")),
+        ]
+        _ = template
+        return mail.url
+        #else
         var c = URLComponents(string: "\(repo)/issues/new")
         c?.queryItems = [
             URLQueryItem(name: "template", value: template),
             URLQueryItem(name: "title", value: title),
         ] + fields.sorted { $0.key < $1.key }.map { URLQueryItem(name: $0.key, value: $0.value) }
         return c?.url
+        #endif
     }
 
     private static func open(_ url: URL?) {

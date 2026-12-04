@@ -144,14 +144,16 @@ struct BlockedView: View {
 
 struct WorkActions: View {
     @EnvironmentObject var controller: RotationController
+    @EnvironmentObject var edition: Edition
+    @Environment(\.openWindow) private var openWindow
     let work: ManifestWork
 
     var body: some View {
         HStack(spacing: 8) {
             Button {
-                controller.show(work)
+                if edition.isLocked(work) { openWindow.unlock() } else { controller.show(work) }
             } label: {
-                Image(systemName: "photo.on.rectangle")
+                Image(systemName: edition.isLocked(work) ? "lock" : "photo.on.rectangle")
             }
             .help("Set as wallpaper now")
             .accessibilityLabel("Set \(work.title) as wallpaper")

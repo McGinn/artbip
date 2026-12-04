@@ -13,6 +13,8 @@ final class RotationController: ObservableObject {
     /// Bundled notes on works, artists and styles. Separate from rotation
     /// state: notes never change which wallpapers the user gets.
     let notes: NotesModel
+    /// What this build offers (Edition.swift); in this repository, everything.
+    let edition: Edition
     let cache: ImageCache
     private(set) var worksById: [String: ManifestWork]
 
@@ -76,10 +78,12 @@ final class RotationController: ObservableObject {
         self.store = store
         self.manifest = manifest
         self.notes = NotesModel(store: store)
+        self.edition = Edition.make()
         self.worksById = Dictionary(uniqueKeysWithValues: manifest.works.map { ($0.id, $0) })
         self.settings = store.loadSettings()
         self.state = store.loadState()
         self.cache = WallpaperEngine.makeCache(store: store, settings: store.loadSettings())
+        edition.start(self)
         #if ARTBIP_APP_STORE
         if UserDefaults.standard.object(forKey: Self.firstUseKey) == nil {
             UserDefaults.standard.set(Date(), forKey: Self.firstUseKey)
@@ -109,6 +113,10 @@ final class RotationController: ObservableObject {
         state.current.flatMap { worksById[$0] }
     }
 
+    /// The works rotation draws from: the whole manifest unless the edition
+    /// narrows it.
+    var rotationManifest: Manifest { edition.rotationManifest(manifest) }
+
     // MARK: Rotation
 
     func next(scheduled: Bool = false) {
@@ -120,7 +128,7 @@ final class RotationController: ObservableObject {
         Task {
             defer { operationFinished() }
             do {
-                try await WallpaperEngine.advance(store: store, manifest: manifest, cache: cache, scheduled: scheduled)
+                try await WallpaperEngine.advance(store: store, manifest: rotationManifest, cache: cache, scheduled: scheduled)
                 diagnostics.lastSuccess = store.loadState().history.last?.shownAt
                 lastError = nil
                 scheduler.succeeded()
@@ -145,7 +153,7 @@ final class RotationController: ObservableObject {
     }
 
     func show(_ work: ManifestWork) {
-        guard !busy else { return }
+        guard !busy, !edition.isLocked(work) else { return }
         busy = true
         diagnostics.lastAttempt = Date()
         scheduleTimer()
@@ -486,7 +494,7 @@ final class RotationController: ObservableObject {
         Task {
             defer { operationFinished() }
             do {
-                try await WallpaperEngine.refresh(store: store, manifest: manifest, cache: cache)
+                try await WallpaperEngine.refresh(store: store, manifest: rotationManifest, cache: cache)
                 lastError = nil
             } catch {
                 lastError = "\(error)"

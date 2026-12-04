@@ -57,7 +57,22 @@ cp "$BIN_DIR/ArtbipApp" "$APP/Contents/MacOS/ArtbipApp"
 if [ "$CHANNEL" = direct ]; then cp "$BIN_DIR/artbip" "$APP/Contents/MacOS/artbip"; fi
 cp data/manifest.json "$APP/Contents/Resources/manifest.json"
 cp data/education/starter.json "$APP/Contents/Resources/notes.json"
-cp assets/artbip.icns "$APP/Contents/Resources/artbip.icns"
+# The icon: assets/AppIcon.icon (Icon Composer) compiled by Xcode's actool into
+# Assets.car (macOS 26 draws it with its own shape, so it doesn't land on the
+# grey plate it gives icns-only apps) plus AppIcon.icns for macOS 15. Without
+# Xcode, the prebuilt assets/artbip.icns stands in.
+if xcrun --find actool >/dev/null 2>&1; then
+  ICON_TMP=$(mktemp -d)
+  xcrun actool assets/AppIcon.icon --compile "$APP/Contents/Resources" --platform macosx \
+    --minimum-deployment-target 15.0 --app-icon AppIcon \
+    --output-partial-info-plist "$ICON_TMP/icon.plist" >/dev/null
+  rm -rf "$ICON_TMP"
+  ICON_NAME=AppIcon
+else
+  echo "note: actool not found (install Xcode); using the prebuilt assets/artbip.icns"
+  cp assets/artbip.icns "$APP/Contents/Resources/artbip.icns"
+  ICON_NAME=artbip
+fi
 
 cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
@@ -67,7 +82,9 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 	<key>CFBundleExecutable</key>
 	<string>ArtbipApp</string>
 	<key>CFBundleIconFile</key>
-	<string>artbip</string>
+	<string>${ICON_NAME}</string>
+	<key>CFBundleIconName</key>
+	<string>${ICON_NAME}</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.mcginn.artbip</string>
 	<key>CFBundleName</key>

@@ -8,6 +8,8 @@ private enum LibrarySelection: Hashable {
 struct GalleryView: View {
     @EnvironmentObject var controller: RotationController
     @EnvironmentObject var notes: NotesModel
+    @EnvironmentObject var edition: Edition
+    @Environment(\.openWindow) private var openWindow
     @State private var selection: LibrarySelection? = .all
     @State private var filters = GalleryFilter()
     @State private var search = SearchCache()
@@ -167,7 +169,8 @@ struct GalleryView: View {
                 Spacer()
                 if let collection = selectedCollection {
                     Button(controller.state.rotationCollectionID == collection.id ? "Used for rotation" : "Use for rotation") {
-                        controller.selectRotationSource(collection.id.uuidString)
+                        if edition.allowsChosenSources { controller.selectRotationSource(collection.id.uuidString) }
+                        else { openWindow.unlock() }
                     }
                     .disabled(libraryWorks.isEmpty || controller.state.rotationCollectionID == collection.id)
                     .help("Use this collection for the next rotation. The current wallpaper stays until then.")
@@ -322,6 +325,8 @@ extension ManifestWork: Identifiable {}
 
 struct GalleryCard: View {
     @EnvironmentObject var controller: RotationController
+    @EnvironmentObject var edition: Edition
+    @Environment(\.openWindow) private var openWindow
     let work: ManifestWork
     var removeFromCollection: (() -> Void)? = nil
     var showInfo: () -> Void = {}
@@ -333,12 +338,20 @@ struct GalleryCard: View {
             WorkThumb(work: work, height: 170)
                 .overlay(alignment: .topLeading) { NotesBadge(work: work) }
                 .overlay(alignment: .topTrailing) {
-                    if controller.isFavourite(work.id) {
-                        Image(systemName: "heart.fill")
-                            .foregroundStyle(.pink)
-                            .padding(6)
-                            .shadow(radius: 2)
+                    HStack(spacing: 4) {
+                        if edition.isLocked(work) {
+                            Image(systemName: "lock.fill")
+                                .foregroundStyle(.white)
+                                .help("Locked")
+                                .accessibilityLabel("Locked")
+                        }
+                        if controller.isFavourite(work.id) {
+                            Image(systemName: "heart.fill")
+                                .foregroundStyle(.pink)
+                        }
                     }
+                    .padding(6)
+                    .shadow(radius: 2)
                 }
                 .overlay(
                     RoundedRectangle(cornerRadius: 6)
@@ -360,7 +373,9 @@ struct GalleryCard: View {
         .onTapGesture { showInfo() }
         .contextMenu {
             Button("About This Work") { showInfo() }
-            Button("Set as Wallpaper") { controller.show(work) }
+            Button("Set as Wallpaper") {
+                if edition.isLocked(work) { openWindow.unlock() } else { controller.show(work) }
+            }
             Button(controller.isFavourite(work.id) ? "Unfavourite" : "Favourite") {
                 controller.toggleFavourite(work.id)
             }
