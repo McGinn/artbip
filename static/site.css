@@ -180,6 +180,7 @@ section.block .lede { font:clamp(18px,2vw,20px)/1.6 var(--serif); margin-top:18p
 .closing h2 { color:#fff; font-size:clamp(36px,5vw,58px); letter-spacing:-.02em; }
 .closing p { margin-top:14px; font-size:15px; color:rgba(255,255,255,.85); }
 .closing .btn { margin-top:28px; background:#fff; color:#111; border-color:#fff; }
+.closing .btn.line { background:transparent; color:#fff; margin-left:8px; }
 main:has(> .closing:last-child) + footer.site { margin-top:0; }
 .closing .credit { position:absolute; z-index:2; right:16px; bottom:12px; font-size:12px; color:rgba(255,255,255,.75); }
 
@@ -248,6 +249,7 @@ article.post .byline { margin-top:22px; font-size:14.5px; color:var(--muted); }
 .try h3 { color:var(--night-ink); font:500 24px/1.25 var(--serif); }
 .try p { font-size:15px; color:var(--night-muted); margin:10px 0 18px; }
 .try .btn { background:var(--night-ink); color:var(--night); border-color:var(--night-ink); }
+.try .btn.line { background:transparent; color:var(--night-ink); margin:8px 0 0 4px; }
 @media (max-width:700px) { .try { grid-template-columns:1fr; } }
 
 .more { margin-top:120px; padding-top:72px; border-top:1px solid var(--rule); }
