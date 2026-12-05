@@ -920,14 +920,15 @@
   "met-436253": {
     "tags": [
       "portrait"
-    ]
+    ],
+    "caption": "A dark-haired man with a moustache and pointed beard, in a black fur-edged cloak and a lace collar, twists round from a table to look back over his shoulder. One hand holds a pair of dividers; the other rests on the arm of his chair. On the carpet-covered table stand a sculpted bearded head, a globe and loose papers."
   },
   "met-436258": {
     "tags": [
       "portrait",
       "self-portrait"
     ],
-    "caption": "The young Van Dyck paints himself with tousled hair and an appraising sidelong glance, lifting one languid hand to his chin. The fluid black cloak and absence of palette or brushes present the painter with aristocratic ease.",
+    "caption": "A young man with a mass of curly reddish-brown hair looks back over his shoulder at us, lips slightly parted. One elbow rests on a stone ledge, and that hand dangles from the wrist just below his chin, a ring on one finger; his other hand lies spread on the ledge's edge. A wine-red doublet with a white lace collar and cuff shows beneath a heavy black cloak. Behind him are a broad pillar and a dusky sky.",
     "movement": "Baroque"
   },
   "met-436423": {
@@ -943,7 +944,8 @@
   "met-436453": {
     "tags": [
       "religious"
-    ]
+    ],
+    "caption": "A queen in a gold gown with a blue sash faints at left, her head thrown back against one attendant while another holds her arm. Across an empty marble floor, a young king in a spiked crown and plumed hat leans forward from a gilded chair on a raised step."
   },
   "met-436482": {
     "tags": [
@@ -2437,6 +2439,8 @@
   },
   "rijks-200109346": {
     "tags": [
+      "group-portrait",
+      "landscape",
       "portrait"
     ],
     "image": {
@@ -2452,7 +2456,8 @@
         0.004
       ],
       "sha256": "56d997bc961250b5327882d743ef5dc33fb707f62fcbb2af3d2857a05ea55433"
-    }
+    },
+    "caption": "A man in a broad black hat and a young woman in a wide white ruff sit close together under a tree, both smiling out at us. Her hand rests on his shoulder, and he presses a gloved hand to his chest. Beyond them on the right, couples stroll near a fountain and a pale country house."
   },
   "rijks-200109347": {
     "tags": [
@@ -4848,7 +4853,11 @@
       "night",
       "religious"
     ],
-    "caption": "A seated, bare-chested man looks up at a woman bending toward him with a candle in one hand and the other raised. The flame lights her red dress, pale apron and cuffs, while his clasped hands and thin torso emerge from the surrounding darkness."
+    "caption": "A bearded man, bare but for a pale loincloth, sits on a low seat with his hands clasped and looks up at a woman in a long red dress who bends over him. She holds a lit candle low in one hand and raises the other above his head. A bowl with a broken rim stands on the floor by his feet.",
+    "dateDisplay": "c. 1630",
+    "year": 1630,
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/M0536000572",
+    "movement": "Caravaggisti"
   },
   "wikidata-Q14940737": {
     "tags": [
@@ -7760,15 +7769,17 @@
   },
   "wikidata-Q203259": {
     "tags": [
+      "nsfw",
       "nude",
       "religious"
     ],
-    "caption": "Nude figures tumble through the centre, their limbs tangled among winged and animal-headed demons. A shaft of pale light descends from angels at the upper left, contrasting with red-orange flames below. Dark creatures crowd the lower edge, gripping and dragging bodies into the shadowed foreground.",
+    "caption": "Naked bodies pour down through the picture in a dense diagonal mass, tangled with dark bat-winged and animal-headed demons. At the top left, winged figures, one holding a round shield, hover above a shaft of pale light. Flames in red and orange fill the sides, and along the bottom edge snakes and beasts with open jaws seize bodies in the shadows.",
     "title": "The Fall of the Damned",
     "dateDisplay": "c. 1621",
     "year": 1621,
     "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/7yxYmWNxYm",
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "collection": "Alte Pinakothek, Munich"
   },
   "wikidata-Q2035209": {
     "tags": [
@@ -8443,10 +8454,10 @@
       "nude"
     ],
     "title": "Danaë and the Shower of Gold",
-    "caption": "Danaë reclines on white and gold bedding, lifting an open hand toward falling gold coins and ribbons. Behind her, Cupid raises both arms to draw back a dark curtain. Bright skin and crumpled fabrics stand out against the deep shadow above the bed.",
+    "caption": "Danaë lies naked on a bed of white linen, gold cloth and a red mattress, one arm raised toward gold coins and ribbons falling from the darkness above. Behind her a winged Cupid lifts a dark green curtain aside. A sheer, fringed veil lies across her hips.",
     "dateDisplay": "1621–1623",
     "year": 1621,
-    "collectionURL": "https://www.getty.edu/news/the-metamorphoses-of-danae/"
+    "collectionURL": "https://www.getty.edu/art/collection/object/103QTA"
   },
   "wikidata-Q2246489": {
     "tags": [
@@ -9995,9 +10006,13 @@
   "wikidata-Q2529962": {
     "tags": [
       "mythological",
-      "nsfw"
+      "nsfw",
+      "nude"
     ],
-    "caption": "Perseus stands beside Andromeda, loosening her bonds with the help of two small winged figures. At the left, others clamber around Pegasus; the defeated sea monster lies below the rocky ledge, its open mouth still visible in the surf."
+    "caption": "Perseus, in armour, a plumed helmet and a red cloak, loosens the cords binding a nude Andromeda against a rock, helped by two small winged boys. At the left, three more attend to a grey winged horse; the sea monster's open jaws show in the surf at lower left.",
+    "dateDisplay": "c. 1620–22",
+    "collectionURL": "https://id.smb.museum/object/871562",
+    "movement": "Baroque"
   },
   "wikidata-Q2533791": {
     "tags": [
@@ -11748,13 +11763,13 @@
   },
   "wikidata-Q3075292": {
     "tags": [
-      "portrait",
+      "figure",
       "religious"
     ],
     "dateDisplay": "c. 1619",
     "year": 1619,
     "collectionURL": "https://www.museunacional.cat/en/colleccio/saint-paul/diego-velazquez/024242-000",
-    "caption": "A gray-bearded Saint Paul sits wrapped in a heavy brown cloak, with a red tunic visible beneath it. One hand rests over a closed book; a faint halo and the inscription “S. PAVLVS” identify the figure against the plain dark background."
+    "caption": "A bearded man with dark hair sits wrapped in a heavy brown cloak over a red tunic, one hand gripping the top edge of a large book held upright. His long grey beard is streaked with white. A faint glow rings his head, and the letters S·PAVLVS run across the upper left of the plain dark background."
   },
   "wikidata-Q3076680": {
     "tags": [
@@ -13832,11 +13847,11 @@
       "nsfw",
       "nude"
     ],
-    "dateDisplay": "c. 1620",
+    "dateDisplay": "c. 1620–26",
     "year": 1620,
     "collection": "Fondazione Cavallini Sgarbi",
-    "collectionURL": "https://www.cini.it/eventi/galleria-di-palazzo-cini-a-san-vio-ospite-a-palazzo-cleopatra-artemisiagentileschi/",
-    "caption": "Cleopatra raises a snake toward her chest, tilting her face upward as her illuminated body emerges from a dark background. Red cloth gathers beneath her seated figure.",
+    "collectionURL": "https://www.cini.it/wp-content/uploads/2023/05/PressKit_Palazzo-Cini_Ospite-a-Palazzo.ing_.docx.pdf",
+    "caption": "Cleopatra sits naked against a dark background, turned to the right, her head tipped back and her eyes raised. Her outstretched arm ends in a fist gripping a thin dark snake. Red cloth lies beneath her at the lower left, and her other hand rests at the lower right.",
     "movement": "Caravaggisti",
     "artistDeathYear": 1654
   },
@@ -14229,8 +14244,9 @@
     "dateDisplay": "c. 1620",
     "year": 1620,
     "collectionURL": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes",
-    "caption": "Judith grips Holofernes’s hair and cuts his neck with a sword while another woman restrains him. Their extended arms cross above the bed, where blood runs down the white bedding beneath red drapery.",
-    "artistDeathYear": 1654
+    "caption": "On a white bed in a dark room, Judith, in a gold dress, grips Holofernes by the hair and drives a sword through his neck. Her maid leans over from behind and holds him down. He lies with his head upside down towards us, eyes open, as blood spurts upward and runs down the sheets.",
+    "artistDeathYear": 1654,
+    "movement": "Caravaggisti"
   },
   "wikidata-Q3769173": {
     "tags": [
@@ -18199,9 +18215,14 @@
   },
   "wikidata-Q609576": {
     "tags": [
+      "animals",
       "religious"
     ],
-    "caption": "Christ sits stripped to the waist, his wrists bound with rope and his head sinking to one side, as a soldier in armour lowers the crown of thorns onto him. A kneeling man in a white headband presses a reed against his bound arms, a man in blue clenches his fist at the left, and onlookers peer in through a barred window behind. A long-haired black-and-white dog looks up at the lower left."
+    "caption": "Christ sits stripped to the waist, a blue cloth over his lap, his crossed wrists tied with rope and his head sinking to one side. A soldier in armour holds a crown of thorns above him, while a kneeling man in a white headband presses a reed against his bound arm. A man in blue clenches his fist at the left, faces peer in through a barred window, and a long-haired black-and-white dog looks up at the lower left.",
+    "dateDisplay": "1618–20",
+    "year": 1618,
+    "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/la-coronacion-de-espinas/8115e55f-004f-45c3-b574-fb9880c2fb57",
+    "movement": "Baroque"
   },
   "wikidata-Q6106746": {
     "tags": [
@@ -19827,9 +19848,14 @@
   },
   "wikidata-Q9333311": {
     "tags": [
+      "nsfw",
+      "nude",
       "religious"
     ],
-    "caption": "Samson sleeps face down across Delilah's lap, his back bare and an animal skin about his hips, while a grey-haired barber bends over him with big shears in one hand and the other on his hair. Delilah, in white satin with one breast bared, raises a finger in a silencing gesture; an old woman in a white headcloth and a wide-eyed young woman lean in behind her. Armoured soldiers wait beside a stone column at the left."
+    "caption": "Samson lies asleep face down across Delilah's lap, his back bare and a fur over his hips. A grey-haired barber in a dark coat bends over him, holding large shears. Delilah, in white satin with one breast bare, parts Samson's hair with one hand and raises a finger of the other. Behind her an old woman in a white headcloth and a wide-eyed young woman lean in. At the left, soldiers, one of them in armour, wait beside a stone column.",
+    "dateDisplay": "c. 1618–20",
+    "year": 1619,
+    "collectionURL": "https://www.dulwichpicturegallery.org.uk/explore/explore-the-collection/samson-and-delilah/"
   },
   "wikidata-Q934458": {
     "tags": [
