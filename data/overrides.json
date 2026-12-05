@@ -2214,7 +2214,7 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Rembrandt at about twenty-two peers out from deep shadow as light glances along one cheek. Scratches made with the butt of his brush pick out the curls of his tousled hair in the wet paint.",
+    "caption": "A young man with a thick mop of curly hair looks out at us over a dark-clad shoulder. Light falls on one cheek, his ear and a white ruffled collar, while his eyes stay in shadow. Thin golden lines run through the curls.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-200107942": {
@@ -2473,7 +2473,8 @@
   "rijks-200109347": {
     "tags": [
       "everyday-life"
-    ]
+    ],
+    "caption": "A laughing man in a wide black hat and a broad white lace collar turns toward us, his right hand raised with the fingers spread. In his other hand, at lower right, he holds a tall glass with wine in it. An oval medallion hangs on a chain over his yellow buff coat."
   },
   "rijks-200109354": {
     "tags": [
@@ -3629,7 +3630,9 @@
     "tags": [
       "religious"
     ],
-    "caption": "Andrew's bound body cuts diagonally through the surrounding darkness, its aged skin sharply illuminated. Above him, a man holds up a small statue of Jupiter, urging the apostle to abandon his faith even as his execution proceeds."
+    "caption": "An old, white-bearded man lies back along a wooden cross that slants across the picture, his face turned upward and a white cloth round his hips. Above him an old man in a grey head-cloth raises a small golden statue. At lower left, a man grips a rope looped round the reclining man's ankle, while other figures emerge from the shadows.",
+    "collectionURL": "https://www.mfab.hu/artworks/10407/",
+    "movement": "Baroque"
   },
   "wikidata-Q11787908": {
     "tags": [
@@ -3705,12 +3708,12 @@
   },
   "wikidata-Q11830152": {
     "tags": [
-      "interior",
-      "narrative",
-      "religious"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "An elderly man wearing spectacles leans toward a candle amid open books, loose papers and money bags. Coins lie on the table below, while the light catches his face, ruff and decorated pale garment.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "An old man in spectacles, a dark cap and a white ruff sits at a table by candlelight, one hand on the candlestick and the other raised before the flame. Coins and a small balance lie in the light on the table. Money bags and heaps of books and papers crowd around him.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://id.smb.museum/object/868235"
   },
   "wikidata-Q11864003": {
     "tags": [
@@ -4585,7 +4588,7 @@
       "nude",
       "seascape"
     ],
-    "caption": "Europa lies across a white bull in the water, raising pink drapery above her head. Two winged children carrying bows hover overhead, while another rides a fish below; distant figures gesture from the rocky shore.",
+    "caption": "Europa, in a thin white dress with one breast bare, lies back across a white bull wading out to sea. One hand grips a horn while the other flings up a billowing red cloth. Two winged infants with bows fly overhead, a third rides a large fish below, and small figures on the far shore throw up their arms.",
     "dateDisplay": "1628–1629",
     "year": 1628,
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-rape-of-europe/a136a9c4-3a2f-44bd-ab8a-97fd47c30d7e"
@@ -6936,9 +6939,10 @@
   "wikidata-Q18761428": {
     "tags": [
       "mythological",
+      "nsfw",
       "nude"
     ],
-    "caption": "A flower-crowned goddess sits on a golden chariot amid figures carrying wreaths and baskets of blossoms. Two winged children hover above her, while others gather flowers beside the wheels. Reclining nude figures stretch across the foreground; dancers and flower bearers move beneath dark trees against a cloudy sky.",
+    "caption": "A woman in a white blouse and red drapery sits on a golden chariot, one arm stretched out. Two winged children fly above her, one holding a wreath over her head. A soldier in armour offers her flowers in his shield, figures with garlands and baskets of blossoms crowd round, and nude figures recline in the foreground beneath tall trees and a cloudy sky.",
     "title": "The Triumph of Flora",
     "dateDisplay": "c. 1627–1628",
     "year": 1627,
@@ -7969,10 +7973,12 @@
   },
   "wikidata-Q20890835": {
     "tags": [
+      "family",
       "historical",
-      "military"
+      "military",
+      "nude"
     ],
-    "caption": "Germanicus lies propped against white pillows beneath a dark blue canopy. Helmeted soldiers crowd the left side of his bed, one raising a finger while another reaches toward him. At the right, a seated woman covers her face with a cloth, surrounded by children and other mourners in an arched interior.",
+    "caption": "A dying man lies propped on white pillows under a deep blue canopy. Soldiers in helmets and armour crowd in from the left; one raises a finger, others reach towards the bed. At the right a woman in yellow sits holding a cloth to her face, with a youth and a woman holding a baby behind her and a small naked boy in a blue cloak at her knee, in a hall of arches and pillars.",
     "title": "The Death of Germanicus",
     "dateDisplay": "1627",
     "year": 1627,
@@ -8120,10 +8126,14 @@
   },
   "wikidata-Q21401882": {
     "tags": [
+      "interior",
       "religious"
     ],
-    "caption": "Light hidden behind Christ throws his profile into deep silhouette and illuminates the astonished disciple across the table. A smaller pool of light picks out a servant in the back room, extending Rembrandt's drama of recognition into the surrounding darkness.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Christ is a dark profile at the right, against a wall lit from behind his head. Across the table a disciple stares, mouth open. In the dark foreground below the table edge, a second figure is almost lost in shadow, and at far left a servant bends over a small light in the back room.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1628",
+    "year": 1628,
+    "collectionURL": "https://www.musee-jacquemart-andre.com/en/works/supper-emmaus"
   },
   "wikidata-Q21406066": {
     "tags": [
@@ -13188,7 +13198,7 @@
     "year": 1628,
     "collection": "Wadsworth Atheneum Museum of Art, Hartford",
     "collectionURL": "https://www.thewadsworth.org/zurbaran-restoration/",
-    "caption": "Saint Serapion hangs with wrists bound and head bowed to the left, his closed eyes and pale face emerging above broad folds of white cloth against darkness.",
+    "caption": "A friar in a long white habit hangs by roped wrists from two dark posts that barely show against the black background. His head has fallen onto his shoulder and his eyes are closed. A red and gold badge is pinned to his chest, and a small paper note at the right reads B. Serapius.",
     "movement": "Baroque"
   },
   "wikidata-Q3476580": {
@@ -21275,14 +21285,15 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Constantijn Huygens sits in black with a tall hat and clasped hands against a dark ground, his broad white collar and lace cuffs the brightest notes.",
+    "caption": "A man dressed in black, with a broad-brimmed black hat, sits half-length in a chair with a red arm, his head turned and his eyes looking off to the left. His hands are folded in his lap above a pair of brown gloves. A wide pleated white collar and lace-edged cuffs stand out against the dark clothes and the plain dark background.",
     "title": "Portrait of Constantijn Huygens",
     "artist": "Jan Lievens",
     "artistSort": "Lievens, Jan",
     "dateDisplay": "c. 1628 - c. 1629",
     "year": 1628,
     "collectionURL": "https://www.rijksmuseum.nl/en/collection/SK-C-1467",
-    "artistDeathYear": 1674
+    "artistDeathYear": 1674,
+    "collection": "Musée de la Chartreuse, Douai (on loan to the Rijksmuseum)"
   },
   "rijks-200109481": {
     "tags": [

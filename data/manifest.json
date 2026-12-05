@@ -15159,7 +15159,7 @@
       "artist" : "Rembrandt van Rijn",
       "artistDeathYear" : 1669,
       "artistSort" : "Rijn, Rembrandt van",
-      "caption" : "Rembrandt at about twenty-two peers out from deep shadow as light glances along one cheek. Scratches made with the butt of his brush pick out the curls of his tousled hair in the wet paint.",
+      "caption" : "A young man with a thick mop of curly hair looks out at us over a dark-clad shoulder. Light falls on one cheek, his ear and a white ruffled collar, while his eyes stay in shadow. Thin golden lines run through the curls.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-4691",
       "dateDisplay" : "c. 1628",
@@ -16931,7 +16931,7 @@
       "artistBirthYear" : 1582,
       "artistDeathYear" : 1666,
       "artistSort" : "Hals, Frans",
-      "caption" : "A flushed, laughing face and raised hand catch a fleeting moment mid-toast, Hals's rapid brushwork making the whole figure seem to shift as you look at it.",
+      "caption" : "A laughing man in a wide black hat and a broad white lace collar turns toward us, his right hand raised with the fingers spread. In his other hand, at lower right, he holds a tall glass with wine in it. An oval medallion hangs on a chain over his yellow buff coat.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-135",
       "dateDisplay" : "c. 1628 - c. 1630",
@@ -17341,8 +17341,8 @@
       "artist" : "Jan Lievens",
       "artistDeathYear" : 1674,
       "artistSort" : "Lievens, Jan",
-      "caption" : "Constantijn Huygens sits in black with a tall hat and clasped hands against a dark ground, his broad white collar and lace cuffs the brightest notes.",
-      "collection" : "Rijksmuseum",
+      "caption" : "A man dressed in black, with a broad-brimmed black hat, sits half-length in a chair with a red arm, his head turned and his eyes looking off to the left. His hands are folded in his lap above a pair of brown gloves. A wide pleated white collar and lace-edged cuffs stand out against the dark clothes and the plain dark background.",
+      "collection" : "Musée de la Chartreuse, Douai (on loan to the Rijksmuseum)",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-C-1467",
       "dateDisplay" : "c. 1628 - c. 1629",
       "id" : "rijks-200109434",
@@ -22670,9 +22670,9 @@
       "artist" : "Jusepe de Ribera",
       "artistDeathYear" : 1652,
       "artistSort" : "Ribera, Jusepe de",
-      "caption" : "Andrew's bound body cuts diagonally through the surrounding darkness, its aged skin sharply illuminated. Above him, a man holds up a small statue of Jupiter, urging the apostle to abandon his faith even as his execution proceeds.",
+      "caption" : "An old, white-bearded man lies back along a wooden cross that slants across the picture, his face turned upward and a white cloth round his hips. Above him an old man in a grey head-cloth raises a small golden statue. At lower left, a man grips a rope looped round the reclining man's ankle, while other figures emerge from the shadows.",
       "collection" : "Museum of Fine Arts, Budapest",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q11787907",
+      "collectionURL" : "https://www.mfab.hu/artworks/10407/",
       "dateDisplay" : "1628",
       "id" : "wikidata-Q11787907",
       "image" : {
@@ -22688,6 +22688,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q11787907",
         "status" : "PD"
       },
+      "movement" : "Baroque",
       "significance" : {
         "canonLists" : [
 
@@ -23019,9 +23020,9 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "An elderly man wearing spectacles leans toward a candle amid open books, loose papers and money bags. Coins lie on the table below, while the light catches his face, ruff and decorated pale garment.",
+      "caption" : "An old man in spectacles, a dark cap and a white ruff sits at a table by candlelight, one hand on the candlestick and the other raised before the flame. Coins and a small balance lie in the light on the table. Money bags and heaps of books and papers crowd around him.",
       "collection" : "Gemäldegalerie Berlin",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q11830152",
+      "collectionURL" : "https://id.smb.museum/object/868235",
       "dateDisplay" : "1627",
       "id" : "wikidata-Q11830152",
       "image" : {
@@ -23047,9 +23048,8 @@
         "sitelinks" : 7
       },
       "tags" : [
-        "interior",
-        "narrative",
-        "religious"
+        "everyday-life",
+        "interior"
       ],
       "title" : "The Parable of the Rich Fool",
       "wikidata" : "Q11830152",
@@ -26081,7 +26081,7 @@
       "artist" : "Peter Paul Rubens",
       "artistDeathYear" : 1640,
       "artistSort" : "Rubens, Peter Paul",
-      "caption" : "Europa lies across a white bull in the water, raising pink drapery above her head. Two winged children carrying bows hover overhead, while another rides a fish below; distant figures gesture from the rocky shore.",
+      "caption" : "Europa, in a thin white dress with one breast bare, lies back across a white bull wading out to sea. One hand grips a horn while the other flings up a billowing red cloth. Two winged infants with bows fly overhead, a third rides a large fish below, and small figures on the far shore throw up their arms.",
       "collection" : "Museo del Prado",
       "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-rape-of-europe/a136a9c4-3a2f-44bd-ab8a-97fd47c30d7e",
       "dateDisplay" : "1628–1629",
@@ -34906,7 +34906,7 @@
       "artistBirthYear" : 1594,
       "artistDeathYear" : 1665,
       "artistSort" : "Poussin, Nicolas",
-      "caption" : "A flower-crowned goddess sits on a golden chariot amid figures carrying wreaths and baskets of blossoms. Two winged children hover above her, while others gather flowers beside the wheels. Reclining nude figures stretch across the foreground; dancers and flower bearers move beneath dark trees against a cloudy sky.",
+      "caption" : "A woman in a white blouse and red drapery sits on a golden chariot, one arm stretched out. Two winged children fly above her, one holding a wreath over her head. A soldier in armour offers her flowers in his shield, figures with garlands and baskets of blossoms crowd round, and nude figures recline in the foreground beneath tall trees and a cloudy sky.",
       "collection" : "Department of Paintings of the Louvre",
       "collectionURL" : "https://collections.louvre.fr/en/ark:/53355/cl010062523",
       "dateDisplay" : "c. 1627–1628",
@@ -34934,6 +34934,7 @@
       },
       "tags" : [
         "mythological",
+        "nsfw",
         "nude"
       ],
       "title" : "The Triumph of Flora",
@@ -38628,7 +38629,7 @@
       "artistBirthYear" : 1594,
       "artistDeathYear" : 1665,
       "artistSort" : "Poussin, Nicolas",
-      "caption" : "Germanicus lies propped against white pillows beneath a dark blue canopy. Helmeted soldiers crowd the left side of his bed, one raising a finger while another reaches toward him. At the right, a seated woman covers her face with a cloth, surrounded by children and other mourners in an arched interior.",
+      "caption" : "A dying man lies propped on white pillows under a deep blue canopy. Soldiers in helmets and armour crowd in from the left; one raises a finger, others reach towards the bed. At the right a woman in yellow sits holding a cloth to her face, with a youth and a woman holding a baby behind her and a small naked boy in a blue cloak at her knee, in a hall of arches and pillars.",
       "collection" : "Minneapolis Institute of Art",
       "collectionURL" : "https://collections.artsmia.org/art/1348/the-death-of-germanicus-nicolas-poussin",
       "dateDisplay" : "1627",
@@ -38655,8 +38656,10 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "family",
         "historical",
-        "military"
+        "military",
+        "nude"
       ],
       "title" : "The Death of Germanicus",
       "wikidata" : "Q20890835",
@@ -39167,10 +39170,10 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Light hidden behind Christ throws his profile into deep silhouette and illuminates the astonished disciple across the table. A smaller pool of light picks out a servant in the back room, extending Rembrandt's drama of recognition into the surrounding darkness.",
+      "caption" : "Christ is a dark profile at the right, against a wall lit from behind his head. Across the table a disciple stares, mouth open. In the dark foreground below the table edge, a second figure is almost lost in shadow, and at far left a servant bends over a small light in the back room.",
       "collection" : "Musée Jacquemart-André",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q21401882",
-      "dateDisplay" : "1628",
+      "collectionURL" : "https://www.musee-jacquemart-andre.com/en/works/supper-emmaus",
+      "dateDisplay" : "c. 1628",
       "id" : "wikidata-Q21401882",
       "image" : {
         "format" : "jpeg",
@@ -39195,6 +39198,7 @@
         "sitelinks" : 8
       },
       "tags" : [
+        "interior",
         "religious"
       ],
       "title" : "The Supper at Emmaus",
@@ -56533,7 +56537,7 @@
       "artist" : "Francisco de Zurbarán",
       "artistDeathYear" : 1664,
       "artistSort" : "Zurbarán, Francisco de",
-      "caption" : "Saint Serapion hangs with wrists bound and head bowed to the left, his closed eyes and pale face emerging above broad folds of white cloth against darkness.",
+      "caption" : "A friar in a long white habit hangs by roped wrists from two dark posts that barely show against the black background. His head has fallen onto his shoulder and his eyes are closed. A red and gold badge is pinned to his chest, and a small paper note at the right reads B. Serapius.",
       "collection" : "Wadsworth Atheneum Museum of Art, Hartford",
       "collectionURL" : "https://www.thewadsworth.org/zurbaran-restoration/",
       "dateDisplay" : "1628",
