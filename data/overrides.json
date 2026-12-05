@@ -1250,7 +1250,8 @@
   "met-437423": {
     "tags": [
       "religious"
-    ]
+    ],
+    "caption": "The Virgin, in a pink robe and a deep blue mantle, stands on a pale crescent moon held up by three winged child heads, her hands joined and her eyes raised. A ring of twelve stars hangs above her in a golden glow, framed by clouds and cherub heads. Lower down at either side two winged angels look up at her, hands to their chests."
   },
   "met-437447": {
     "tags": [
@@ -2259,7 +2260,8 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Rugged rocky mountains enclose a broad valley where a river winds past scattered trees, houses and a small tower under a grey-blue sky. On the dark slope at lower left a man in dark clothes walks with a bundle on his back, and two tiny figures stand on a path at right."
+    "caption": "A river winds through a wide valley between rugged green and brown mountains, past a ruined tower, red-roofed houses and tall dark trees. On a dark slope at lower left a man walks with a sack on his back, and two small figures stand on a sunlit hill at right, under a grey-blue sky with a few birds.",
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/River-Valley--dbd7892bd4210eeafdf7e69bab0219a1"
   },
   "rijks-200108007": {
     "tags": [
@@ -2381,7 +2383,7 @@
     "tags": [
       "still-life"
     ],
-    "caption": "A large turkey pie presides over a table crowded with oysters, Chinese porcelain, a Pacific nautilus shell, Indian pepper, and a pewter pitcher. Claesz turns imported luxuries from several continents into a single opulent display.",
+    "caption": "A table under a white cloth is crowded with food and fine tableware: a tall metal flagon, a cut pie, oysters and sliced lemon on pewter plates, a glass of pale wine, bread rolls and nuts. At the back, a turkey's head and spread feathers rise from a large pie, beside a shell cup on a gilt stand and a blue-and-white bowl of grapes and apples.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-200109193": {
@@ -2786,15 +2788,15 @@
   },
   "wikidata-Q104875925": {
     "tags": [
-      "historical",
-      "portrait",
+      "figure",
+      "landscape",
       "religious"
     ],
     "title": "St. Catherine of Alexandria",
     "dateDisplay": "c. 1627–1635",
     "year": 1627,
     "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/235307/",
-    "caption": "Saint Catherine meets the viewer with a steady gaze, holding the book and palm frond that identify her as a learned martyr. Her purple silk dress signals royal birth, and the light lifting her figure from the landscape suggests divine inspiration.",
+    "caption": "A young woman with curly auburn hair, a cloth headband and a pearl-drop earring leans on a large book that stands upright on a stone ledge, one hand laid over the other on top. She looks away to the right, past the edge of the dark wall behind her, toward a sunlit valley and blue hills. A palm frond lies along the ledge in front of her.",
     "artistDeathYear": 1654
   },
   "wikidata-Q1054459": {
@@ -5995,9 +5997,10 @@
   },
   "wikidata-Q17276273": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "music"
     ],
-    "caption": "A smiling young woman looks toward the viewer while holding a violin and drawing its bow across the strings. Red and yellow feathers rise above her head, and a patterned sash crosses her yellow robe. Bright light on her face, hands and clothing contrasts with the dark background.",
+    "caption": "A smiling young woman with red and cream plumes in her hair holds a violin against her chest and lays the bow across its strings. A yellow mantle and a white chemise slip from one bare shoulder, and a patterned sash is knotted at her waist. Strong light picks her out against a dark background.",
     "dateDisplay": "1626",
     "year": 1626,
     "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/1107-the-violin-player"
@@ -6188,9 +6191,11 @@
   },
   "wikidata-Q17644450": {
     "tags": [
+      "nsfw",
+      "nude",
       "religious"
     ],
-    "caption": "Christ, wrapped in red drapery, gestures above Saint Roch, who looks upward with a hand on his chest. An angel holds an inscribed tablet, and a dog stands beside the saint’s pilgrim staff and hat. Below the stone ledge, sick and partly unclothed figures reach upward or recline together.",
+    "caption": "Christ in a red cloak leans in from the upper right and points past Saint Roch, who kneels on a stone ledge looking up at him, one hand on his chest. At the left an angel in yellow holds a small board lettered ERIS IN PESTE PATRONVS. Roch's dog stands at his side, by the staff and hat in his hand. Below the ledge, sick men and a bare-breasted woman reach upward or lie tangled on straw.",
     "dateDisplay": "1626",
     "year": 1626,
     "collectionURL": "https://www.flemishmastersinsitu.com/en/venues/saint-martins-church-aalst"
@@ -6198,13 +6203,12 @@
   "wikidata-Q17652393": {
     "tags": [
       "mythological",
-      "nsfw",
-      "nude"
+      "nsfw"
     ],
-    "caption": "Silenus reclines naked on a pale cloth, raising a shallow cup while a companion pours into it from a wineskin. A horned satyr leans over him at the right, and a donkey opens its mouth at the upper left. Strong light picks out the figures against the dark background.",
+    "caption": "A fat, naked Silenus lies on a blue-grey cloth, holding up a shallow cup while a man behind him pours from a skin over his shoulder. A horned figure with pointed ears leans in from the right, a laughing boy in an animal skin sits at left, and a donkey opens its mouth wide at the upper left. A snake, papers, a shell and a tortoise lie on the ground.",
     "dateDisplay": "1626",
     "year": 1626,
-    "collectionURL": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/1500626054"
+    "collectionURL": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD12148305"
   },
   "wikidata-Q1766454": {
     "tags": [
@@ -8123,13 +8127,13 @@
   },
   "wikidata-Q21406066": {
     "tags": [
-      "military",
-      "portrait"
+      "figure",
+      "military"
     ],
-    "caption": "A man turns his head over his shoulder beneath a broad, folded dark cap with long feathers. Light catches one eye, his curled moustache and the bright metal gorget around his neck, while the brim shadows the other side of his face. A sword hilt appears beside his ochre jacket and reddish cloak against a cracked grey wall.",
+    "caption": "A man looks back over his shoulder beneath a broad, folded blue-grey cap with a green feather and a long pale feather shading to tan. The brim shadows his forehead and one eye, while light catches the other eye, his curled moustache and the studded metal gorget at his neck. A sword hilt shows at lower left beside his ochre jacket and reddish cloak, against a cracked grey wall.",
     "dateDisplay": "1626–1627",
     "year": 1626,
-    "collection": "",
+    "collection": "Private collection",
     "collectionURL": "https://www.christies.com/en/lot/lot-5584802"
   },
   "wikidata-Q21422900": {
@@ -12024,12 +12028,12 @@
   },
   "wikidata-Q3206722": {
     "tags": [
-      "portrait"
+      "figure"
     ],
     "dateDisplay": "c. 1626",
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010060266",
-    "caption": "A smiling young woman glances sideways, her dark loose hair framing the face; broad pale strokes mark the folds of her white blouse above a reddish bodice."
+    "caption": "A young woman with loose, tousled dark hair smiles with parted lips and glances sideways to the right. Her white chemise, laid in with quick broad strokes, falls open in a deep V above a red bodice with shoulder straps. Touches of red show in her hair. The background is brown and grey, lighter at the upper right."
   },
   "wikidata-Q3207251": {
     "tags": [
@@ -12960,7 +12964,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Don Carlos stands in black court dress, holding a broad-brimmed hat in one hand and a loose glove in the other. A gold chain crosses his chest, while the pale collar, bare hand and shifting patterns in the fabric keep the dark costume from becoming a single flat shape."
+    "caption": "A young man with a moustache and a pale collar stands full length in black against a plain dark ground. A gold chain runs diagonally across his chest. His bare right hand holds a glove loosely by its tip, and his gloved left hand holds a broad-brimmed black hat at his hip. His shadow falls across the floor beside him.",
+    "dateDisplay": "1626–1627",
+    "year": 1626,
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-infante-don-carlos/b813eb73-28a8-463b-ade3-75de28fe231a"
   },
   "wikidata-Q3399485": {
     "tags": [
@@ -19166,7 +19173,9 @@
     "tags": [
       "religious"
     ],
-    "caption": "Christ hangs dead on the cross under the INRI scroll, his grey-green body streaked with red blood from the nails and the wound in his side. Mary stands at the left in a pale pink head-cloth, grey mantle and purple robe with her hands clasped, and John stands at the right in a green robe and red cloak, gazing up at Christ with his hands folded. A skull and bones lie at the foot of the cross, under a dark sky with a few stars above a low horizon."
+    "caption": "Christ hangs from a rough wooden cross under a torn paper scroll lettered INRI, his greyish body twisted and his knees bent to one side, with long red streams of blood falling from his hands, side and feet. Mary stands at the left in a pale pink head-cloth, grey mantle and purple robe, hands clasped; John stands at the right in a green robe and red cloak, hands folded, looking up. A skull and bones lie among broken wooden wedges at the foot of the cross, under a dark sky scattered with small stars above a very low horizon.",
+    "dateDisplay": "c. 1624–25",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/435817"
   },
   "wikidata-Q7731855": {
     "tags": [
@@ -19540,7 +19549,11 @@
     "tags": [
       "portrait"
     ],
-    "caption": "The cloth merchant Willem van Heythuysen stands full length in a broad black hat and patterned black clothes with a wide white ruff and lace cuffs. One hand rests on the hilt of a sword planted point-down on the floor, the other is set on his hip, and a reddish-brown curtain hangs behind him. At the left, a garden with rose bushes opens beyond, and a single rose lies on the floor at the lower right."
+    "caption": "Willem van Heythuysen stands full length in a broad black hat, a wide white ruff and dark patterned clothes. One hand is set on his hip; the other rests on the hilt of a sword whose point is planted on the floor. A reddish-brown curtain is slung across a columned building behind him. At the left a garden opens out beyond rose bushes, and a single rose lies on the floor at the lower right.",
+    "dateDisplay": "c. 1625",
+    "collection": "Alte Pinakothek, Munich",
+    "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/ZnxwPdvLXg/frans-hals/willem-van-heythuysen",
+    "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q881025": {
     "tags": [
