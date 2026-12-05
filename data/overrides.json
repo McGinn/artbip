@@ -1435,8 +1435,11 @@
   },
   "met-437971": {
     "tags": [
-      "religious"
-    ]
+      "flowers",
+      "religious",
+      "still-life"
+    ],
+    "caption": "A small girl sits between parted pink curtains, her red skirt spread on the floor and a sewing cushion on her lap. Her hands are folded and her eyes turned upward. Around her stand a little table with a book and scissors, a vase of lilies and roses, a basket of white cloth and a pale cup."
   },
   "met-437980": {
     "tags": [
@@ -2630,9 +2633,11 @@
   },
   "rijks-20027805": {
     "tags": [
-      "portrait"
+      "everyday-life",
+      "figure",
+      "religious"
     ],
-    "caption": "The reader holds her book close, its printed words and small illustration rendered with remarkable clarity. Fur, folded fabric and wrinkled skin surround the pale pages, where the heading identifies a passage from the Gospel of Luke.",
+    "caption": "An old woman, seen in profile, bends over a large open book held up in one wrinkled hand. She wears a fur hat over a pale striped headband and a dark robe with a broad fur collar. Light falls on the pages, where lines of print, a heading and a small framed picture stand out against the dark background.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-20027868": {
@@ -2919,7 +2924,8 @@
     "title": "Philip IV of Spain in Brown and Silver",
     "dateDisplay": "c. 1631–1632",
     "year": 1631,
-    "collectionURL": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-philip-iv-of-spain-in-brown-and-silver"
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-philip-iv-of-spain-in-brown-and-silver",
+    "caption": "Philip IV stands full length in front of a red curtain, in a brown suit covered in silver, with white silver-flecked sleeves and a dark cloak hanging from his shoulders. His left hand rests on his sword hilt beside a feathered hat on a red-draped table. His right holds a small folded paper with writing on it."
   },
   "wikidata-Q1090837": {
     "tags": [
@@ -4864,9 +4870,14 @@
   },
   "wikidata-Q14914880": {
     "tags": [
-      "mythological"
+      "mythological",
+      "nsfw",
+      "nude"
     ],
-    "caption": "Apollo receives a kneeling poet as a Muse places a laurel wreath on his head. Below them, a reclining woman personifies the Castalian spring, while winged children carry cups of its water to the surrounding poets."
+    "caption": "On a wooded hillside, a bearded man kneels before a bare-chested young man in a golden robe, who holds out a small cup while a woman sets a laurel wreath on the kneeling man's head. Women and laurel-crowned men in bright robes crowd round. In front, a nude woman reclines above a little waterfall, and winged babies fly overhead.",
+    "dateDisplay": "1630–1631",
+    "year": 1630,
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/parnassus/e8abab9b-b7d5-4756-bcda-48799c4f8321"
   },
   "wikidata-Q14915747": {
     "tags": [
@@ -5218,9 +5229,10 @@
     "tags": [
       "religious"
     ],
-    "caption": "The winged Gabriel steps forward barefoot in white and pale rose garments fastened with gold ornaments. He holds a slender sceptre diagonally across his body and opens his other hand, looking upward beside a leafy tree beneath dark clouds.",
+    "caption": "A winged youth with golden curls strides forward barefoot. He wears a white robe over a pink tunic, with a mauve-pink cloak and gold clasps at the neck, shoulder and waist. He holds a long staff across his body, its tip a knot of gold letters inside a pale ring, and lowers his other hand, open. He looks upward. Behind him are a small leafy tree at the left and a dark, cloudy sky.",
     "dateDisplay": "c. 1631–1632",
-    "year": 1631
+    "year": 1631,
+    "collectionURL": "https://www.museefabre.fr/recherche/musee:MUS_BIEN:3507"
   },
   "wikidata-Q15877622": {
     "tags": [
@@ -5975,10 +5987,11 @@
   "wikidata-Q17275824": {
     "tags": [
       "architecture",
+      "family",
       "interior",
       "religious"
     ],
-    "caption": "Simeon kneels with the infant Christ in his arms, his white beard and richly patterned robe catching the light. Mary sits close beside him as a tall robed figure gestures from the left; rows of onlookers and enormous columns recede into the shadowed temple above and behind the group.",
+    "caption": "In a vast, dark church interior, a shaft of light falls on a small group at lower centre. An old white-bearded man in a gold-patterned robe holds a baby, his face turned upward. Beside him is a young woman in pale blue, and next to her a seated man holds birds at his knee. A tall figure in a plum-red robe, seen from behind, raises a hand at left; crowds fill the steps at right, and an old man sits in a carved chair in the right foreground shadows.",
     "dateDisplay": "1631",
     "year": 1631,
     "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/145-simeon-s-song-of-praise",
@@ -6032,8 +6045,9 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Jacob de Gheyn turns towards us with his lips slightly parted. Light picks out his face and broad white collar against dark clothing and a plain grey-brown background.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A man with jaw-length brown hair and a thin moustache turns his head towards us, lips slightly parted. Light falls on his face and a white pleated collar. Below it he is dressed in black, against a plain grey background that darkens towards the corners.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.dulwichpicturegallery.org.uk/explore-the-collection/051-100/jacob-iii-de-gheyn/"
   },
   "wikidata-Q17429571": {
     "tags": [
@@ -17893,10 +17907,12 @@
   },
   "wikidata-Q5901183": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "A man displays coins in his open palm and places his other hand on the young woman’s shoulder. She continues sewing, looking down at her work; candlelight catches her white clothing and the offered money, holding the two actions close together.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a white neckerchief and blue-grey skirt sits sewing by an oil lamp, eyes lowered to her work. Behind her a man in a fur hat leans in, smiling, one hand holding coins and the other at her shoulder. Under her skirt, coals glow in a foot warmer.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/564-man-offering-money-to-a-young-woman/"
   },
   "wikidata-Q5914606": {
     "tags": [
@@ -18350,7 +18366,9 @@
     "tags": [
       "religious"
     ],
-    "caption": "Saint Andrew, a gaunt old man with white hair and beard, is shown half-length and stripped to the waist against a dark background, a white cloth at his hips. One hand grips a large wooden cross at the right, and the other holds a fish by a cord on a table at the lower left."
+    "caption": "An old man with white hair and beard, bare to the waist with a white cloth at his hips, is set against a dark background, head bowed and eyes lowered. His left hand grips a wooden cross at the right edge; at the lower left his right hand holds a line running into the open mouth of a fish, whose head alone shows in the corner.",
+    "dateDisplay": "c. 1631",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/saint-andrew/68ed413d-2136-4d13-a03c-15f08ce59c1a"
   },
   "wikidata-Q6118863": {
     "tags": [
@@ -19292,12 +19310,14 @@
   },
   "wikidata-Q7759351": {
     "tags": [
+      "narrative",
       "religious"
     ],
-    "caption": "In a dark cave, Christ in a purple robe with a gold sash stands on the edge of a tomb with his right arm raised high. Below him at right, Lazarus, pale and wrapped in a white shroud and head cloth, lifts his head from the grave. At left, Mary Magdalene, lit, with her hands raised, and three old men, two of them in turbans, lean forward to watch, while a sword, a quiver and other belongings hang on the wall above the tomb.",
+    "caption": "In a dark cave, Christ in a violet robe with a gold sash stands on a stone step above an open grave, his right arm raised high. At lower right, Lazarus, pale and wrapped in a white shroud and head cloth, tips back his head with his mouth open. At left, a lit young woman throws up both hands while three men lean in, one of them in a rose turban. A quiver and a sword in a red scabbard hang on the wall at upper right.",
     "collection": "Los Angeles County Museum of Art",
     "dateDisplay": "c. 1630–1632",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://collections.lacma.org/object/29963"
   },
   "wikidata-Q7761325": {
     "tags": [
