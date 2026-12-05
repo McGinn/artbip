@@ -9199,7 +9199,7 @@
       "artist" : "Peter Paul Rubens",
       "artistDeathYear" : 1640,
       "artistSort" : "Rubens, Peter Paul",
-      "caption" : "Rubens paints his own family as a garden idyll — himself, his young wife Helena, and their son, with a macaw and fountain adding flashes of exotic color.",
+      "caption" : "In a garden, a man in a broad black hat and purple cloak stands beside a young woman in a black gown, their hands meeting at the centre. She looks down; a small child in a pale dress, blue-brimmed hat and blue sash reaches up a hand. A stone statue, a fountain, roses and a red and blue parrot surround them.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437532",
       "dateDisplay" : "c. 1635",
@@ -9226,6 +9226,7 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
         "family",
         "group-portrait",
         "portrait",
@@ -9820,7 +9821,7 @@
       "artist" : "Velázquez (Diego Rodríguez de Silva y Velázquez)",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez), Velázquez (Diego Rodríguez de Silva y",
-      "caption" : "A man with thick, dark hair falling to his collar, an upturned moustache and a small beard turns his head to look back at us over his shoulder. He wears a black doublet with a stiff white collar against a plain grey-brown background. He may be Velázquez himself, though this is uncertain.",
+      "caption" : "A man with thick dark hair reaching about to his collar, a moustache curled up at the ends and a small pointed beard looks out at us. His body is turned towards the right while his head turns back towards the viewer. He wears a dark doublet and a stiff, flat white collar, against a plain grey background that grows warmer and browner towards the left edge.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437874",
       "dateDisplay" : "c. 1635",
@@ -12601,7 +12602,7 @@
       "artist" : "Judith Leyster",
       "artistDeathYear" : 1660,
       "artistSort" : "Leyster, Judith",
-      "caption" : "Judith Leyster turns in her chair to look at us with parted lips, a brush in her right hand held towards the canvas on her easel, where a laughing violin player in a blue cap is painted. She wears a white cap, a wide lace-edged white collar and a black bodice with shimmering mauve sleeves. In her other hand she holds a palette, a white cloth and a fistful of brushes.",
+      "caption" : "Judith Leyster turns in her chair to look out at us, her lips parted over her teeth. She wears a white cap, a broad, stiff white collar edged with lace, and a dark bodice with shiny mauve sleeves. Her right arm rests on the chair back, and that hand holds a slim brush. Her other hand grips a palette, a white cloth and a thick bundle of brushes. On the canvas on her easel, a laughing fiddler in a blue cap plays the violin.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/37003",
       "dateDisplay" : "c. 1630",
@@ -12629,6 +12630,8 @@
         "sitelinks" : 7
       },
       "tags" : [
+        "art",
+        "music",
         "portrait",
         "self-portrait"
       ],
@@ -15239,9 +15242,9 @@
       "artistBirthYear" : 1606,
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "The prophet slumps beside gleaming gold vessels while a burning city glows faintly in the distance, grief rendered through posture alone.",
+      "caption" : "An old man in a fur-trimmed robe sits in a dark rocky hollow, his head propped on his hand. Beside him a bowl of gold and silver vessels gleams, and far off at the left a city burns.",
       "collection" : "Rijksmuseum",
-      "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-3276",
+      "collectionURL" : "https://www.rijksmuseum.nl/en/collection/object/Jeremiah-Lamenting-the-Destruction-of-Jerusalem--8e1adedeb8e339890121dc4228dce95d",
       "dateDisplay" : "1630",
       "id" : "rijks-200107946",
       "image" : {
@@ -21528,10 +21531,10 @@
       "artist" : "Diego Velázquez",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez, Diego",
-      "caption" : "Tall dark cypresses rise behind a balustraded terrace, over which a white sheet hangs, above a pale wall whose arched opening is boarded up with planks. Two men in hats stand in front of it between clipped hedges, and a statue stands in a niche in the wall at right.",
+      "caption" : "Tall dark cypresses rise under a grey sky behind a balustraded terrace, over which a white sheet hangs. Below, a pale wall's arched opening is boarded up with planks. Two men in hats stand in front of it between clipped hedges, and a statue stands in a niche in the wall at right.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1133844",
-      "dateDisplay" : "1630",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/view-of-the-gardens-of-the-villa-medici-rome/9b9584d1-6e48-49e0-9c6a-433fc2e1dbb2",
+      "dateDisplay" : "c. 1630",
       "id" : "wikidata-Q1133844",
       "image" : {
         "format" : "jpeg",
@@ -21555,6 +21558,7 @@
         "sitelinks" : 9
       },
       "tags" : [
+        "architecture",
         "figure",
         "landscape"
       ],
@@ -29131,10 +29135,10 @@
       "artist" : "Anthony van Dyck",
       "artistDeathYear" : 1641,
       "artistSort" : "Dyck, Anthony van",
-      "caption" : "A kneeling monk in a white habit takes the Virgin's outstretched hand as an angel in billowing golden drapery leans in beside them and a young man looks on at left.",
+      "caption" : "A kneeling monk in a white habit looks up at the Virgin, who stands in pink and blue and rests her fingertips in his open palm. Behind them a winged angel in a billowing golden cloak holds the monk's wrist, and at the far left a long-haired man looks on with one hand raised.",
       "collection" : "Kunsthistorisches Museum",
-      "collectionURL" : "https://www.khm.at/de/object/303ed4c698/",
-      "dateDisplay" : "1629",
+      "collectionURL" : "https://www.khm.at/en/artworks/the-vision-of-saint-hermann-joseph-with-mary-647",
+      "dateDisplay" : "c. 1629–30",
       "id" : "wikidata-Q16038543",
       "image" : {
         "format" : "jpeg",
@@ -33951,9 +33955,9 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Rembrandt turns his head towards the viewer, with light falling across his forehead, cheek and white collar. His curly hair and dark clothing merge with the shadowed background, while a small highlight catches the metal gorget at his neck.",
+      "caption" : "A young man with a mass of curly brown hair looks straight out of a dark background. Light catches one side of his face while the other half sinks into shadow. A frayed white collar spills over the studded steel gorget at his neck.",
       "collection" : "Germanisches Nationalmuseum",
-      "collectionURL" : "https://www.gnm.de/objekte/selbstbildnis-mit-halsberge",
+      "collectionURL" : "https://objektkatalog.gnm.de/objekt/Gm391",
       "dateDisplay" : "c. 1629",
       "id" : "wikidata-Q18655609",
       "image" : {
@@ -39247,9 +39251,9 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Judas kneels at the right with his hands clasped near his face, while silver coins lie scattered across a bright patch of floor. A richly dressed seated priest extends one hand toward him, surrounded by standing figures. Light also falls on a large open book at the left, while the arched passage behind the group remains dark.",
-      "collection" : "",
-      "collectionURL" : "https://www.themorgan.org/exhibitions/rembrandts-first-masterpiece",
+      "caption" : "In a dim hall, Judas kneels at the lower right with his hands clasped tight, and silver coins lie scattered across a bright patch of floor. Above him a seated priest in a gold-embroidered cape looks down and away, one hand held out toward him. Other richly dressed men crowd behind. At the left, light falls on a large open book on a table; at the upper right, a gold and silver shield hangs from a pillar.",
+      "collection" : "Private collection",
+      "collectionURL" : "https://rkd.nl/images/46431",
       "dateDisplay" : "1629",
       "id" : "wikidata-Q21422900",
       "image" : {
@@ -41231,9 +41235,9 @@
       "artist" : "Diego Velázquez",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez, Diego",
-      "caption" : "Joseph’s brothers present a pale tunic to Jacob, who raises one hand from his seat at the right. Two bare-chested figures stand at the left, with three more men gathered behind the garment. A small black-and-white dog faces them beside a patterned red carpet.",
+      "caption" : "In a tiled hall, two young men hold out a white garment with faint reddish-brown stains toward an old, white-bearded man seated at the right, his feet on a patterned red carpet. He throws up one hand and reaches the other toward them. At the left a bare-backed man turns away with a hand to his head, two more men stand behind, and a small white dog with dark patches barks at the group.",
       "collection" : "Royal Monastery of San Lorenzo de El Escorial",
-      "collectionURL" : "https://www.patrimonionacional.es/coleccion/restauracion/la-tunica-de-jose",
+      "collectionURL" : "https://www.patrimonionacional.es/colecciones-reales/pintura/la-tunica-de-jose",
       "dateDisplay" : "c. 1630",
       "id" : "wikidata-Q2273901",
       "image" : {
@@ -41260,8 +41264,8 @@
       },
       "tags" : [
         "animals",
+        "family",
         "interior",
-        "nude",
         "religious"
       ],
       "title" : "Joseph's Tunic",
@@ -45061,7 +45065,7 @@
       "artist" : "Diego Velázquez",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez, Diego",
-      "caption" : "Apollo, crowned with leaves and surrounded by rays, raises a finger as he addresses Vulcan and four workers in the forge. The men turn toward him with tools still in their hands. A glowing sheet of metal rests on the central anvil, and polished pieces of armor lie at lower right.",
+      "caption" : "A young man in an orange robe, crowned with laurel and with rays of light around his head, raises one finger as he speaks to the men of a forge. Five bare-chested smiths have paused, most of them turning toward him: a bearded man in a white headcloth beside an anvil where a glowing strip of metal lies, one with his back turned, one further back, and two at right. Pieces of armour lie on the floor at right.",
       "collection" : "Museo del Prado",
       "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/vulcans-forge/84a0240d-b41a-404d-8433-6e4e2efd21ab",
       "dateDisplay" : "1630",
@@ -47941,10 +47945,10 @@
       "artist" : "Francisco de Zurbarán",
       "artistDeathYear" : 1664,
       "artistSort" : "Zurbarán, Francisco de",
-      "caption" : "A white ceramic cup of water stands on a silver plate beside a pink rose. Light catches the cup's curved handles, the thin metal rim and the petals reflected below, making three ordinary objects feel unusually still and distinct.",
+      "caption" : "A white cup with two curled handles, filled with water, stands in the middle of a shining metal plate on a brown tabletop. A pink rose lies on the plate's rim at left, its colour reflected in the metal below. Against the dark background, the three objects stand out sharply.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q26526534",
-      "dateDisplay" : "1630",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/francisco-de-zurbaran-a-cup-of-water-and-a-rose",
+      "dateDisplay" : "c. 1630",
       "id" : "wikidata-Q26526534",
       "image" : {
         "format" : "jpeg",
@@ -47969,6 +47973,7 @@
         "sitelinks" : 5
       },
       "tags" : [
+        "flowers",
         "still-life"
       ],
       "title" : "A Cup of Water and a Rose in a Plate of Silver",
@@ -50762,9 +50767,9 @@
       "artist" : "Artemisia Gentileschi",
       "artistDeathYear" : 1654,
       "artistSort" : "Gentileschi, Artemisia",
-      "caption" : "Gabriel kneels at the left with lilies and an arm raised towards the dove in the golden clouds, while Mary bends forward with a hand at her chest.",
+      "caption" : "A winged angel in a billowing orange robe kneels at the left, one arm raised and a stem of lilies in his other hand. Mary, in red and a dark mantle under a thin halo, bows her head towards him with a hand at her chest. Above, a white dove hovers in a burst of golden light.",
       "collection" : "Museo e Real Bosco di Capodimonte, Naples",
-      "collectionURL" : "https://lavenaria.it/sites/default/files/stampa/guide_2024_capodimonte_didascalie_lunghe.pdf",
+      "collectionURL" : "https://artsandculture.google.com/asset/the-annunciation-artemisia-gentileschi/cgHqBBJ49YFEOw?hl=en",
       "dateDisplay" : "1630",
       "id" : "wikidata-Q29018074",
       "image" : {
@@ -54868,10 +54873,10 @@
       "artist" : "Diego Velázquez",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez, Diego",
-      "caption" : "Maria Anna's auburn curls rise above a wide grey ruff, framing her pale face between two distinct textures. Gold-patterned clothing fills the lower part of the portrait, while the plain brown background keeps attention on her steady gaze.",
+      "caption" : "A young woman is shown from the chest up, her head turned slightly to our left and her eyes on us. Tight curls are piled high on her head, with a dark tuft pinned at the crown, and a pearl drop hangs at one ear. A broad, soft ruff rings her neck. Below it, dark lapels flecked with small leaf shapes open over a brown dress with large round motifs, against a plain dark background.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q3292964",
-      "dateDisplay" : "1630",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/maria-anna-of-spain-queen-of-hungary/1e61408f-ef2d-498b-a719-289a1fbd91ff",
+      "dateDisplay" : "c. 1630",
       "id" : "wikidata-Q3292964",
       "image" : {
         "format" : "jpeg",
@@ -57124,9 +57129,9 @@
       "artist" : "Peter Paul Rubens",
       "artistDeathYear" : 1640,
       "artistSort" : "Rubens, Peter Paul",
-      "caption" : "Eve raises her hand to an apple offered by a child-headed serpent in the tree, while seated Adam reaches towards her beneath a red parrot and above a fox at her feet.",
+      "caption" : "Eve, a leafy sprig across her hips, reaches up to take an apple from a curly-haired figure leaning out from behind the trunk, where a dark snake's body coils among the branches. Adam sits at left and reaches out to touch her. A red parrot perches in a tree behind him, and a fox lies behind her legs.",
       "collection" : "Museo del Prado, Madrid",
-      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/adan-y-eva/de0047db-6f8b-4761-a55b-ad41e959cca2",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/adam-and-eve/de0047db-6f8b-4761-a55b-ad41e959cca2",
       "dateDisplay" : "1628–1629",
       "id" : "wikidata-Q3605057",
       "image" : {
@@ -60109,10 +60114,10 @@
       "artist" : "Frans Hals",
       "artistDeathYear" : 1666,
       "artistSort" : "Hals, Frans",
-      "caption" : "A young man looks to one side while extending a hand towards us and holding a skull in the other. His sweeping red feather and loosely painted cloak give the figure an air of performance, while the skull introduces a reminder of mortality.",
+      "caption" : "A young man in a red beret with a long pink-red ostrich feather stands wrapped in a heavy dark cloak, a white collar at his neck and red-brown sleeves beneath. He holds a skull in his left hand and stretches the open fingers of his right hand towards us. His lips are parted and his eyes turn aside, to his left. The background is plain greyish-brown.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q3777363",
-      "dateDisplay" : "1628",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/frans-hals-young-man-holding-a-skull-vanitas",
+      "dateDisplay" : "1626–1628",
       "id" : "wikidata-Q3777363",
       "image" : {
         "format" : "jpeg",
@@ -60142,7 +60147,7 @@
       ],
       "title" : "Young Man holding a Skull (Vanitas)",
       "wikidata" : "Q3777363",
-      "year" : 1628
+      "year" : 1626
     },
     {
       "artist" : "Nicolas Poussin",
@@ -67022,7 +67027,7 @@
       "artist" : "Anthony van Dyck",
       "artistDeathYear" : 1641,
       "artistSort" : "Dyck, Anthony van",
-      "caption" : "Armoured Philistines haul Samson away from Delilah, who reaches towards his face from her couch, while an old woman watches from the shadows and a small dog rears up at the end of the couch.",
+      "caption" : "Armoured soldiers drag a bearded, half-naked Samson away with ropes. He twists back towards Delilah, who leans back on a gilded bench with one arm stretched out to him. An old woman watches from the shadows behind her, a small dog barks beside the bench, and a pair of shears and clumps of hair lie on the floor.",
       "collection" : "Kunsthistorisches Museum",
       "collectionURL" : "https://www.khm.at/en/artworks/the-capture-of-samson-645",
       "dateDisplay" : "1628–1630",
@@ -67051,6 +67056,8 @@
       },
       "tags" : [
         "narrative",
+        "nsfw",
+        "nude",
         "religious"
       ],
       "title" : "The Capture of Samson",
@@ -78999,10 +79006,10 @@
       "artist" : "Artemisia Gentileschi",
       "artistDeathYear" : 1654,
       "artistSort" : "Gentileschi, Artemisia",
-      "caption" : "Lucretia, bare to the waist against a dark background, tips her head back with her eyes turned upward and her lips parted, holding a dagger whose point rests at the side of her chest. Strings of pearls run through her auburn hair and pearl drops hang from her ears, a sheer veil and pale drapery slip from her arms, and her other hand is spread open at lower left.",
+      "caption" : "Lucretia, her breasts bare, emerges from a dark background with her head tipped back, her eyes turned upward and her lips parted. Her right hand holds a dagger level, its point at the side of her breast. Strings of pearls run through her reddish-brown hair and pearl drops hang from her ears. A sheer veil and crumpled white drapery fall from her shoulders and arms, and her other hand is spread open at lower left.",
       "collection" : "J. Paul Getty Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q71254844",
-      "dateDisplay" : "1630",
+      "collectionURL" : "https://www.getty.edu/art/collection/object/109Q8G",
+      "dateDisplay" : "c. 1627",
       "id" : "wikidata-Q71254844",
       "image" : {
         "format" : "jpeg",
@@ -79027,11 +79034,12 @@
       },
       "tags" : [
         "historical",
-        "nsfw"
+        "nsfw",
+        "nude"
       ],
       "title" : "Lucretia",
       "wikidata" : "Q71254844",
-      "year" : 1630
+      "year" : 1627
     },
     {
       "artist" : "Edgar Degas",
