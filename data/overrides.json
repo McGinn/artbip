@@ -3493,8 +3493,9 @@
       "night",
       "religious"
     ],
-    "caption": "A candle between Christ and the seated priest lights their faces and an open book. The priest raises a finger while Christ stands with his hands together; other figures remain in shadow.",
-    "dateDisplay": "c. 1617"
+    "caption": "A candle on a dark-covered table lights two faces at night. At left an old bearded man in a fur-trimmed cap and red cloak sits before an open book, one finger raised. At right Christ stands in a white robe, head bowed and hands crossed. Two men stand behind the seated man; more figures wait in the shadows behind Christ.",
+    "dateDisplay": "c. 1617",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/gerrit-van-honthorst-christ-before-the-high-priest"
   },
   "wikidata-Q1169199": {
     "tags": [
@@ -3869,11 +3870,12 @@
   "wikidata-Q12088934": {
     "tags": [
       "everyday-life",
-      "narrative"
+      "theatre"
     ],
-    "caption": "A laurel-crowned figure in an embroidered red costume and broad lace collar sits between two comic companions. More revelers crowd behind them, while a table laden with food and an open-lidded tankard fills the foreground.",
+    "caption": "A young figure with fair curls, a laurel wreath, a wide lace collar and a red embroidered dress sits at a table, one hand raised. A bearded man in a huge black hat leans in from the left, hung with a garland of food, and at right a man in a red cap looks down. Grinning faces fill the dark background. On the green table lie bagpipes, a tall tankard, a dish of sausages and bread.",
     "dateDisplay": "c. 1616–1617",
-    "year": 1616
+    "year": 1616,
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/436622"
   },
   "wikidata-Q1211030": {
     "tags": [
@@ -6619,10 +6621,10 @@
   "wikidata-Q18642429": {
     "tags": [
       "allegorical",
-      "interior",
-      "nude"
+      "art",
+      "interior"
     ],
-    "caption": "Venus, partly covered by blue drapery, examines a painting shown by Cupid in a room crowded with pictures and sculpted heads. A globe, telescope, jewellery and measuring instruments fill the foreground. Beyond the collection, an arched opening reveals a palace and garden, while a long gallery recedes at the right.",
+    "caption": "Venus, bare but for blue and white drapery across her thighs and legs, sits on a stool and touches the frame of a small painting while a winged Cupid points to it. Around them the room is crowded with pictures, shelves of sculpted heads, a large globe, an armillary sphere, jewellery, coins and measuring instruments, and a telescope mounted on a stand angles across in front of her legs. A double portrait of a man and a woman in ruffs stands on the table at the left. An arch opens on a palace and a fountain, and at the right a long gallery recedes.",
     "dateDisplay": "1617",
     "year": 1617,
     "artist": "Jan Brueghel the Elder and Peter Paul Rubens",
@@ -6953,10 +6955,11 @@
   },
   "wikidata-Q18908121": {
     "tags": [
-      "nude",
+      "animals",
+      "battle",
       "religious"
     ],
-    "caption": "Angels descend through a bright opening in dark clouds above a crush of horses and soldiers. A pale horse rears near the centre as its turbaned rider looks upward. Fallen, partly naked bodies fill the foreground, while mounted figures flee toward the right beneath slanting spears and streaming banners.",
+    "caption": "Winged figures dive through a bright break in dark storm clouds, shafts of light slanting down behind them. Below, a grey horse rears left of centre; beneath it a turbaned man in green and gold topples backwards among the horses, staring upward. Soldiers, horses, spears and banners crowd the middle; dead and half-naked bodies lie across the foreground, and riders flee at the right.",
     "title": "The Defeat of Sennacherib",
     "collection": "Alte Pinakothek",
     "dateDisplay": "c. 1617",
@@ -8888,11 +8891,15 @@
   },
   "wikidata-Q23010133": {
     "tags": [
+      "music",
       "portrait",
       "self-portrait"
     ],
-    "caption": "Artemisia Gentileschi holds a lute across her body, one hand on the strings and the other along its neck. Light travels over her face and blue sleeve, revealing gold embroidery and the soft folds of her head wrap against the dark background.",
-    "artistDeathYear": 1654
+    "caption": "A woman with red-brown hair under a cream, gold-striped head wrap holds a lute across her body and looks back over her shoulder at the viewer. One hand is on the neck of the lute, the other over its strings. Her blue dress, trimmed with gold, is cut low, and the background is dark.",
+    "artistDeathYear": 1654,
+    "dateDisplay": "c. 1615–1618",
+    "collectionURL": "https://artsandculture.google.com/asset/SQE-sCV4lsKC7g",
+    "movement": "Baroque"
   },
   "wikidata-Q2303840": {
     "tags": [
@@ -10489,7 +10496,7 @@
     "year": 1617,
     "collection": "Apsley House, The Wellington Collection, London",
     "collectionURL": "https://www.english-heritage.org.uk/visit/places/apsley-house/history/collection",
-    "caption": "An older waterseller and a boy share their grip on a clear stemmed glass, while a third man drinks in shadow behind them. A large ridged earthenware jar fills the foreground, with droplets on its surface; a smaller greenish jug and a drinking cup stand at the left.",
+    "caption": "An old waterseller in a brown smock and a boy with a white collar both hold a tall glass of clear water. Between their heads, half in shadow, a third man drinks from a glass. A large ridged earthenware jug fills the foreground, and a smaller jug topped by a cup stands on a table at the left.",
     "movement": "Baroque"
   },
   "wikidata-Q2628761": {
@@ -13403,11 +13410,13 @@
   },
   "wikidata-Q3612415": {
     "tags": [
-      "allegorical",
-      "nude"
+      "allegorical"
     ],
-    "caption": "A seated woman holds a compass beneath a small star, her feet resting on clouds. Artemisia painted the figure nude; the sweeping drapery now covering her body was added later by Volterrano, so the image preserves the work of two different hands.",
-    "artistDeathYear": 1654
+    "caption": "A young woman with loose, curling hair holds a round golden bowl in both hands and looks up towards a small white star in the top corner. A sheer pale veil crosses her chest and shoulder, and a heavy grey-blue cloth covers her lap and thighs. Below it her bare legs reach down to a bank of cloud.",
+    "artistDeathYear": 1654,
+    "dateDisplay": "c. 1615–1616",
+    "year": 1615,
+    "collectionURL": "https://www.casabuonarroti.it/museo/collezioni/altre-opere/l-inclinazione/"
   },
   "wikidata-Q3613128": {
     "tags": [
@@ -17525,13 +17534,14 @@
   },
   "wikidata-Q55429769": {
     "tags": [
-      "historical",
       "portrait",
       "religious",
       "self-portrait"
     ],
-    "caption": "Artemisia portrays herself with Catherine’s crown, palm and broken spiked wheel. One hand rests on the wheel at the left while the other holds the palm across her chest; her turned head brings her gaze directly towards us.",
-    "artistDeathYear": 1654
+    "caption": "A young woman in a red dress, a pale cloth wound round her head, turns to look straight out. A gold crown tipped with pearls rises behind the cloth, and a thin halo rings her head. One hand holds a palm frond against her chest; the other rests on a broken wooden wheel fitted with curved iron spikes, cut off by the left edge of the picture.",
+    "artistDeathYear": 1654,
+    "dateDisplay": "c. 1615–1617",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/artemisia-gentileschi-self-portrait-as-saint-catherine-of-alexandria"
   },
   "wikidata-Q555821": {
     "tags": [
@@ -19650,9 +19660,14 @@
   },
   "wikidata-Q9199625": {
     "tags": [
-      "allegorical"
+      "allegorical",
+      "animals",
+      "nsfw",
+      "nude"
     ],
-    "caption": "Four bearded river gods sit with four women by the water, conventionally read as the continents paired with their rivers, though also as the four rivers of paradise. Europe sits raised at the upper left beside the Danube, who grips an oar; the Nile, seen from behind with grain in his hair, holds Africa, a Black woman; America is at the back with the Rio de la Plata, and Asia leans on the Ganges at the right. In the foreground a snarling tigress with suckling cubs faces a crocodile; one child lies face down along the crocodile's back, another peeps out beside a large carved grey urn, and a third reaches up from the water."
+    "caption": "Four bearded river gods and four female figures gather by the water. At the upper left a nude woman sits raised, face to face with a dark-bearded god who holds up an oar. In front of them a white-haired god crowned with ears of maize, seen from behind, puts his arm round a Black woman. At the right a fair-haired woman leans against a white-bearded god, and at the centre back sit a god in a wreath of dark leaves picked out with red, and a young fair-haired woman. In the foreground a snarling tigress with suckling cubs faces a crocodile. One child lies along the crocodile's back, another peeps out beside a large carved grey urn, and a third reaches up from the water.",
+    "dateDisplay": "c. 1615",
+    "collectionURL": "https://www.khm.at/en/artworks/the-four-rivers-of-paradise-1614"
   },
   "wikidata-Q920030": {
     "tags": [
@@ -21328,7 +21343,7 @@
       "military",
       "seascape"
     ],
-    "caption": "A Dutch ship under full sail drives between oared Spanish galleys in a choppy green sea, as men from a wrecked galley struggle in the water in the foreground.",
+    "caption": "A tall Dutch warship under full sail, flags flying, bears down on oared galleys in a rough green sea. At the right a gilded galley tilts and breaks up as the sea washes over the half-naked men crowded among its oars; at the left another galley, packed with men, fires a gun. More ships fight in gunsmoke behind, and buildings stand on a cliff at the far right.",
     "title": "Dutch Ships Ramming Spanish Galleys near Calais, 3 October 1602",
     "artist": "Hendrick Cornelisz Vroom",
     "artistSort": "Vroom, Hendrick Cornelisz",
