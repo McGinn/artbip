@@ -579,7 +579,8 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Danaë reclines on white and gold sheets, reaching toward the shower of gold in which Jupiter enters her chamber, while a winged attendant lifts the dark curtain. Dramatic light makes the figures tangible against the deep shadow."
+    "caption": "Danaë lies back on white sheets, a sheer scarf across her hips, and reaches up toward a shower of gold coins and ribbons. A gold satin cover is heaped behind her and spills over the foot of the bed. At left a winged child pulls back a dark green curtain. A red cover and a gilded bed frame show at lower right.",
+    "year": 1623
   },
   "cleveland-148301": {
     "tags": [
@@ -2868,10 +2869,13 @@
   },
   "wikidata-Q1087226": {
     "tags": [
+      "everyday-life",
       "religious",
-      "still-life"
+      "still-life",
+      "work"
     ],
-    "caption": "A young woman works at a mortar beside fish, eggs and garlic while an older woman gestures behind her. At upper right, Christ visits Martha and Mary in a scene whose relation to the kitchen remains deliberately ambiguous."
+    "caption": "A young woman in an ochre jacket and white cap works a pestle in a metal mortar and looks out at us, while an old woman behind her points a finger her way. Fish, eggs, garlic and a red pepper lie on the table beside a jug. In a framed scene at upper right, Christ sits in a chair, one woman sits low before him and another stands behind. How the kitchen relates to that scene is debated, and so is which of the kitchen women, if either, stands for Martha.",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-christ-in-the-house-of-martha-and-mary"
   },
   "wikidata-Q1087244": {
     "tags": [
@@ -6763,12 +6767,14 @@
   },
   "wikidata-Q18685777": {
     "tags": [
+      "night",
       "religious"
     ],
-    "caption": "The newborn Christ lies on white cloth over straw, his body casting light onto the surrounding faces. Mary lifts the cloth at the right, two young angels lean towards him from the left, and Joseph watches from the shadows behind her. The bright manger stands out against the dark background.",
+    "caption": "At night the newborn Christ lies naked on a white cloth spread over straw, and the light seems to come from him. Mary, at the right, raises both edges of the cloth. From the left two angels, painted as curly-haired boys, lean in smiling, and old Joseph looks down out of the dark behind Mary.",
     "dateDisplay": "c. 1619–1620",
     "year": 1619,
-    "collectionURL": "https://www.uffizi.it/en/artworks/adoration_of_the_child_gherrit_van_honthorst"
+    "collectionURL": "https://www.uffizi.it/en/artworks/adoration_of_the_child_gherrit_van_honthorst",
+    "movement": "Caravaggisti"
   },
   "wikidata-Q18685969": {
     "tags": [
@@ -6811,13 +6817,15 @@
   },
   "wikidata-Q18688386": {
     "tags": [
-      "nude",
+      "figure",
+      "landscape",
       "religious"
     ],
-    "caption": "Saint Sebastian stands bound to a tree, his head tilted upwards and his body pierced by arrows. Blood marks his shoulder and the white cloth tied around his hips. A bow and quiver lie beside the exposed roots, while dark foliage frames a distant landscape beneath a cloudy sky.",
-    "dateDisplay": "1618",
+    "caption": "A nearly naked young man with long hair stands tied to a tree, one arm drawn behind him with a cord at the wrist, his eyes rolled upward and his mouth open. Arrows stick in his upper arm, his side and his hip, and blood runs from the hip wound onto a white loincloth. A bow and a woven quiver full of arrows lie on the roots at lower left; to the right of the trunk, a landscape opens under a dark, cloudy sky.",
+    "dateDisplay": "c. 1618",
     "year": 1618,
-    "collectionURL": "https://search.smb.museum/object/obj-871193"
+    "collectionURL": "https://search.smb.museum/object/obj-871193",
+    "movement": "Baroque"
   },
   "wikidata-Q18689510": {
     "tags": [
@@ -8692,7 +8700,8 @@
     "tags": [
       "religious"
     ],
-    "caption": "The kneeling king presents his gift to the tightly wrapped Christ Child on Mary's lap. Velázquez draws the figures out of the darkness through lit faces and broad passages of white, gold and red, bringing the sacred gathering close to the viewer."
+    "caption": "A young mother in a white headscarf and pink dress holds a swaddled baby on her lap. A man in a heavy ochre cloak kneels before them with a golden cup. Behind him an old man with a white beard, a black man in a red mantle and lace collar, and a youth crowd in from the left; a bearded man stands in shadow at the right. At top left, a dark hill lies under a dim sky.",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-adoration-of-the-magi/7c00aa01-3162-49a7-9e75-4f885a4a2c83"
   },
   "wikidata-Q2274267": {
     "tags": [
@@ -9747,10 +9756,11 @@
       "interior",
       "still-life"
     ],
-    "caption": "An older woman holds a wooden spoon above two eggs cooking in a red earthenware pot, with another egg in her other hand. Beside her, a boy carries a yellow melon and a glass flask. A plate, knife, mortar, onion and ceramic vessels crowd the foreground against the dark kitchen.",
+    "caption": "An old woman in a white headcloth holds a wooden spoon over a red clay pot in which two eggs are cooking, and an egg in her other hand. At left a boy holds a glass flask and a large melon tied with string. A golden mortar and pestle, a knife on a white bowl, an onion and jugs stand in the foreground.",
     "dateDisplay": "1618",
     "year": 1618,
-    "collectionURL": "https://www.nationalgalleries.org/art-and-artists/5531/old-woman-cookingeggs"
+    "collectionURL": "https://www.nationalgalleries.org/art-and-artists/5531/old-woman-cookingeggs",
+    "movement": "Baroque"
   },
   "wikidata-Q247282": {
     "tags": [
@@ -12356,8 +12366,9 @@
     "dateDisplay": "c. 1617",
     "year": 1617,
     "collectionURL": "https://www.sothebys.com/en/auctions/ecatalogue/2014/old-master-british-paintings-evening-l14033/lot.30.html",
-    "caption": "Abraham turns towards the angel, his knife lowered beside Isaac’s leg. The boy remains bound on the wood as the ram appears at the left; the concentrated light makes the pause in the threatened sacrifice unusually clear.",
-    "movement": "Caravaggisti"
+    "caption": "A young winged angel lays a hand on the arm of a bald, white-bearded Abraham, and the two look into each other's faces. Abraham holds a knife over Isaac's thigh, his other hand resting on the boy's head. Isaac half-reclines at the right, bare to the waist, a cord around his wrist. A ram's head shows at lower left, a smouldering log at lower right.",
+    "movement": "Caravaggisti",
+    "collection": "Private collection"
   },
   "wikidata-Q3227448": {
     "tags": [
@@ -13654,14 +13665,19 @@
   },
   "wikidata-Q3636299": {
     "tags": [
-      "mythological"
+      "animals",
+      "battle",
+      "mythological",
+      "nsfw",
+      "nude"
     ],
     "collection": "Alte Pinakothek, Munich",
     "dateDisplay": "c. 1618",
     "year": 1618,
     "artistDeathYear": 1640,
     "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/2mxqZgML8b/peter-paul-rubens/die-amazonenschlacht",
-    "caption": "Riders clash on an arched bridge as horses and fallen warriors tumble towards the river, leaving only a narrow opening beneath the crowded combat."
+    "caption": "Mounted warriors clash at the top of a stone bridge. On the right, horses and riders tumble upside down into the river; naked bodies lie on the bank at lower left, and small figures struggle in the water seen beneath the arch.",
+    "movement": "Baroque"
   },
   "wikidata-Q3641124": {
     "tags": [
@@ -18465,18 +18481,24 @@
   "wikidata-Q64689806": {
     "tags": [
       "everyday-life",
+      "interior",
       "religious",
       "still-life"
     ],
-    "caption": "A young kitchen maid in a white cap and an olive-green jacket leans over a table, one hand flat on the board and the other holding a white jug painted with grey-blue leaves. Around her stand a brass bowl, a white two-handled jar, a dark upturned jug, stacked dishes, a brass mortar and pestle and a garlic bulb, and a basket with a white cloth hangs on the wall. Through a small hatch at upper left, a haloed Christ sits at a table with his followers."
+    "caption": "A young kitchen maid in a white cap and an olive-green jacket leans over a table, one hand flat on the board and the other holding a white jug painted with grey-blue leaves. On the table are a copper bowl, a white two-handled jar, a dark upturned jug, dishes stacked upside down, a metal mortar and pestle and a garlic bulb, and a basket with a white cloth hangs on the wall above. Through a small hatch at upper left, a haloed Christ sits at a table with his followers.",
+    "dateDisplay": "c. 1617–18",
+    "collectionURL": "https://onlinecollection.nationalgallery.ie/objects/8710/kitchen-maid-with-the-supper-at-emmaus"
   },
   "wikidata-Q647202": {
     "tags": [
+      "animals",
       "mythological",
       "nsfw"
     ],
-    "caption": "Medusa's severed head lies on a stone ledge with its face turned upwards, the eyes wide and red-rimmed and the mouth open, its hair a tangle of writhing snakes. Small snakes wriggle out of the pool of blood at the neck, beside a crumpled white cloth. In the foreground a black-and-yellow salamander, two spiders and a scorpion crawl near a tightly coiled snake.",
-    "movement": "Flemish Baroque painting"
+    "caption": "Medusa's severed head lies on its side on a pale ledge, face tilted upwards, the eyes wide and red-rimmed and the mouth open. Snakes coil out of her hair in every direction, and small ones wriggle in the pool of blood at the neck beside a crumpled white cloth. Along the bottom edge are a black-and-yellow salamander and two spiders at the left, a tightly coiled snake, and a small scorpion further right.",
+    "movement": "Flemish Baroque painting",
+    "dateDisplay": "c. 1613–1618",
+    "collectionURL": "https://www.khm.at/en/artworks/the-head-of-medusa-1626-1"
   },
   "wikidata-Q6474124": {
     "tags": [
@@ -19370,9 +19392,14 @@
   },
   "wikidata-Q835699": {
     "tags": [
+      "nsfw",
+      "nude",
       "religious"
     ],
-    "caption": "Christ in a red mantle sits on clouds high in the centre, one arm raised, among a crowd of saints and a woman in a blue mantle. On the left, angels pull the naked blessed upwards, one of them holding out a green wreath. On the right, the damned tumble downwards, driven by Saint Michael and other angels, and at the lower right a horned devil and other monsters seize them beside red flames."
+    "caption": "Christ in a red mantle sits on dark clouds at upper centre, one arm raised, with crowds of robed and half-naked figures to either side and a white dove and an old bearded figure above him. On the left, winged angels haul naked men and women upward, and one in pale blue holds up a green wreath. On the right, bodies tumble down past an armoured angel with a round shield, toward flames, a horned devil and gaping monster heads at the lower right.",
+    "dateDisplay": "c. 1617",
+    "collection": "Alte Pinakothek, Munich",
+    "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/Dj4mkQbL5A"
   },
   "wikidata-Q838074": {
     "tags": [
@@ -19890,7 +19917,10 @@
     "tags": [
       "religious"
     ],
-    "caption": "Christ's pale body is lowered from the cross on a blood-stained white sheet, held from above by Nicodemus, a bearded man at the left, and Joseph of Arimathea, an old man in a turban and fur-lined gold robe at the top. St John, a young man in red on the ladder at the right, leans over Christ's head; the Virgin, in a grey-blue robe and dark veil, reaches up to Christ's side; and Mary Magdalene, kneeling with long golden hair in a rose-pink dress, grasps his arm."
+    "caption": "Christ's pale, limp body is lowered from the cross in a white sheet stained with blood. A bearded man at the left has the sheet over his shoulder, and Christ's raised arm passes behind his head; an old man in a turban and a fur-lined gold robe reaches down from the top; a young man in red stands on the ladder at the right. A woman in grey with a dark veil lays her hand on Christ's side, and a kneeling woman with long golden hair, in a pink silk dress, grips his arm at the wrist.",
+    "dateDisplay": "c. 1617–18",
+    "year": 1617,
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/48163?lng=en"
   },
   "wikidata-Q9391004": {
     "tags": [
