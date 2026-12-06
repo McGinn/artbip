@@ -633,7 +633,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "The wealthy merchant Tieleman Roosterman poses in a sober black suit set off by a broad white collar and lace-edged cuff, one hand gloved. Hals's visible brushstrokes and the sitter's direct, confident gaze animate the formal likeness."
+    "caption": "A man with an upturned moustache and a pointed reddish beard stands in black against a brown wall, a broad pleated white collar at his neck. He looks out with a slight smile. One bare fist rests on his hip over the brim of a black hat; the other hand, in a pale glove, is held at his waist beside a cluster of black ribbon rosettes. Lettering at upper right reads ÆTAT SVÆ 36 / AN° 1634."
   },
   "cleveland-168322": {
     "tags": [
@@ -1073,9 +1073,11 @@
   },
   "met-436839": {
     "tags": [
+      "night",
       "religious"
     ],
-    "caption": "Mary Magdalen clasps her hands over a skull on her lap. A candle burns beside her and appears again in the mirror, its doubled flame illuminating her profile, white blouse and orange-red skirt against the surrounding darkness."
+    "caption": "Mary Magdalen sits in profile with her hands folded on a skull in her lap, looking towards a mirror. A candle burns in front of it and its flame shows again in the glass, lighting her face, white blouse and orange-red skirt against the dark. A string of pearls lies on the table and more jewellery on the floor.",
+    "year": 1640
   },
   "met-436851": {
     "tags": [
@@ -1202,8 +1204,13 @@
   },
   "met-437329": {
     "tags": [
-      "historical"
-    ]
+      "architecture",
+      "historical",
+      "mythological",
+      "nsfw",
+      "nude"
+    ],
+    "caption": "A bearded man in a red cloak stands on a raised platform between columns at left, holding a long staff and lifting the edge of his cloak. Below him, men seize women in blue, green and pink and carry them off across an open square lined with stone buildings. A rider on a rearing white horse and a man raising a dagger are at right; in front, two babies cry on the ground beside a kneeling, half-naked woman clutching her head."
   },
   "met-437372": {
     "tags": [
@@ -1284,9 +1291,12 @@
   },
   "met-437535": {
     "tags": [
+      "animals",
       "mythological",
-      "nsfw"
-    ]
+      "nsfw",
+      "nude"
+    ],
+    "caption": "Adonis, his back bare and a red cloth wrapped about him, steps away to the left with a spear raised, his head turned back to Venus. She sits nude but for a white cloth across her lap, one hand on his back and the other gripping his arm. A winged child hugs his leg, hounds wait at the far left, and a bow and arrows lie on the ground."
   },
   "met-437536": {
     "tags": [
@@ -1854,9 +1864,11 @@
   },
   "nga-41651": {
     "tags": [
+      "animals",
+      "group-portrait",
       "portrait"
     ],
-    "caption": "Henrietta Maria’s blue satin catches the light beside Sir Jeffrey Hudson’s red suit. She reaches toward the monkey he holds; a crown partly tucked into the gold curtain and the massive column frame this intimate gesture with royal display.",
+    "caption": "A woman in a wide black hat and a shining blue satin gown stands on a stone step. One hand rests on a small monkey held up by a boy in a red suit at her side. Behind her are a potted orange tree and a fluted column, and a gold curtain on the right partly hides a pearl crown.",
     "movement": "Baroque"
   },
   "nga-41671": {
@@ -2037,8 +2049,10 @@
   },
   "nga-54386": {
     "tags": [
+      "night",
       "religious"
-    ]
+    ],
+    "caption": "A young woman with long dark hair sits in profile at a table in a dark room, her chin propped on one hand. Her other hand rests on a skull set on a book, with a candle flame just showing behind it. At the left, a framed mirror reflects the skull."
   },
   "nga-56662": {
     "tags": [
@@ -2201,7 +2215,8 @@
   "rijks-200107930": {
     "tags": [
       "figure"
-    ]
+    ],
+    "caption": "A grey-bearded man in a towering white turban looks out at us from a dark background. A gold chain set with stones crosses the turban, and a pearl drop hangs from a clasp at its side. Light catches the turban and the side of his face on our left; the other side falls into shadow. A brown, gold-flecked robe covers his shoulders."
   },
   "rijks-200107934": {
     "tags": [
@@ -2488,7 +2503,9 @@
   "rijks-200109354": {
     "tags": [
       "still-life"
-    ]
+    ],
+    "caption": "A table crowded with oysters on pewter plates, a broken bread roll and a half-peeled lemon. Behind them stand a green roemer, a tall gilt goblet with a lid and a large pewter jug, while a silver tazza lies tipped on its side across a white napkin. Most of it is painted in shades of grey.",
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Still-Life-with-a-Gilt-Cup--4617db9a8506653eb2437fc6bde903fd"
   },
   "rijks-200109383": {
     "tags": [
@@ -2563,7 +2580,8 @@
   "rijks-200138946": {
     "tags": [
       "portrait"
-    ]
+    ],
+    "caption": "An old man with a grey beard, a black skullcap and a broad white ruff stands half-length in a black gown with wide fur facings. One hand lies open on his chest; the other, lower down, holds a pair of limp gloves. At right a large open book stands upright, a black hat lying in front of it. At upper left an inscription reads ÆT 76."
   },
   "rijks-20015859": {
     "tags": [
@@ -2602,7 +2620,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A Van der Borcht nobleman gestures toward a sea battle connected with Dunkirk below. Van Dyck painted the head and hands, while his studio completed much of the costume and setting."
+    "caption": "A man in black with a white ruff stands full length on a balcony, pointing down with his right hand. Above him hangs a large orange-brown curtain bearing a coat of arms. At left, beyond a balustrade, ships lie on the water before a distant town, with smoke billowing beside one of them."
   },
   "rijks-20027070": {
     "tags": [
@@ -2683,7 +2701,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Twenty-year-old Marten Soolmans stands full-length in an expensive black costume with lace collar, bows, cuffs, garters, and shoe rosettes, holding a glove in his left hand. Painted with Oopjen Coppit a year after their marriage, the pair are Rembrandt's only life-size, standing, full-length couple.",
+    "caption": "A young man stands full-length on a floor of pale stone tiles, against a dark wall. He wears a broad black hat, a wide lace collar and a black striped suit with a cloak swung over one shoulder. Silvery ribbon bows decorate his chest and lace frills hang at his knees. His extended hand holds a light brown glove, and huge lace rosettes cover the fronts of his shoes.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-2006398": {
@@ -2697,7 +2715,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Oopjen Coppit holds a black feather fan in her bare hand, its gold chain catching the light. Rembrandt sets her white lace collar and cuffs against a patterned black dress, with pearls, a silver bow and a glimpse of an embroidered shoe marking her wealth.",
+    "caption": "A young woman stands full-length on a tiled floor in a black dress with a wide white lace collar and lace cuffs, a black veil falling behind her. In her right hand she holds a black feather fan with a gold handle and a long gold chain. Pearls circle her neck and wrist, and a pale shoe shows beneath her hem.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q1016012": {
@@ -2886,7 +2904,8 @@
     ],
     "title": "The Sacrifice of Abraham",
     "collectionURL": "https://hermitagemuseum.org/digital-collection/43367",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A winged angel swoops in from the upper left, one hand raised high, the other gripping the wrist of a bearded old man. A curved knife falls from the old man's open hand. His other hand covers the face of a youth lying on his back across a pile of wood, bare but for a cloth round his hips."
   },
   "wikidata-Q107619978": {
     "tags": [
@@ -5832,9 +5851,10 @@
       "night",
       "religious"
     ],
-    "caption": "Men on ladders lower Christ from the cross into waiting arms, his pale body lit against the dark sky. A young figure holds a light beside him; at the right, a white-veiled woman sags into the arms of her companions, while people at the lower left spread a pale cloth on the ground.",
+    "caption": "Men on ladders lower Christ's pale body from the cross in the dark. Beside him a curly-haired youth holds up a dark cap, and the body is brightly lit. At the right, a woman in a white headcloth sinks back into the arms of the people around her. At the lower left, women bend over a long cloth spread on the ground, which glows with light.",
     "dateDisplay": "1634",
-    "year": 1634
+    "year": 1634,
+    "collectionURL": "https://www.hermitagemuseum.org/wps/portal/hermitage/digital-collection/01.+Paintings/43510/?lng=en"
   },
   "wikidata-Q16984993": {
     "tags": [
@@ -5919,10 +5939,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A man in a broad black hat leans forward beside a red-upholstered chair, looking toward the viewer. His open hand extends to the right, while the other rests beside the chair; a wide white lace collar and cuffs contrast with the patterned black clothing and rows of dark bows.",
+    "caption": "A young man in a broad black hat, a wide lace collar and a patterned black suit half-rises, smiling at the viewer. One hand opens out toward the right of the picture; the other rests by a red-upholstered chair at the left. Black bows with small gold-tipped points run down his front.",
     "dateDisplay": "1633",
     "year": 1633,
-    "collectionURL": "https://artsandculture.google.com/asset/portrait-of-a-man-rising-from-his-chair-rembrandt-van-rijn/IQEZ1CqMfVr-ug?hl=en"
+    "collectionURL": "https://webkiosk.taftmuseum.org/objects-1/info/497"
   },
   "wikidata-Q17066005": {
     "tags": [
@@ -8139,10 +8159,11 @@
   },
   "wikidata-Q21372308": {
     "tags": [
-      "nude",
-      "religious"
+      "animals",
+      "religious",
+      "self-portrait"
     ],
-    "caption": "Christ’s pale body and white loincloth stand out on a cross tilted steeply across the dark scene. Men beneath him brace and push the wood, including an armoured figure seen from behind and a man in a blue cap beside Christ’s feet. A richly dressed man wearing a pale turban watches from the left.",
+    "caption": "Christ, pale and crowned with thorns, hangs from a cross tilted steeply across a dark scene, a paper notice nailed above his head. Below, a soldier in armour, seen from behind, reaches up to the cross just below Christ's feet, and a man in a blue-grey beret stands beside Christ's bleeding feet. To the left, a man in a pale turban and a long gold-patterned robe looks straight out.",
     "dateDisplay": "c. 1633",
     "year": 1633,
     "collection": "Alte Pinakothek, Munich",
@@ -8183,15 +8204,16 @@
   },
   "wikidata-Q21448559": {
     "tags": [
+      "family",
       "group-portrait",
       "interior",
       "portrait",
       "work"
     ],
-    "caption": "Jan Rijcksen turns from a ship drawing on a green-covered table as Griet Jans offers him a small note. He holds a pair of dividers, with his other hand resting on the drawing. She keeps one hand on the door’s ring handle; their white collars stand out against dark clothes, with papers, an inkwell and a quill at the left.",
+    "caption": "An old man with a white beard and ruff sits at a green-covered table, a pair of dividers in one hand and his other hand on a drawing. A woman in a white cap and collar leans in from the right and holds out a small written note to him. Her other hand grips the ring handle of a door. Light from a window at the left falls on books, papers, an inkwell with a quill and a long wooden rod.",
     "dateDisplay": "1633",
     "year": 1633,
-    "collectionURL": "https://www.rct.uk/collection/exhibitions/treasures-from-the-royal-collection-mythology-and-regency/the-queens-gallery/the-shipbuilder-and-his-wife-jan-rijcksen-1560/2-1637-and-his-wife-griet-jans-before-1562-1652"
+    "collectionURL": "https://www.rct.uk/collection/405533/the-shipbuilder-and-his-wife-jan-rijcksen-15602-1637-and-his-wife-griet-jans"
   },
   "wikidata-Q21451906": {
     "tags": [
@@ -8317,9 +8339,10 @@
   "wikidata-Q21680682": {
     "tags": [
       "landscape",
-      "religious"
+      "religious",
+      "supernatural"
     ],
-    "caption": "Francis kneels on a rocky ledge with his wounded palms open, his brown habit parted at the wound in his side. Above him at the left, a winged crucified figure appears amid golden clouds. A companion raises an arm below, while a skull and open book lie among the rocks and foliage at the lower right.",
+    "caption": "Francis kneels barefoot on a rocky slope in a brown habit, his hands held open, and looks out at the viewer. At the upper left a crucified figure with grey wings breaks out of dark cloud into golden light. A second man in a brown habit raises an arm and stares upward at the far left; a skull and an open book lie at the lower right.",
     "title": "Saint Francis of Assisi Receiving the Stigmata",
     "dateDisplay": "c. 1633",
     "year": 1633,
@@ -8377,7 +8400,7 @@
       "architecture",
       "religious"
     ],
-    "caption": "Mary holds white cloth beneath the infant Christ at the lower right, while shepherds kneel and bend toward him. A woman approaches from the left with a tray of fruit, her blue drapery billowing. Above, flower-bearing cherubs hover among broken beams and fluted columns; a distant angel and shepherds appear through the opening behind.",
+    "caption": "In a stable built into ruined stone architecture with fluted columns, Mary kneels at lower right, holding a white cloth beneath the baby as he lies on straw; an old bearded man leans in behind her, beside a donkey. Shepherds kneel and bend toward the child, and a woman in billowing blue hurries in from the left with a tray of fruit raised at her shoulder. Five winged infants carrying flowers fly above. Through the opening behind, small figures reel back in a field under a bright break in the clouds.",
     "dateDisplay": "c. 1633–1634",
     "year": 1633,
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/nicolas-poussin-the-adoration-of-the-shepherds"
@@ -12234,7 +12257,10 @@
       "animals",
       "portrait"
     ],
-    "caption": "Queen Margarita of Austria rides a chestnut horse in an elaborate dark dress and a high lace ruff. The dense patterns of her clothing and the horse's covering contrast with the softly painted garden, fountain and distant hills at the left."
+    "caption": "A woman in a huge black dress worked in silver and gold rides a brown horse with white patches, which steps to the left with one foreleg lifted. She wears a wide white ruff and a small hat topped with white feathers. Behind her are a formal garden with a tiered fountain, low hills and a streaky evening sky.",
+    "dateDisplay": "c. 1635",
+    "year": 1635,
+    "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/la-reina-margarita-de-austria-a-caballo/d57469e8-78e3-4633-9620-88df0085cd4b"
   },
   "wikidata-Q3212360": {
     "tags": [
@@ -18642,9 +18668,13 @@
   },
   "wikidata-Q65146651": {
     "tags": [
+      "animals",
       "religious"
     ],
-    "caption": "The Virgin, in a red dress and blue mantle, sits beneath an apple tree holding the Christ Child, who stands on her lap, while Joseph rests his head on his hand in the shadows at the left. To the right a ring of winged children dances hand in hand, and two partridges fly across the sky above them. A blue-and-yellow parrot perches on a branch at the upper left, a sunflower rises behind Mary, and fruit lies on the ground at her feet."
+    "caption": "Mary, in a red dress and blue mantle, sits under an apple tree holding the Christ Child, who stands on her lap and presses against her. She looks round at a group of small angels dancing hand in hand at the right, while Joseph leans his head on his hand in the shadows at the left. Two partridges fly off across the sky, a blue-and-yellow parrot perches in the tree at the upper left, a sunflower rises behind Mary, and fruit lies heaped at her feet.",
+    "dateDisplay": "c. 1630–1632",
+    "year": 1630,
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/48246?lng=en"
   },
   "wikidata-Q6553555": {
     "tags": [
@@ -19756,11 +19786,16 @@
   },
   "wikidata-Q9163852": {
     "tags": [
+      "dance",
       "mythological",
-      "nsfw"
+      "nsfw",
+      "nude"
     ],
-    "caption": "Men and women dance with linked arms in a woodland clearing before a garlanded stone term of a horned, bearded man, traditionally identified as Pan though it may be Priapus. At the left a woman in blue holds up a cluster of grapes over a white bowl raised by a small child, while other children tumble on the grass. At the right a satyr pulls a fallen woman in pale drapery into his embrace as she reaches out a hand, and a wreath of flowers lies in the foreground.",
-    "movement": "Classicism"
+    "caption": "Men and women dance with linked arms under trees before a pale carved figure of a horned, bearded man that ends in a pillar, garlands crossed over its chest. At the left a woman in blue squeezes grapes above a bowl held up by a small child, who wrestles with another child while a third lies face down on the grass. At the right a satyr pulls a fallen woman in pale drapery into his arms as she reaches out a hand. A wreath of flowers lies in the foreground.",
+    "movement": "Classicism",
+    "dateDisplay": "1632–1633",
+    "year": 1632,
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/nicolas-poussin-a-bacchanalian-revel-before-a-term"
   },
   "wikidata-Q9169712": {
     "tags": [
@@ -21570,7 +21605,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Rogier Le Witer sits before a swagged red curtain and a gilded caryatid figure, a broad white ruff at his neck and his black hat held in his left hand.",
+    "caption": "A bearded man in black, with a broad lace collar and white cuffs, stands with one hand resting on the back of a studded green chair and the other low in the folds of his black cloak. Behind him a red curtain hangs before an arch open to blue sky. A golden male herm stands at the right, and at the lower left a small figurine in red breeches stands on a plate on the corner of a table covered with a patterned carpet.",
     "title": "Portrait of Rogier Le Witer",
     "artist": "Jacques Jordaens",
     "artistSort": "Jordaens, Jacques",
@@ -21583,7 +21618,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Catherine Behaghel sits in a black gown and wide pleated ruff on a lion-topped chair, holding a closed fan, before a swagged red curtain and a gilded carved pillar.",
+    "caption": "A woman in a black gown and a broad white ruff sits facing us in an armchair whose back posts end in small carved lions' heads. A closed fan hangs from one hand, and pearls circle her neck and wrists. Behind her a red curtain is slung across an arched niche, and at the right rises a gilded pillar carved with a female figure.",
     "title": "Portrait of Catherine Behaghel",
     "artist": "Jacques Jordaens",
     "artistSort": "Jordaens, Jacques",
