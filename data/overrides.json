@@ -1221,7 +1221,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "The cabinetmaker Herman Doomer turns toward the viewer beneath a broad black hat. Fine strokes pick out his moustache and pleated white collar, while his hand and dark clothing emerge more softly from the brown shadows."
+    "caption": "A man with a moustache and pointed beard looks out at the viewer from under a broad black hat. His near shoulder is at our left, and his chest angles away to our right. A pleated white ruff catches the light at his neck. Below it a lit brown sleeve gives way to a dark buttoned front, a cloak and a hand at its opening, sunk in shadow."
   },
   "met-437394": {
     "tags": [
@@ -1486,7 +1486,8 @@
   "met-438112": {
     "tags": [
       "portrait"
-    ]
+    ],
+    "caption": "A young woman with dark ringlets stands in a saffron yellow dress with a broad white lace collar and cuffs, pearls at her throat and a black sash at her waist. Her hands rest one over the other in front of her. On a dark table at the left sits a gold crown set with pearls, against a plain brown background."
   },
   "met-438144": {
     "tags": [
@@ -2133,16 +2134,18 @@
   },
   "nga-85": {
     "tags": [
+      "figure",
       "portrait"
     ],
-    "caption": "A man with a sweeping moustache and a pearl drop in his ear looks out at us from under a tall dark fur hat banded with gold. A heavy gold chain with a pendant and a dark tassel hangs over the wide fur collar of his cloak, and his left hand grips a gold-topped staff.",
+    "caption": "A man with a sweeping moustache and a pearl drop in one ear looks out from under a tall dark fur hat, ringed with a gold chain and jewel. A heavy gold chain lies over the wide fur collar of his cloak, with a crown-shaped gold pendant and a black tassel at his shoulder. One hand grips a gold-topped staff. A dark crack runs across the grey background at the right.",
     "movement": "Dutch Golden Age painting"
   },
   "nga-88": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "work"
     ],
-    "caption": "A needlewoman bends over the cloth in her hands, her absorbed downward gaze carrying the intimacy of the scene. Velazquez leaves the sewing and parts of the costume in economical, unfinished strokes."
+    "caption": "A woman, seen from the waist up, bends her head over the sewing in her hands. She wears a dark bodice with a low neckline, a white cloth over her shoulders and a touch of red in her brown hair. Her hands rest on a large cushion in her lap, with white fabric spilling down over it."
   },
   "nga-92": {
     "tags": [
@@ -2174,7 +2177,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Under a dark, heavy sky, sunlight falls on a clump of trees and on an arched stone bridge over a river. Two small boats carry figures, one passing beneath the arch and one in the foreground where a man pushes with a long pole. Houses and a cart stand at the left, and a church spire rises in the distance at right.",
+    "caption": "Storm clouds darken the sky, but a shaft of sunlight picks out a clump of pale trees and a cottage beyond an arched stone bridge over a river. In the foreground two men work a small boat, one leaning on a long pole, while another boat passes beneath the arch. A dark house stands at the far left, and a church spire rises in the distance at right.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-200107810": {
@@ -2243,7 +2246,8 @@
     "tags": [
       "portrait"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A young woman with long, curly hair stands in a dark arched doorway and looks out at us. A wide, scalloped lace collar covers her shoulders over a black dress with a gold-trimmed front. Pearls circle her neck and both wrists, and her hand on a carved rail holds a closed fan tied with a ribbon."
   },
   "rijks-200107946": {
     "tags": [
@@ -2272,7 +2276,8 @@
     "tags": [
       "architecture",
       "interior"
-    ]
+    ],
+    "caption": "We look through a tall pointed arch, between two massive grey pillars, into a white church interior. High on the left hangs a large gilded organ with one painted shutter open; a long, dark case hangs from the vault beside it, and a small organ sits in a chapel at right. Below, a woman sits at the foot of the left pillar with two children, and a man in a cloak stands at right, looking up."
   },
   "rijks-200107965": {
     "tags": [
@@ -2470,7 +2475,8 @@
         0.016
       ],
       "sha256": "da0df9ad8afd797c6094621b107de2bece26f5ec867b9c1a0547d12fe1375a76"
-    }
+    },
+    "caption": "A man with tousled brown hair, a reddish moustache and a pointed beard sits sideways on a wooden chair and looks round at the viewer. A broad white lace collar spreads over his black clothes, and at the right edge his hand grips a stick."
   },
   "rijks-200109346": {
     "tags": [
@@ -4948,9 +4954,10 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Winged children dance around a statue of Venus and hover among fruit garlands beneath a broad red cloth. Adult figures gather on either side, while trees, a fountain and distant classical columns extend the wooded setting.",
+    "caption": "A pale statue of Venus stands on a pedestal under a red cloth slung through the trees. Women tend it with a cloth and a flaming brazier, while winged children dance around its base and clamber among fruit garlands overhead. At left, a satyr lifts a woman off her feet and men embrace and kiss nearly naked women; at right, two richly dressed women look on. A grotto fountain and a round, columned temple rise at upper left.",
     "dateDisplay": "c. 1636–1637",
-    "year": 1636
+    "year": 1636,
+    "collectionURL": "https://www.khm.at/en/artworks/the-feast-of-venus-1636"
   },
   "wikidata-Q151047": {
     "tags": [
@@ -5364,10 +5371,11 @@
       "flowers",
       "religious"
     ],
-    "caption": "Saint Elizabeth of Portugal stands crowned against a dark background, holding roses in a fold of her sumptuous skirt. A golden mantle falls behind her blue-green bodice and orange sleeves, with pearls and jewelled bands accenting her clothing.",
+    "caption": "A crowned woman, seen full length, turns toward the right against a dark background and looks out at the viewer. She wears a black bodice banded with gold and dark stones, blue-grey puffed sleeves and overskirt, red sleeves on her forearms and a pearl necklace, with a yellow mantle hanging behind. One hand lifts the edge of a wide rose-brown skirt, where pink roses, small yellow flowers and dark leaves are gathered.",
     "dateDisplay": "c. 1635",
     "year": 1635,
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/saint-elisabeth-of-portugal/70f72f87-85dd-4923-8d05-e4d7940f8c0b"
   },
   "wikidata-Q15971584": {
     "tags": [
@@ -6608,9 +6616,11 @@
   },
   "wikidata-Q18564687": {
     "tags": [
+      "night",
       "religious"
     ],
-    "caption": "Mary Magdalene rests her cheek on one hand and lays the other on a skull in her lap. A smoking oil lamp lights her profile and the books beside her, leaving the surrounding room in deep shadow."
+    "caption": "Mary Magdalen sits in a dark room, her chin propped on one hand and her other hand resting on a skull in her lap. She stares at a tall flame burning in a glass on the table, beside stacked books and a coiled rope. A thin line of smoke rises from the flame.",
+    "collectionURL": "https://collections.lacma.org/object/30854"
   },
   "wikidata-Q1857132": {
     "tags": [
@@ -6710,10 +6720,10 @@
   "wikidata-Q18655576": {
     "tags": [
       "historical",
-      "mythological",
-      "portrait"
+      "mythological"
     ],
-    "caption": "Minerva looks up from an open book, wearing a laurel wreath and a richly embroidered cloak. Her helmet and shield remain in the shadowed background, while warm light picks out her face, pale clothing and the raised texture of the embroidery."
+    "caption": "A woman with long fair hair and a laurel wreath sits at a table, one hand resting on a large open book, and looks up and out. A gold-embroidered cloak falls over a pale grey-blue dress, with pearls at her neck and ears. In the shadows behind her are a shield bearing a face, a spear, a golden helmet and more books.",
+    "collectionURL": "https://www.theleidencollection.com/artwork/minerva-in-her-study/"
   },
   "wikidata-Q18655609": {
     "tags": [
@@ -7617,11 +7627,11 @@
     "tags": [
       "religious"
     ],
-    "caption": "Saint Francis stands in a hooded brown habit, his eyes lifted and his hands hidden inside the sleeves held across his waist. Light falls on one side of his face and the broad folds of his robe. A knotted rope hangs down the front against an almost black background.",
+    "caption": "Saint Francis stands facing us in a pale, hooded habit against an almost black background. His eyes are turned upward and his lips are parted. Light from the left falls on one side of his face and down the long folds of the habit, leaving the other side in shadow. His hands are hidden inside his joined sleeves, a knotted cord hangs at his right side, and the tips of his toes just show below the hem.",
     "title": "Saint Francis of Assisi according to Pope Nicholas V's Vision",
     "dateDisplay": "1635–1640",
     "year": 1635,
-    "collectionURL": "https://www.museunacional.cat/es/colleccio/san-francisco-de-asis-segun-la-vision-del-papa-nicolas-v/francisco-de-zurbaran/011528-000",
+    "collectionURL": "https://www.museunacional.cat/en/colleccio/saint-francis-assisi-according-pope-nicholas-vs-vision/francisco-de-zurbaran/011528-000",
     "movement": "Baroque"
   },
   "wikidata-Q1996494": {
@@ -7897,9 +7907,10 @@
   },
   "wikidata-Q2052008": {
     "tags": [
+      "landscape",
       "religious"
     ],
-    "caption": "Jacob lies asleep on the ground, his head resting on one hand beside a dark rock. His other hand lies open in front of him, and his sandalled feet extend to the left. A broken tree trunk rises behind his brown clothing, beneath a cloudy sky streaked with pale golden light.",
+    "caption": "A bearded man in dark clothes lies asleep across the ground, from his sandalled feet at lower left to his head, propped on one hand, at right of centre. His other hand rests on the earth. Behind him a broken tree trunk rises at a slant from the left edge, with a few leafy branches. Above, a band of pale golden light breaks through a grey, cloudy sky.",
     "title": "Jacob’s Dream",
     "dateDisplay": "1639",
     "year": 1639,
@@ -8293,13 +8304,12 @@
   },
   "wikidata-Q21614706": {
     "tags": [
-      "nude",
       "religious"
     ],
-    "caption": "Christ’s pale body stretches across white cloth in the foreground, his head resting against Mary’s blue cloak. Mary opens both arms while a red-robed figure supports Christ’s wrist. At the right, one angel presses dark fabric to its face beneath a broad gray wing; another clasps its hands above.",
-    "dateDisplay": "1635",
-    "year": 1635,
-    "collectionURL": "https://vlaamsekunstcollectie.be/nieuws/anthony-van-dyck-bewening-van-christus-kmska",
+    "caption": "Christ's body lies stretched out on a white cloth, his head on Mary's pale blue cloak. Mary flings both arms wide and looks upward. At the right a young man in red grips Christ's forearm and points at his hand, while two angels lean in: one hides its face in a dark cloth, the other presses its hands together.",
+    "dateDisplay": "c. 1640",
+    "year": 1640,
+    "collectionURL": "https://kmska.be/en/masterpiece/lamentation-over-dead-christ-2",
     "collection": "Royal Museum of Fine Arts Antwerp"
   },
   "wikidata-Q21619968": {
@@ -8360,9 +8370,11 @@
   },
   "wikidata-Q21711372": {
     "tags": [
+      "flowers",
       "religious"
     ],
-    "caption": "Saint Casilda gathers roses in the folds of her richly patterned gown and turns her face towards us. Zurbarán gives gold ornament, pale cloak and red sleeves distinct textures, making the full-length figure stand out sharply against an empty dark background."
+    "caption": "A young woman with a thin gold halo and a jewelled headband steps forward in a gold-patterned dress with red sleeves, a pale lilac cloak hanging behind her. One hand holds up a fold of the heavy skirt, with a cluster of dark red flowers tucked into it. She tilts her head and looks out at us against a plain grey-brown background.",
+    "collectionURL": "https://www.museothyssen.org/en/collection/artists/zurbaran/saint-casilda"
   },
   "wikidata-Q21712392": {
     "tags": [
@@ -13629,7 +13641,8 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Rubens faces us beneath a broad-brimmed black hat, his bare left hand resting beside the hilt of his sword. The pale collar, face and hand emerge from the dark costume, while a massive column rises behind him."
+    "caption": "Rubens stands with his body turned towards the left of the picture and his eyes on us. He wears a broad black hat, a black cloak and a white ruffled collar. One bare hand rests on the hilt of his sword. The other, in a pale glove, hangs in front of the base of a massive column at the left.",
+    "collectionURL": "https://www.khm.at/en/artworks/self-portrait-1638"
   },
   "wikidata-Q3630735": {
     "tags": [
@@ -18254,9 +18267,15 @@
   },
   "wikidata-Q6057325": {
     "tags": [
-      "landscape"
+      "architecture",
+      "landscape",
+      "religious",
+      "seascape"
     ],
-    "caption": "An imaginary harbour of Ostia opens between tall classical buildings towards a hazy sun low on the horizon, with a distant lighthouse, a round tower and tall-masted ships at anchor. Boatmen load rowing boats at the water's edge on the left, while on the stepped quay to the right a crowd gathers to see Saint Paula off, among them a veiled woman in a long brown cloak, children and a seated man holding out his hand."
+    "caption": "A harbour opens between a columned portico on the left and a tall palace on the right, towards a hazy glow on the horizon where a slender lighthouse stands. A galleon rides at anchor by a round, battlemented tower. Boatmen load rowing boats at the lower left, while on the stepped quay at right a crowd gathers, among them a woman in a long brown veil and cloak, a woman in blue, children and a seated man holding out his hand.",
+    "dateDisplay": "c. 1639",
+    "year": 1639,
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-embarkation-of-saint-paula/1104a62a-edeb-4449-ab0b-7f8c57edee3a"
   },
   "wikidata-Q605863": {
     "tags": [
@@ -18413,7 +18432,8 @@
       "mythological",
       "nsfw"
     ],
-    "caption": "Saturn, an old man with long grey hair and beard, naked but for a dark cloth about his hips, stands on clouds and bites into the chest of a screaming infant held against his arm, blood running from the wound. With his other hand he grips a tall scythe whose curved blade shows at top left. Three stars shine in the dark sky above."
+    "caption": "A grey-haired, bearded old man, naked but for a dark cloth across his hips, stands on clouds and bites into the chest of a screaming infant he holds against him. Blood shows at the bite. His raised other hand grips a long scythe whose curved blade appears at top left. Three stars shine in the dark sky above.",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/saturn-devouring-a-son/d022fed3-6069-4786-b59f-4399a2d74e50"
   },
   "wikidata-Q613390": {
     "tags": [
@@ -19118,7 +19138,9 @@
     "tags": [
       "religious"
     ],
-    "caption": "Philip’s outstretched arms are bound to a beam as men haul on ropes to raise him. His pale body hangs against an open blue sky, while onlookers gather below, some absorbed in the execution and others turning away."
+    "caption": "A nearly naked man, a dark green cloth across his hips, hangs by his wrists, which are bound to the ends of a crossbar being hoisted on ropes in front of a tall wooden post. At left, men haul on ropes; at right, a man in red grips his leg. Onlookers crowd both edges under a wide blue sky with white clouds.",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/wd/a221ea0e-d38c-4018-be83-af9119458701",
+    "movement": null
   },
   "wikidata-Q729194": {
     "tags": [
@@ -19221,7 +19243,8 @@
     "tags": [
       "portrait"
     ],
-    "caption": "The court jester identified as Juan Calabazas sits low in a dark greenish suit and cloak with a broad white lace collar and lace cuffs, his hands clasped over one raised knee. He grins with narrowed, squinting eyes. A gourd lies on its side on the floor at the left and another stands at the right, and a small glass of red liquid sits at the lower right, against a plain brown wall."
+    "caption": "A man in a dark olive-green suit with a broad white lace collar and lace cuffs sits low in the corner of a room, one knee drawn up and his hands clasped on top of it. He smiles, his head tipped a little and his eyes narrowed. A shiny pale gourd lies on its side at the left, a brown gourd stands upright at the right, and a small glass of red liquid sits at the lower right.",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-buffoon-calabacillas/f5b4b198-ea59-480e-b30b-8e599cda31db"
   },
   "wikidata-Q7571529": {
     "tags": [
@@ -19695,7 +19718,7 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Rembrandt shows himself half-length with curly shoulder-length hair, looking at us from under a black beret topped by a tall white plume and a curling golden-brown feather, fastened with a gold clasp. He wears a dark velvet cloak edged with gold embroidery, a metal neckband and gold chains, one hanging down to a medallion at his chest. His shadow falls on the grey wall to the right.",
+    "caption": "Rembrandt shows himself half-length, his body angled toward our left and his face turned to us, with long curly hair under a dark velvet beret. A tall white plume rises from a jewel at the front of the beret, and a curling golden feather sweeps out from behind the hat on the left. He wears a heavy cloak with an embroidered border, a metal collar at his neck and gold chains, one ending in a round medallion on his chest. His shadow falls on the wall to the right.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q9015206": {
@@ -20056,10 +20079,13 @@
   },
   "wikidata-Q9387720": {
     "tags": [
+      "landscape",
+      "nude",
       "religious"
     ],
-    "caption": "In a rocky valley under a grey, cloudy sky, Moses, in blue and red, points upwards beside Aaron in white, while a crowd of Israelites raise their hands towards them. At the left a young woman in blue gives her breast to an old woman in yellow, and a young man bends to an old man lying on the ground. At the right, people kneel and stoop to gather manna from the earth, among them a woman in yellow with a child on her back; tents stand in the valley behind, and a natural rock arch rises at the left.",
-    "movement": "Classicism"
+    "caption": "A crowd of Israelites fills a rocky valley under a cloudy sky, with tents and hills in the distance. Near the centre a bearded old man points upward beside another old man in a pale hooded robe, and people around them lift their hands. At the left a young woman offers her bare breast to a kneeling woman, with a small child beside them, and a young man bends over an old man lying on the ground. Two youths grapple in the foreground, people at the right stoop over the ground or hold out a dish, and an arch opens through the rocks at the upper left.",
+    "movement": "Classicism",
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062511"
   },
   "wikidata-Q9389444": {
     "tags": [
@@ -20465,9 +20491,10 @@
   },
   "rijks-200109288": {
     "tags": [
+      "family",
       "religious"
     ],
-    "caption": "Old Isaac, in a fur-trimmed red robe, raises a hand over Jacob's head and touches his gloved hand, while Rebecca leans in behind them and a roast dish waits on the table at left.",
+    "caption": "Old Isaac, in a fur-trimmed red robe, sits up in bed with his eyes almost shut. He raises one hand beside the head of Jacob, who leans on the bed in a striped blue-green coat, and rests the other on Jacob's brown-gloved hand. Rebecca, hooded, bends in behind Isaac. At left a roast bird lies on a plate on a white-covered table; a turban sits in the lower left corner.",
     "title": "Isaac Blessing Jacob",
     "artist": "Govert Flinck",
     "artistSort": "Flinck, Govert",
@@ -21339,7 +21366,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Duijfje van Gerwen looks out from beneath a lace-edged white cap, a broad pleated millstone ruff framing her face above a black dress patterned in gold.",
+    "caption": "A woman with dark hair looks out at the viewer, a white cap with a frilled edge set far back on her head. A huge pleated ruff spreads beneath her chin, with a band of white lace below it. Her black dress is patterned with olive-gold leaves and flowers, and the slashed sleeves show silvery-grey fabric. The background is plain brown.",
     "title": "Portrait of Duijfje van Gerwen",
     "artist": "Frans Hals",
     "artistSort": "Hals, Frans",
