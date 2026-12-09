@@ -494,9 +494,11 @@
   },
   "cleveland-128842": {
     "tags": [
+      "animals",
+      "night",
       "religious"
     ],
-    "caption": "Peter sits with clasped hands beside a rooster, recalling his denial of Christ before the bird crowed. The lantern at his feet lights his face, fingers and robe, drawing a small circle of warmth within the dark room."
+    "caption": "An old bearded man in a dark robe sits with his hands clasped, looking up, a tear on his cheek. Beside him a rooster sits on a ledge. On the floor at left a lantern with a pointed, patterned top glows beside his bare legs and sandalled feet."
   },
   "cleveland-135185": {
     "tags": [
@@ -599,8 +601,11 @@
   },
   "cleveland-150389": {
     "tags": [
+      "family",
       "religious"
-    ]
+    ],
+    "caption": "On a broad flight of stone steps, a woman in a red dress and blue mantle holds a curly-haired baby standing on her lap. From the left a naked child holds up an apple to him, while an older woman in a white headcloth and yellow mantle leans in behind. At right a bearded man in a dark cloak sits in shadow, bent over a tablet. Columns, a large urn of plants, a tree hung with orange fruit and a blue sky with white clouds rise behind. On the lowest step stand a basket of fruit, a metal vase and a small chest.",
+    "collectionURL": "https://www.clevelandart.org/art/1981.18"
   },
   "cleveland-151904": {
     "tags": [
@@ -1268,9 +1273,10 @@
   },
   "met-437455": {
     "tags": [
+      "family",
       "religious"
     ],
-    "caption": "Mary and the Christ Child form a bright foreground group with Saints Anne and Catherine of Alexandria, while Joseph and another figure recede into shadow. A woven basket of fruit glows at the lower right, grounding the sacred gathering in ordinary detail."
+    "caption": "A young woman in a white blouse and golden-yellow mantle kneels to kiss the outstretched hand of the Christ Child, who sits naked on a white cloth in the lap of Mary, dressed in red and blue. Behind them, in dimmer light, Joseph stands at upper right and an old woman in a headscarf at upper left holds a basket of peaches and grapes and a pink rose. On the tiled floor at lower right is a wicker basket of cloths and an embroidery cushion. Nobody has a halo."
   },
   "met-437490": {
     "tags": [
@@ -2282,8 +2288,10 @@
   "rijks-200107965": {
     "tags": [
       "architecture",
-      "interior"
-    ]
+      "interior",
+      "religious"
+    ],
+    "caption": "A whitewashed church seen down its length, under a ceiling of wooden beams and braces. Light falls on round columns and bare walls. Small figures sit in the pews and on the floor while a preacher stands in a raised pulpit. A grey stone tomb stands at right, and an inscribed slab lies in the floor at the bottom edge."
   },
   "rijks-200107988": {
     "tags": [
@@ -2294,9 +2302,11 @@
   },
   "rijks-200108007": {
     "tags": [
+      "art",
       "everyday-life",
       "interior"
-    ]
+    ],
+    "caption": "A dim studio lit by a high latticed window. In the left foreground a youth in a white headband sits with a drawing board on his lap. Farther back a painter works at an easel near a standing nude man, while two men in black hats look on. At centre right a youth sits drawing beneath a tall muscled figure with one arm raised. Plaster heads and broken statues lie heaped across the right foreground."
   },
   "rijks-200108012": {
     "tags": [
@@ -2338,7 +2348,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Three-year-old Helena van der Schalcke stands alone in a silk dress adorned with bows and carries a small straw purse. Her adult-like finery contrasts with the walking reins still visible at her back."
+    "caption": "A small girl in a white cap and a long white dress stands alone on a bare floor against a dark background. A yellow basket on dark green straps hangs from her right arm, and in that hand she holds a red carnation. Small red bows are tied at her shoulders."
   },
   "rijks-200108277": {
     "tags": [
@@ -2605,7 +2615,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Rembrandt concentrates the light on the face of Ephraim Bueno, a Jewish physician, poet, and translator. This small painted study for an etched portrait leaves the clothing and hands comparatively coarse."
+    "caption": "A bearded man in a tall black hat with a wide brim looks out from a dark brown ground, shown half-length in a black coat with a broad white collar. At the bottom his hand, in a white cuff, rests on a dark rail that rises from beneath the cuff toward the right edge. The light falls on his face, collar, cuff and hand."
   },
   "rijks-20026546": {
     "tags": [
@@ -2668,7 +2678,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Abraham de Potter, an Amsterdam silk merchant, stands soberly dressed in black with an unfashionably stiff pleated ruff. Fabritius sets the conventional pose against a weathered plaster wall and adds a painted nail above his signature as a small illusionistic surprise."
+    "caption": "A balding man with dark hair, an upturned moustache and a pointed grey beard is seen half-length in black, turned to the right, his hands folded over his stomach. A large white pleated ruff circles his neck. Behind him is a mottled, worn plaster wall. At upper right, lettering names him and the painter, and a small painted nail juts out among the words."
   },
   "rijks-20028104": {
     "tags": [
@@ -3593,10 +3603,12 @@
   },
   "wikidata-Q11695670": {
     "tags": [
+      "figure",
       "portrait"
     ],
-    "caption": "A young woman in a broad black hat rests her hands over the lower edge of a painted frame. Her fingers appear to cross the boundary of the picture, bringing Rembrandt's figure unusually close to the viewer.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a wide black hat looks straight out, a pearl drop at her ear and long red-brown hair over her shoulders. She wears a red and gold dress with gold chains at the neck and a broad gold belt. Both her hands rest on the dark lower edge of a frame; on the right, the fingers curl over its front. A small red 207 is painted at the top left.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://kolekcja.zamek-krolewski.pl/obiekt-1523-dziewczyna-w-ramie-obrazu"
   },
   "wikidata-Q1170194": {
     "tags": [
@@ -7279,14 +7291,15 @@
     "tags": [
       "religious"
     ],
-    "caption": "Rebecca stands in blue with a hand on her chest as Eliezer addresses her beside the well. Around them, women carry and fill water jars; Poussin links their varied poses through bright draperies, gestures and the orderly lines of the architecture."
+    "caption": "Beside a stone well, a bearded man in a white turban and a golden-yellow robe holds up a small ring to a young woman in blue, who lays a hand on her chest. Women with water jars fill the scene on both sides, and a stone ball stands on a tall pedestal at the right. Behind them are a town of tall buildings, wooded slopes and distant blue hills.",
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062436"
   },
   "wikidata-Q19820184": {
     "tags": [
       "historical",
       "seascape"
     ],
-    "caption": "Cleopatra, in a deep blue dress, stands with her attendants on a stone quay as a man in red approaches. Workers handle small boats at the water's edge, beneath the tall masts of ships on the left. A columned building and trees rise on the right, while low golden light stretches across the harbor toward a hazy horizon.",
+    "caption": "Cleopatra, in a deep blue dress, stands with her attendants on a stone quay. Further right, near a stone gateway, a man in a red cloak gestures with one hand. Workers handle small boats at the water's edge, beneath the tall masts of ships on the left. A columned building and trees rise on the right, while low golden light stretches across the harbor toward a hazy horizon.",
     "title": "Cleopatra Disembarking at Tarsus",
     "dateDisplay": "c. 1642–1643",
     "year": 1642,
@@ -8228,10 +8241,13 @@
   },
   "wikidata-Q21451906": {
     "tags": [
+      "animals",
+      "family",
       "landscape",
+      "night",
       "religious"
     ],
-    "caption": "A small group rests beside a bright fire beneath trees at the left, with nearby figures and animals emerging from the darkness. The fire and seated figures reflect in the water across the foreground. A large building with tiny lit windows stands on the distant hillside below a broad, pale opening in the cloudy night sky.",
+    "caption": "Under a large tree at the lower left, a small group sits by a bright fire: a woman holding a child, a man in a red cap, and a figure crouching at the flames. Animals and a standing figure loom in the dark beside them, and the fire shines back from a pool in the foreground. On the hill above, a dark building shows a few lit windows under a cloudy night sky with a pale gap at the top left.",
     "dateDisplay": "1647",
     "year": 1647,
     "title": "Landscape with the Rest on the Flight into Egypt",
@@ -9341,7 +9357,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "The Virgin bows her head and presses her hands together before a plain dark background. A white veil frames her downcast face and crosses her shoulders. Brilliant blue drapery wraps around her torso, with parts of a red garment visible at the neckline and wrists.",
+    "caption": "The Virgin, in a white veil, bows her head over hands pressed together in prayer, against a plain dark background. The white cloth also wraps her shoulders and chest. A bright blue mantle falls over both shoulders and around her body, and red shows at her neckline and sleeves.",
     "dateDisplay": "1640–1650",
     "year": 1640,
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/sassoferrato-the-virgin-in-prayer"
@@ -12912,9 +12928,11 @@
   },
   "wikidata-Q3380051": {
     "tags": [
+      "military",
       "portrait"
     ],
-    "caption": "Philip IV stands in a rose-red costume covered with silver embroidery, holding a baton and a broad-brimmed black hat. At a distance the decoration looks precise; closer up, quick touches of pale paint break into a lively surface around the still face."
+    "caption": "Philip IV stands turned towards our left, his face turned back to look at us, against a plain dark brown background. He wears a red coat worked with silver, silver sleeves and a wide, scalloped white collar, and a red cloak hangs from his left shoulder, on our right. One hand grips a long, pale baton; the other holds a black hat low in front of him, and a sword hilt shows at his hip.",
+    "collectionURL": "https://collections.frick.org/objects/271"
   },
   "wikidata-Q3387944": {
     "tags": [
@@ -15403,7 +15421,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A man in black sits beside an oversized open book, with more volumes, loose papers and an inkwell below. His face and the pale pages stand out against the subdued rocky landscape, giving the portrait a concentrated, still presence."
+    "caption": "A man in black, with a wide black hat, holds open a huge book, his fingers lifting the edges of its pages as he looks out at us. At his feet lie more books, one of them open, and an inkwell with a quill stands on another. Behind him, hills and a pointed mountain rise under a grey, cloudy sky.",
+    "dateDisplay": "c. 1640",
+    "year": 1640,
+    "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/bufon-con-libros/0e15421d-e184-4059-aad4-d0073fd316a3"
   },
   "wikidata-Q3907473": {
     "tags": [
@@ -16035,10 +16056,13 @@
   },
   "wikidata-Q3944474": {
     "tags": [
+      "family",
+      "interior",
       "religious"
     ],
-    "caption": "Mary pauses over an open book to lift the covering of Christ’s cradle, while Joseph works in the shadows behind her. Little angels descend at the upper left, bringing a sacred presence into the warm, closely observed household.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a white head-cloth and a red dress sits with a large open book in one hand. With the other she holds up the edge of a cloth draped over the hood of a wicker cradle, where a baby sleeps under a red cover. Behind her a bearded man bends over a long-handled tool, with more tools hanging on the wall. Winged infants fly down out of the dark at upper left, and a small fire burns at the lower right edge.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/43400?lng=en"
   },
   "wikidata-Q3945240": {
     "tags": [
@@ -19146,8 +19170,9 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A court jester, traditionally thought to be Sebastián de Morra but now identified by the Prado as the jester known as el Primo, sits on the floor against a plain brownish wall and stares straight out at us. His legs point towards us so that the pale soles of his shoes face the viewer, and his closed hands rest on his thighs. He has dark hair and a full beard, and wears a green doublet with white lace collar and cuffs under a red cape edged in gold.",
-    "title": "The Buffoon El Primo"
+    "caption": "A bearded man with short dark hair sits on a bare floor against a dark brownish wall and looks straight out at us. His legs stretch towards the viewer, so the pale soles of his shoes face us, and his fists rest at his belt, just above his lap. He wears a green buttoned coat with white lace-edged collar and cuffs under a loose red garment trimmed with gold.",
+    "title": "The Buffoon El Primo",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-buffoon-el-primo/cc7a8493-e2ff-4d33-a0d0-91d7dc210d5a"
   },
   "wikidata-Q732011": {
     "tags": [
@@ -19286,9 +19311,11 @@
   "wikidata-Q7731855": {
     "tags": [
       "architecture",
-      "mythological"
+      "religious",
+      "seascape"
     ],
-    "caption": "The Queen of Sheba, wearing a crown and a red dress, comes down the steps of a columned palace at the right with her attendants, while two men in the foreground carry a chest into a rowing boat. Ships lie at anchor in the harbour, one moored beside ruined columns at the left and another near a round tower and a bridge. The sun sits low over the sea left of centre, lighting the clouds and the rippling water."
+    "caption": "A harbour at sunrise, with the sun low over the sea just left of centre. At the right the Queen of Sheba, crowned and in red, comes down the steps of a columned building among her attendants, while in the foreground two men lift a chest into a rowing boat. A ruined portico frames tall ships at the left; a round tower and an arched bridge stand beyond the quay.",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/claude-seaport-with-the-embarkation-of-the-queen-of-sheba"
   },
   "wikidata-Q7733345": {
     "tags": [
@@ -19641,9 +19668,13 @@
   },
   "wikidata-Q8774031": {
     "tags": [
+      "night",
       "religious"
     ],
-    "caption": "One woman holds a tightly swaddled baby while her companion shields the candle with a raised hand. The hidden flame lights the child’s face and the broad red dress, leaving the surrounding room almost entirely dark."
+    "caption": "A young woman in a red dress holds a tightly swaddled, sleeping baby on her lap. Beside her, an older woman in a dark cloak raises one hand in front of a candle, hiding its flame. The light falls on the child's face and wrappings; behind the two women there is only darkness.",
+    "dateDisplay": "c. 1645",
+    "year": 1645,
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/00000075381"
   },
   "wikidata-Q8777422": {
     "tags": [
@@ -20042,11 +20073,13 @@
   },
   "wikidata-Q9364415": {
     "tags": [
+      "figure",
       "portrait"
     ],
-    "caption": "An old man with a full grey beard and a soft black cap sits at a table, holding a quill beside an open, well-thumbed book. He wears a fur-lined brown cloak over a dark tunic, with a gold chain across his chest, and gazes off to the left against a plain brown wall.",
+    "caption": "An old man with a full grey beard and a soft black cap sits at a desk, holding a quill beside a thick, open book with ragged pages that rests on a fringed red cloth. He wears a fur-lined brown robe over a dark tunic, with a gold chain of large ornate links across his chest, and looks off to the left against a mottled brown wall.",
     "collection": "Royal Castle in Warsaw",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://kolekcja.zamek-krolewski.pl/obiekt-1522-uczony-przy-pulpicie"
   },
   "wikidata-Q9372002": {
     "tags": [
@@ -20478,9 +20511,10 @@
   "met-435908": {
     "tags": [
       "literary",
+      "mythological",
       "seascape"
     ],
-    "caption": "Flames and smoke rise from the prow of a tall ship as women in bright robes gesture on a sandy shore, while more ships flying red and gold pennants fill the bay.",
+    "caption": "Smoke and flames rise from a large carved ship in the middle of a bay. On the sandy beach in front, women in bright robes walk and gesture, some carrying torches, while figures in a small boat push off from the shore. Tall ships flying red pennants lie at left, and tents stand below the hills at right.",
     "title": "The Trojan Women Setting Fire to Their Fleet",
     "artist": "Claude Lorrain",
     "artistSort": "Lorrain, Claude",
@@ -21254,7 +21288,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A young man with long brown hair raises a pale hand to his chin, his face and white ruffled cuffs lit sharply against a deep, dark background.",
+    "caption": "A young man with long reddish-brown hair stands against a dark background and looks straight out. The fingertips of his right hand touch his chin, a black ribbon tied at the white cuff. His left fist rests at his hip, a fold of blue-grey cloth over that forearm, and full white sleeves show from his grey-brown coat.",
     "title": "Portrait of Joseph Deutz",
     "artist": "Michiel Sweerts",
     "artistSort": "Sweerts, Michiel",
@@ -21520,7 +21554,7 @@
       "animals",
       "landscape"
     ],
-    "caption": "A dark bay horse stands by a wooden gate looking out over a flat meadow toward a distant town, while a pale grey horse waits beneath a tree at left and cattle graze far off.",
+    "caption": "A dark brown horse stands by a wooden gate looking out over a flat meadow toward a distant town, while at left a pale grey horse faces the viewer in front of dark trees, and cattle graze far off.",
     "title": "Two Horses in a Meadow near a Gate",
     "artist": "Paulus Potter",
     "artistSort": "Potter, Paulus",
@@ -21580,7 +21614,7 @@
       "group-portrait",
       "portrait"
     ],
-    "caption": "Frederick Henry in armour stands beside his consort Amalia of Solms in black silk and their three young daughters in white, gold and blue, beneath a swagged curtain with putti above.",
+    "caption": "A grey-haired man in armour stands at the left, one gloved hand on a baton resting on a draped table that holds a helmet. Two winged children above him hold out leafy branches. To the right a woman in a dark gown with pale sleeves stands with three girls in pale, golden and blue dresses, on a chequered floor before a balustrade, columns, heavy drapery and open sky.",
     "title": "Frederick Henry, his Consort Amalia of Solms, and their Three Youngest Daughters",
     "artist": "Gerard van Honthorst",
     "artistSort": "Honthorst, Gerard van",
