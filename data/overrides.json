@@ -1237,9 +1237,10 @@
   },
   "met-437395": {
     "tags": [
+      "military",
       "portrait"
     ],
-    "caption": "A plumed hat, richly tooled sword belt and fur-trimmed costume emerge from the surrounding dark as the standard bearer grips his flagstaff. Rembrandt's vigorous handling models the face, hair and details with concentrated force."
+    "caption": "A white-haired man in a broad black hat with a large white plume stands three-quarter length, holding a long wooden staff in his left hand. A wide gold sword belt crosses his chest over a dark green sash, and rows of gold buttons run down his right sleeve and coat. His other hand holds a glove. A striped red and gold cloth hangs in folds behind his head at upper left; the rest of the background is dark."
   },
   "met-437397": {
     "tags": [
@@ -1400,7 +1401,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "María Teresa's formal wig spreads wide around her solemn young face, its rows of silver butterfly ribbons flickering against the dark ground. Velázquez's compact likeness was made as a model for assistants producing official portraits of the infanta."
+    "caption": "A girl with a pale face and pink cheeks is framed by a wide mass of crimped brown hair. Grey fan-shaped ornaments, picked out with flicks of white, are set through the hair, most of them on the right. A white collar runs across the bottom of the canvas, against a dark background."
   },
   "met-437874": {
     "tags": [
@@ -2069,9 +2070,12 @@
   },
   "nga-576": {
     "tags": [
-      "seascape"
+      "historical",
+      "landscape",
+      "transport"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "Ships of the Dutch fleet gathered at Dordrecht in July 1646 crowd a calm river under a great bank of sunlit cloud. At right, a drummer and a crowd stand on the deck of a large sailing boat with a rowboat alongside; at left, the town and a tall church tower rise in the haze."
   },
   "nga-60": {
     "tags": [
@@ -2352,9 +2356,11 @@
   },
   "rijks-200108277": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "interior"
     ],
-    "caption": "The standing woman’s silver satin catches the light as an officer gestures toward her and a seated woman drinks from a glass. A bed, dressing table and watchful dog furnish the room, but the purpose of this encounter remains uncertain."
+    "caption": "A young woman in a shining silver-white satin gown stands with her back to us in front of a red-curtained bed. Facing her, a long-haired officer in a buff coat sits with one hand raised and his plumed hat in the other, while a woman in a black hood beside him drinks from a glass. A candle, a folding mirror and a silver dish stand on the red-covered table at left; a grey dog stands at right."
   },
   "rijks-200108359": {
     "tags": [
@@ -2552,7 +2558,8 @@
     "tags": [
       "architecture",
       "interior"
-    ]
+    ],
+    "caption": "A church interior seen through a painted arched frame, with a green curtain hanging from a rod and pulled aside to the right. A broad white column rises in the middle, a carved wooden pulpit partly behind it. Below, a man with a stick and a dog bends toward a woman seated on the floor with two children, and at the right a man wearing a sword talks with a woman in black."
   },
   "rijks-200109415": {
     "tags": [
@@ -2661,7 +2668,7 @@
       "everyday-life",
       "figure"
     ],
-    "caption": "A young man smokes a pipe beside an open illustrated book as a green curtain hangs from a copper rod above him. Dou's illusionistic niche makes the curtain seem ready to slide across the painting.",
+    "caption": "A man with long curly hair and a dark red cap leans on a window ledge, a short white clay pipe at his lips and one hand curled over the edge of an open illustrated book. A sheet of paper hangs over the front of the ledge. At right, a blue-green curtain hangs from rings on a brass rod that runs across the top of the picture.",
     "title": "Man Smoking a Pipe",
     "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Man-Smoking-a-Pipe--c83dd88085efb63bd3af44150a0dab32"
   },
@@ -3874,9 +3881,12 @@
   },
   "wikidata-Q1195610": {
     "tags": [
-      "portrait"
+      "figure"
     ],
-    "caption": "An elderly man with a grey moustache and stubbled chin looks down, his face half in shadow beneath a tall golden helmet covered in raised ornament and topped with a plume of feathers. Light glints on the iron collar at his neck, and the rest of his dark, reddish-brown clothing fades into a near-black background."
+    "caption": "An old man with a grey moustache and stubbled chin looks down, his face half in shadow beneath a tall gold helmet heavy with raised ornament, a plume of feathers rising behind it. Light glints on the metal collar at his neck, and his dark, reddish-brown clothing sinks into a near-black background.",
+    "dateDisplay": "c. 1650–60",
+    "year": 1650,
+    "collectionURL": "https://id.smb.museum/object/865524"
   },
   "wikidata-Q1197591": {
     "tags": [
@@ -6389,9 +6399,10 @@
   },
   "wikidata-Q18089111": {
     "tags": [
+      "everyday-life",
       "portrait"
     ],
-    "caption": "A young woman rests one forearm on a dark windowsill and supports her cheek with the other hand. Light picks out her face, white blouse and red jacket against the shadowed background. Broad brushstrokes describe the folds of her sleeves and the fabric around her neck.",
+    "caption": "A young woman in a red jacket over a white blouse leans on a dark ledge, her head propped on one fist and her other forearm laid along the sill. A pale cap sits at the back of her head and a beaded necklace circles her throat. Light falls on her face, blouse and hands against a nearly black background.",
     "dateDisplay": "1651",
     "year": 1651,
     "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/17587/"
@@ -6441,9 +6452,10 @@
   "wikidata-Q18162507": {
     "tags": [
       "cityscape",
+      "music",
       "still-life"
     ],
-    "caption": "Large string instruments fill a shaded stall beside a seated man at the left. Beyond them, a Delft church, canal bridge and rows of houses appear in bright daylight. The exaggerated scale of the foreground and curving street create an unusual perspective, whose intended viewing arrangement remains uncertain.",
+    "caption": "A man in a black hat sits in the shade of a stall, beside a lute propped against a wall and a stringed instrument lying on blue cloth in the foreground. To the right, a cobbled street runs along the near bank of a canal and bends away to the right. Across the water stands a tall church, with trees and red-roofed houses under a cloudy sky.",
     "dateDisplay": "1652",
     "year": 1652,
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/carel-fabritius-a-view-of-delft"
@@ -12423,8 +12435,11 @@
     "tags": [
       "mythological"
     ],
-    "caption": "Diana, with a small gold crescent moon in her hair, sits on a rock in a yellow dress while a kneeling woman in a purple skirt washes her bare foot beside a metal basin and a white cloth. A companion in a red top and blue skirt sits next to her holding one of her own feet; another in black stands behind with her head bowed, and a fourth, seen from behind and wrapped in orange drapery, sits at the left. A brown and white dog sits at lower left beside a spiky plant.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Diana, a small gold crescent in her hair, sits on a rock in a yellow dress while a kneeling woman in a purple skirt sponges her bare foot beside a metal basin and a white cloth. A companion in a red top and blue skirt sits beside her, one hand at her own foot. A woman in black stands behind with head bowed, and another, her back bare above orange drapery, sits at the left facing away. A brown and white dog sits at lower left by a thistle.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1653–54",
+    "year": 1653,
+    "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/406-diana-and-her-nymphs/"
   },
   "wikidata-Q3223625": {
     "tags": [
@@ -17800,8 +17815,11 @@
     "tags": [
       "everyday-life"
     ],
-    "caption": "A barefoot boy sits in a patch of sunlight, picking at his clothing. An earthenware jug and scattered shrimp shells lie beside him; the dark room makes his absorbed gesture stand out.",
-    "movement": "Baroque"
+    "caption": "A barefoot boy with cropped hair sits on the floor against a wall, head bowed, his fingers working at the front of his open shirt. A slanting patch of light falls across him from an opening at the upper left. A large jug, a straw basket with apples and scattered bits of shrimp lie around him.",
+    "movement": "Baroque",
+    "dateDisplay": "c. 1647–1648",
+    "year": 1647,
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010060879"
   },
   "wikidata-Q568100": {
     "tags": [
@@ -18447,9 +18465,12 @@
   },
   "wikidata-Q6119715": {
     "tags": [
+      "night",
       "religious"
     ],
-    "caption": "Sebastian lies on his back on the ground at night, an arrow lodged in his side. A kneeling maid in a red dress holds up a torch and grips his wrist, while Saint Irene, in a dark robe with a red belt and red headscarf, stands looking down at him. Behind them one veiled woman joins her hands and another, in a turban, weeps into a white cloth; a steel helmet lies on the ground at right."
+    "caption": "Sebastian lies on his back on the ground at night, bare to the waist, an arrow in his side. A kneeling woman in a red dress holds up a torch and grips his wrist. Irene, in a dark dress with a red belt and red headscarf, stands over them looking down. Behind her one veiled woman joins her hands and another, in a turban, weeps into a white cloth; a steel helmet lies on the ground at right.",
+    "dateDisplay": "c. 1649",
+    "collectionURL": "https://id.smb.museum/object/864512"
   },
   "wikidata-Q6122115": {
     "tags": [
@@ -19956,8 +19977,11 @@
     "tags": [
       "religious"
     ],
-    "caption": "Martha leans forward with a basket of bread while Mary sits at Christ’s feet, resting her chin on her hand. His open palm links the two women, and broad areas of red, blue and white give this early Vermeer an unusually weighty presence.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Martha leans over a table with a basket of bread in both hands. Mary sits low at Christ's feet, her chin propped on her hand. Christ, in a purple tunic and a deep blue robe, turns his face up to Martha while his open hand points down towards Mary.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1654–55",
+    "year": 1654,
+    "collectionURL": "https://www.nationalgalleries.org/art-and-artists/5539"
   },
   "wikidata-Q9281692": {
     "tags": [
@@ -21259,9 +21283,11 @@
   },
   "rijks-200107880": {
     "tags": [
-      "landscape"
+      "animals",
+      "landscape",
+      "work"
     ],
-    "caption": "Boatmen unload laden boats on a wooded lakeshore beneath a tall tree, with a cow, a donkey and a woman cradling a baby nearby and hazy mountains rising across the water.",
+    "caption": "Boatmen load and unload laden boats moored on a lakeshore under a tall tree. In front, a brown and white cow lowers its head beside a dark donkey, and a woman in a yellow jacket sits and holds a baby to her breast. Hazy mountains rise across the water at left.",
     "title": "Boatmen Moored on the Shore of an Italian Lake",
     "artist": "Adam Pijnacker",
     "artistSort": "Pijnacker, Adam",
@@ -21316,13 +21342,13 @@
       "everyday-life",
       "interior"
     ],
-    "caption": "Seen from behind in a gleaming white satin gown, a young woman studies her face in a mirror held up by a red-haired page, while a maid in a dark hood looks on.",
+    "caption": "A young woman in a white satin gown sits with her back to us. A boy with red-gold hair holds up a mirror, and in it her face turns up towards a maid in a dark hood, whose eyes are lowered. A grey-blue cloak hangs over the boy's arm beside a small red box on the table.",
     "title": "Woman at a Mirror",
     "artist": "Gerard ter Borch (II)",
     "artistSort": "(II), Gerard ter Borch",
     "dateDisplay": "c. 1650",
     "year": 1650,
-    "collectionURL": "https://www.rijksmuseum.nl/en/collection/SK-A-4039",
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Woman-at-a-Mirror--8791912c6a41ba132fc543660ef1f9d9",
     "artistDeathYear": 1681
   },
   "rijks-200108408": {
@@ -21343,7 +21369,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A broad waterfall churns white around brown boulders and a fallen log, while castles crown the wooded hills on either side beneath a heavy grey sky.",
+    "caption": "A river breaks over a rocky ledge in two white falls and churns on past brown boulders, a fallen log and tree trunks lying in the water. Castles stand on the wooded heights to either side, under a sky that is blue at left and dark grey at right.",
     "title": "Mountainous Landscape with Waterfall",
     "artist": "Jacob van Ruisdael",
     "artistSort": "Ruisdael, Jacob van",
@@ -21413,7 +21439,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Seated in gleaming white satin before a dark curtain, the widowed Mary Stuart holds an orange on a leafy sprig, while an arch at left opens onto a street with a church tower.",
+    "caption": "A young woman in shimmering white satin sits in a carved armchair before a heavy dark curtain, pearls at her throat. Her right hand holds an orange on a leafy sprig. At left a dark arch opens onto a busy street and a tall tower; a patterned red carpet lies at her feet.",
     "title": "Mary Stuart, Princess of Orange, as Widow of William II",
     "artist": "Bartholomeus van der Helst",
     "artistSort": "Helst, Bartholomeus van der",
@@ -21540,13 +21566,13 @@
       "animals",
       "landscape"
     ],
-    "caption": "Four young bulls, one white and tan facing the viewer and one lying down, stand on a grassy rise beneath a low horizon and a broad bank of grey clouds.",
+    "caption": "Four young bulls on a patch of meadow under a grey, cloudy sky. A white bull with red-brown patches looks straight out, a dark brown bull stands behind it, and a tan bull lies in the grass beneath it. At the right a brown bull, seen in profile, faces the group. Two birds fly overhead.",
     "title": "Four Young Bulls in a Meadow",
     "artist": "Paulus Potter",
     "artistSort": "Potter, Paulus",
     "dateDisplay": "1651",
     "year": 1651,
-    "collectionURL": "https://www.rijksmuseum.nl/en/collection/SK-C-206",
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Four-Young-Bulls-in-a-Meadow--32aec3ddd2a85f611fe0ab433ad42a23",
     "artistDeathYear": 1654
   },
   "rijks-20026075": {
