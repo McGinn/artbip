@@ -1318,7 +1318,9 @@
   "met-437549": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "A sandy road runs between two wheat fields toward a stand of trees, under a huge sky of grey and white cumulus clouds. On the road a woman and a child stand in a patch of sunlight while a man in black walks toward them. At far left, a few small boats sit on the sea.",
+    "year": 1670
   },
   "met-437609": {
     "tags": [
@@ -1345,9 +1347,12 @@
   },
   "met-437749": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "music"
     ],
-    "caption": "Music, drinking and laughter fill a crowded terrace. At the centre a woman extends an empty glass, while a child plays beside a dog below; overhead, an owl perches next to a hanging cage, adding another small incident to Steen’s unruly gathering."
+    "caption": "A crowded party under a vine-covered pergola. At the centre a woman in a blue blouse leans sideways, one arm on the knee of a young man playing a cittern, a glass dangling from her other hand. At far left a laughing man in a white cloth cap sits at the table. In front, a small boy has a toy horse on wheels and a dog on leads. Overhead, an owl perches beside a hanging birdcage.",
+    "year": 1670
   },
   "met-437769": {
     "tags": [
@@ -1965,9 +1970,10 @@
   },
   "nga-46437": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "A seated writer turns to meet our gaze, her quill resting on the paper and pearl earrings catching the light. Vermeer sets the yellow, fur-trimmed jacket against a deep blue tablecloth and quiet gray wall.",
+    "caption": "A young woman in a yellow jacket edged with black-flecked white fur sits at a table covered with a blue cloth, quill in hand, and turns to look out at us. Pearl earrings and pale ribbons in her hair catch the light. A string of pearls lies on the cloth, and a large dark painting hangs on the grey wall behind her.",
     "movement": "Dutch Golden Age painting"
   },
   "nga-46538": {
@@ -2096,7 +2102,9 @@
       "portrait"
     ],
     "caption": "A broad scarlet-red hat and sumptuous blue robe concentrate the color in Vermeer's tiny panel. Bright glints on pearl earrings, lips, nose, and chair finials sharpen its otherwise soft, hazy light.",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1669",
+    "year": 1669
   },
   "nga-61246": {
     "tags": [
@@ -2154,8 +2162,9 @@
     "tags": [
       "historical"
     ],
-    "caption": "Lucretia holds a dagger toward her chest and looks down with red-rimmed eyes, suspended in the instant before her suicide. Rembrandt builds the tragedy from warm light, tawny fabric, gold, and pearls.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A woman in a golden-brown gown over a white shift stands against a dark brown background with her arms spread. Her right hand points a dagger toward her chest; her left hand is raised, palm open. She wears pearls and a pendant with a teardrop pearl, and looks down with her lips parted.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.nga.gov/artworks/83-lucretia"
   },
   "nga-85": {
     "tags": [
@@ -2249,10 +2258,11 @@
   },
   "rijks-200107934": {
     "tags": [
-      "everyday-life",
-      "portrait"
+      "portrait",
+      "religious"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A man in a thickly painted gold robe stands beside a woman in a red dress and a pearl necklace. His right hand rests on her breast and his left hand on her shoulder, and her left hand lies over his. Both look down. Behind them is a dark wall."
   },
   "rijks-200107937": {
     "tags": [
@@ -2331,8 +2341,12 @@
   },
   "rijks-200108012": {
     "tags": [
-      "everyday-life"
-    ]
+      "everyday-life",
+      "family",
+      "interior",
+      "music"
+    ],
+    "caption": "A family crowds round a table set with a ham and bread. An old man raises a tall glass and sings, and beside him an old woman in a grey hood reads her song off a paper. A woman in a white cap has her arm round a laughing baby who waves a spoon, and a man behind the old couple plays the bagpipes. At right a boy plays a flute and two children hold long pipes. In front, a small child drinks from a jug held by a girl in yellow. A dog stands by the table, a boy leans in at the window, and a paper with writing hangs from the chimney hood."
   },
   "rijks-200108123": {
     "tags": [
@@ -2396,9 +2410,12 @@
   },
   "rijks-200108370": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior",
+      "music"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "Through a dark doorway, a woman in a yellow skirt and a fur-trimmed yellow jacket sits with a stringed instrument on her lap and a letter in her hand. She looks up at a maid in a white cap and blue apron, who stands beside her smiling. Slippers, a basket and a blue cushion lie on the black-and-white tiled floor, a broom stands propped near the doorway, and two paintings hang on the wall behind the women."
   },
   "rijks-200108371": {
     "tags": [
@@ -2598,9 +2615,11 @@
   },
   "rijks-200109480": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "family",
+      "interior"
     ],
-    "caption": "A mother comforts her pale, listless child in a pose that recalls the Virgin mourning Christ. The Crucifixion painting on the wall reinforces that echo, while a small pot and spoon keep the scene rooted in domestic care."
+    "caption": "A woman in a black cap and brown jacket holds a pale child in a yellow top on her lap. One arm circles the child's shoulders, her other hand holds the child's hand, and she looks down at the child's face. The child slumps against her, bare-legged, and stares out. An earthenware pot with a spoon in it stands on a low table at left. A map and a dark-framed Crucifixion hang on the wall, and clothes and a cap lie on a chair at right."
   },
   "rijks-2001282": {
     "tags": [
@@ -2630,7 +2649,8 @@
   "rijks-20015859": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "A broad waterfall breaks white over brown rocks across the foreground, a fallen trunk lying in the stream at left. Behind it, tall trees crowd a wooded slope on the right, where a pale, leaning trunk rises from the bank. Far off at left, a church tower and windmills stand on open country under big white clouds and patches of blue sky."
   },
   "rijks-20015947": {
     "tags": [
@@ -2655,11 +2675,12 @@
   },
   "rijks-20026821": {
     "tags": [
+      "family",
       "group-portrait",
       "landscape",
       "portrait"
     ],
-    "caption": "A family walks along a country road while a son leads a dog beside them. A carriage approaches in the distance and a shepherd tends livestock farther back, extending the portrait into a broad pastoral landscape."
+    "caption": "A man leaning on a cane and a woman in a red skirt and black shawl stand on a sandy road, a boy beside them holding a spotted dog on a lead. At the left a nurse sits on a fallen tree with a little girl on her lap. Farther back a carriage with two white horses stands on the road, and a herdsman rests in the grass among sheep and goats. Tall trees and a cloudy sky fill the upper half of the picture."
   },
   "rijks-20027043": {
     "tags": [
@@ -2755,9 +2776,11 @@
   },
   "rijks-2006398": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "family",
+      "interior"
     ],
-    "caption": "A girl in the foreground displays a bucket of treats from St Nicholas while the wailing boy at left finds only a switch in his shoe. Steen builds the December feast from gifts, sweets, songs, and the children's sharply different reactions.",
+    "caption": "A family fills a tiled room. At left a boy rubs his eye while a maid behind him holds up a shoe; in the middle a small girl hugs a doll and a bucket, and a laughing boy holding a long stick points to the left. A seated woman reaches out both hands, children at right sing and point up under the chimney hood, and cakes, bread and fruit lie on the floor and bench.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-200642954": {
@@ -6107,10 +6130,13 @@
   },
   "wikidata-Q17276053": {
     "tags": [
+      "animals",
       "everyday-life",
-      "interior"
+      "family",
+      "interior",
+      "music"
     ],
-    "caption": "A woman raises her glass as a man pours wine, while an older woman follows a song sheet beside a mother and infant. At the right, a laughing man helps a child smoke a pipe and a boy plays the bagpipes. The proverb in the title warns that children imitate their elders’ example.",
+    "caption": "A crowded family party fills a room lit by a window at the left. A woman in a green jacket, her blouse loosened, holds up a tall glass while a long-haired man fills it with a thin red stream from a jug raised high. Behind her sits an old bearded man in a lace-banded cap. At the centre a young mother holds a baby, beside an old woman in a dark hood reading from a sheet of paper. At the right a laughing man in a black hat holds a long clay pipe to a small boy's lips, and a boy in a fur hat plays the bagpipes. A red parrot perches by the window and a brown-and-white dog stands in front.",
     "dateDisplay": "c. 1668–1670",
     "year": 1668,
     "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/742-as-the-old-sing-so-pipe-the-young",
@@ -8677,10 +8703,14 @@
   },
   "wikidata-Q2267440": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior",
+      "music"
     ],
-    "caption": "The young woman turns from the keyboard towards us, with a viola da gamba waiting in the foreground. A landscape decorates the virginal's lid, while the framed picture above her shows a very different musical encounter: Baburen's The Procuress.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a blue dress sits at a virginal, one hand on the keys, and turns to look straight out. A bass viol with its bow leans in the foreground, and a landscape is painted inside the raised lid. Behind her hangs a large, dark painting of three figures in a gold-coloured frame.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1670–72",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/johannes-vermeer-a-young-woman-seated-at-a-virginal"
   },
   "wikidata-Q2267509": {
     "tags": [
@@ -8696,14 +8726,15 @@
   },
   "wikidata-Q2267594": {
     "tags": [
-      "historical",
       "portrait",
       "self-portrait"
     ],
-    "caption": "Rembrandt shows himself as an old man in a pale cap, leaning towards us with his head tilted and his mouth half open in a smile, deep creases across his brow and cheeks. A robe with a broad gold-brown band falls over his shoulder against a dark ground. At the far left edge a second figure, only dimly visible, is seen in profile.",
+    "caption": "Rembrandt shows himself as an old man in a pale wrapped cap, leaning in from the right with his head tilted, his mouth open and his brows raised. Deep creases cross his forehead and cheeks. A robe with a broad gold-brown band falls over his shoulder against a dark ground. At the far left edge a second face is dimly visible in profile, and a faint diagonal line runs down through the lower left.",
     "title": "Self-Portrait",
-    "dateDisplay": "c. 1668",
-    "movement": "Dutch Golden Age painting"
+    "dateDisplay": "c. 1662–63",
+    "movement": "Dutch Golden Age painting",
+    "year": 1662,
+    "collectionURL": "https://www.wallraf.museum/das-museum/sammlung/barock"
   },
   "wikidata-Q2268013": {
     "tags": [
@@ -18242,8 +18273,10 @@
       "group-portrait",
       "portrait"
     ],
-    "caption": "Four administrators sit around a dark table, with the home’s house mother standing behind them. White collars and cuffs give structure to the black clothing, while Hals’s broad strokes distinguish each face and pair of hands.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Four administrators gather at a dark table, with the home’s house mother standing behind them. White collars and cuffs give structure to the black clothing, while Hals’s broad strokes distinguish each face and pair of hands.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1664",
+    "collectionURL": "https://franshalsmuseum.nl/en/collection/regentesses-of-the-old-mens-alms-house"
   },
   "wikidata-Q598913": {
     "tags": [
@@ -20345,9 +20378,13 @@
   },
   "wikidata-Q948277": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "A young man with long light-brown hair, in a black suit with full white sleeves, sits at a table by an open window writing a letter with a quill. The table is draped with a red patterned Persian carpet that falls to the chequered floor, and small silver vessels stand by the window, through which a globe can be seen. On the pale wall at right hangs a landscape with animals in an ornate gilt frame, and his black hat hangs from the back of his red chair."
+    "caption": "A young man with long light-brown hair, in a black suit with full white sleeves, bends over a table writing with a quill. A red patterned carpet covers the table and spills to the black-and-white tiled floor. At left an open window with leaded panes shows a globe through the glass, and small silver vessels stand on the table below it. A landscape with animals hangs in an ornate gilt frame on the pale wall, and a black hat hangs from the back of his red chair.",
+    "dateDisplay": "1664–1666",
+    "year": 1664,
+    "collectionURL": "https://onlinecollection.nationalgallery.ie/objects/8708"
   },
   "wikidata-Q948745": {
     "tags": [
@@ -21203,7 +21240,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "The Child reaches up to touch his mother's neckline as she gazes down at him, the Virgin in a red dress and blue mantle seated against a plain dark ground.",
+    "caption": "The Virgin, in a red dress with a blue mantle across her lap, sits holding the Child on her knee and looks down at him. He tugs at her neckline with one hand but turns his face to look straight out. A white cloth is wrapped loosely around him. Behind them the background is plain and dark.",
     "title": "Virgin and Child",
     "artist": "Bartolomé Esteban Murillo",
     "artistSort": "Murillo, Bartolomé Esteban",
@@ -21427,7 +21464,7 @@
       "architecture",
       "interior"
     ],
-    "caption": "Sunlight falls across massive whitewashed columns and a wall-mounted organ, as a man, a woman and a child stand in the foreground and a gravedigger works in an open grave beyond.",
+    "caption": "Tall, pale columns rise through a church interior, with light falling in patches on walls and floor. High on the left an organ in a gold-trimmed case stands on a balcony, and a metal chandelier hangs at right of centre. In the left foreground a man in a cloak talks with a woman holding a child's hand, a dog nearby; farther back a man in a white shirt stands in an open grave, watched by a figure in black.",
     "title": "Interior of a Protestant, Gothic Church, with a Gravedigger in the Choir",
     "artist": "Emanuel de Witte",
     "artistSort": "Witte, Emanuel de",
@@ -21724,9 +21761,10 @@
   },
   "rijks-20028045": {
     "tags": [
+      "architecture",
       "landscape"
     ],
-    "caption": "A timber watermill with a red-tiled roof spills a white cascade into a still pond beneath tall trees, while a woman works at a barrel and two figures walk a sunlit path at right.",
+    "caption": "A wooden watermill with a red-tiled roof sits among dense trees. Water pours from a grey timber channel into a pond in front. To the right, a woman stands at a tub before the house while a man and a boy walk along the bank.",
     "title": "A Watermill",
     "artist": "Meindert Hobbema",
     "artistSort": "Hobbema, Meindert",
