@@ -1753,9 +1753,12 @@
   },
   "nga-1236": {
     "tags": [
-      "everyday-life"
+      "allegorical",
+      "everyday-life",
+      "interior"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A woman in a white headscarf and a fur-trimmed blue jacket stands at a table, holding up a small balance in her right hand. Boxes with pearls and gold chains sit beside a heap of blue cloth. Soft light from the left, past an orange curtain, crosses the grey wall. Behind her hangs a dark painting of the Last Judgment."
   },
   "nga-166436": {
     "tags": [
@@ -2234,8 +2237,9 @@
       "group-portrait",
       "portrait"
     ],
-    "caption": "Five wardens and their bareheaded servant look up from a table covered with a rich red carpet. Their varied poses make the meeting seem interrupted, while white collars and the open book punctuate the broad areas of black clothing.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Five men in broad black hats and white collars sit or stand around a table draped in a red patterned rug, with an open book on it. Most look straight out. A bareheaded man stands at the back in the middle. Wooden panelling runs behind them, with a signature painted on the wall above it at upper right.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/The-Sampling-Officials-of-the-Amsterdam-Drapers-Guild-Known-as-The-Syndics--575b43f479d021359fb5f63b32f7c234"
   },
   "rijks-200107930": {
     "tags": [
@@ -2406,16 +2410,18 @@
   },
   "rijks-200108372": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A young woman in a loose blue jacket and an olive skirt stands in profile, looking down at a letter held in both hands. Behind her a large brown map covers much of the pale wall, its lower edge held by a dark rod that ends in a blue knob. At the left a table with a dark cloth holds papers and a box, before a blue chair studded with brass nails. Another blue chair stands empty at the right."
   },
   "rijks-200108431": {
     "tags": [
       "flowers",
       "still-life"
     ],
-    "caption": "Grapes, lemons, pomegranate, plums, cherries, blackberries, chestnuts, and roses cascade from a ring before a dark niche. De Heem's minute detail extends to the beetles, butterflies, and snails feeding among them."
+    "caption": "A heavy garland of fruit, flowers and leaves hangs from a metal ring in front of a dark niche, tied at the top with a blue ribbon. A split pomegranate, bunches of grapes, plums and a pink rose sit near its centre. Butterflies, a snail, a caterpillar and several beetles are scattered over and around it."
   },
   "rijks-200108444": {
     "tags": [
@@ -2557,9 +2563,10 @@
   },
   "rijks-200109390": {
     "tags": [
+      "architecture",
       "everyday-life"
     ],
-    "caption": "A woman squeezes lemon into her glass as a man leans toward her across the table. Behind them, one servant brings a drink while another scrubs a copper kettle over a wooden barrel; sunlit brickwork sets their shaded gathering in relief."
+    "caption": "In the shade of a brick house, a woman at a small table squeezes a lemon over her glass while a long-haired man holding a pipe leans towards her. A smiling woman with a glass stands behind them, before a dark doorway. Further right a maid bends over a wooden barrel with a copper kettle, and an opening in the fence shows trees beyond."
   },
   "rijks-200109391": {
     "tags": [
@@ -2665,7 +2672,7 @@
       "flowers",
       "still-life"
     ],
-    "caption": "Tulips, roses, poppies, anemones, narcissi, and irises fill a stone vase as snails, a caterpillar, a bee, and a dragonfly move among them. An open gold watch on a blue ribbon turns the profusion into a reminder of transience."
+    "caption": "A tall bouquet of tulips, roses, poppies, an iris and other flowers rises from a carved brown vase, which stands on a grey stone plinth against a dark background. On the plinth lie an open gold pocket watch trailing a blue ribbon, a snail, a caterpillar and a bumblebee. A dragonfly hovers at upper left; one butterfly rests beside the vase and another on the ledge at left."
   },
   "rijks-20027537": {
     "tags": [
@@ -2704,15 +2711,18 @@
   },
   "rijks-20028104": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "family",
+      "interior"
     ],
-    "caption": "A mother searches her child’s hair for lice beside the curtained bed. At the left, a dog faces the sunlit room beyond the open doorway; repeating tiles and doorframes lead the eye from this domestic task toward the garden outside."
+    "caption": "A woman in a red-orange jacket sits beside a curtained box bed, bent over a child whose head rests in her lap, her fingers working through its hair. On the tiled floor at the left a small dog sits with its back to us, facing an open doorway. Beyond it lies a sunlit back room, with a garden showing through its window."
   },
   "rijks-20028351": {
     "tags": [
       "still-life"
     ],
-    "caption": "Oysters with lemon, bread, wine, pomegranate, grapes, chestnuts, quinces, gourds, plums, and peaches crowd a marble tabletop. A goblet, glass, watch, snails, butterflies, spider, and dragonfly extend Mignon's display of foods and costly imports."
+    "caption": "Oysters on a plate, a cut lemon, a broken bread roll and a split pomegranate sit on the edge of a marble table, beside a heaped dish of grapes on green velvet. Behind them stand a large wine glass, a tall gilt cup and a slender glass, under a blue-grey curtain. A closed watch lies at the front with its blue ribbon trailing down, and a snail, a dragonfly, butterflies and a spider are tucked around the scene."
   },
   "rijks-20029039": {
     "tags": [
@@ -2723,11 +2733,12 @@
   },
   "rijks-2003051": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
     "title": "Interior with Women beside a Linen Cupboard",
     "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Interior-with-Women-beside-a-Linen-Cupboard--50874e6f82c7190c896320bf39c7f4c9",
-    "caption": "Two women stack freshly pressed linen in a cupboard while a girl plays kolf on the tiled floor. Beyond the darker interior, sunlight falls on the canal houses outside; the cupboard and its key also signal the mistress's authority over the household."
+    "caption": "Two women stand at a tall open cupboard on the left, one holding a stack of white linen, with a wicker basket beside them. Further back a small girl with a stick stands by an open door that looks through the house to sunlit buildings outside. The floor is a chequer of red and grey tiles."
   },
   "rijks-2004259": {
     "tags": [
@@ -3606,10 +3617,15 @@
   },
   "wikidata-Q1169395": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior",
+      "music"
     ],
-    "caption": "In a room with a black-and-white tiled floor, a young woman in a yellow bodice and white satin skirt plays a harpsichord whose open lid is painted with a landscape. A man with long dark hair sits with his back to us on a red-backed chair, and a standing woman in a grey fur-trimmed jacket sings from a sheet of paper. A rug-draped table and a viola da gamba fill the left foreground, and two large paintings hang on the wall behind.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "In a room with a black-and-white tiled floor, a young woman in a yellow bodice and white satin skirt plays a clavichord whose raised lid is painted with a landscape. A man with long dark hair sits with his back to us on a chair with a red back, and a standing woman in a grey fur-trimmed jacket holds a sheet of paper and raises her other hand. A rug-draped table at left holds a stringed instrument, a viola da gamba lies on the floor in front, and two framed paintings hang on the wall behind.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://artsandculture.google.com/asset/the-concert/rQFBfEQQR7WNWA",
+    "dateDisplay": "c. 1665",
+    "year": 1665
   },
   "wikidata-Q11694421": {
     "tags": [
@@ -4286,10 +4302,15 @@
   },
   "wikidata-Q1219698": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior",
+      "music"
     ],
-    "caption": "A young woman turns towards us while a man behind her looks down at the paper they hold. Light from the left window catches the music and blue-and-white jug on the table.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a red jacket and white headscarf sits at a table and looks out at us, holding a sheet of paper. A man in a grey cloak leans over her shoulder, eyes on the same sheet. Daylight from a leaded window on the left falls on sheet music, a stringed instrument, a blue-and-white jug and a small glass of red wine.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1658–1659",
+    "year": 1658,
+    "collectionURL": "https://collections.frick.org/objects/273"
   },
   "wikidata-Q1224572": {
     "tags": [
@@ -5014,10 +5035,14 @@
   },
   "wikidata-Q151143": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "A woman holds the ribbons of a pearl necklace as she looks into the small mirror beside the window. Her yellow jacket and curtain catch the cool light, while the table and chair form a dark foreground around the luminous wall.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a yellow jacket trimmed with white spotted fur stands at a table, holding a pearl necklace up at her throat by its ribbons. She looks toward a small mirror hanging by the window and its yellow curtain. The wall behind her is bare. In the foreground, a heap of dark cloth on the table lies in shadow, and a chair is cut off at the lower right.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://id.smb.museum/object/863178",
+    "dateDisplay": "c. 1663–65",
+    "year": 1663
   },
   "wikidata-Q15130000": {
     "tags": [
@@ -9205,9 +9230,9 @@
       "interior",
       "music"
     ],
-    "caption": "A woman stands with her back to the viewer at a virginal, beside a gentleman near the rear wall. A mirror above reflects her face. Light enters through the windows at left across a patterned tile floor; a bowed string instrument lies near a blue chair, and a white jug rests on the carpet-covered table at right.",
-    "dateDisplay": "c. 1662–1665",
-    "year": 1662,
+    "caption": "A young woman in a white blouse, with a black overskirt over a red petticoat, stands with her back to us at a virginal against the far wall; a mirror above it shows her face. A man in black stands beside the instrument, looking at her. Light falls through leaded windows at left. Nearer to us a bass viol lies on the black-and-white tiled floor by a blue chair. In the right foreground a white jug stands on a table draped with a patterned carpet.",
+    "dateDisplay": "early 1660s",
+    "year": 1660,
     "collectionURL": "https://www.rct.uk/collection/stories/dutch-art/lady-at-the-virginals-with-a-gentleman",
     "movement": "Dutch Golden Age painting"
   },
@@ -15284,10 +15309,15 @@
   },
   "wikidata-Q3874439": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "family",
+      "interior",
+      "music"
     ],
-    "caption": "A dog helps itself from the table while a pig noses through the disorder on the floor. Drinking, music and scattered possessions fill the room; Steen turns household chaos into a comic warning about excess.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A crowded room in disorder. At left a woman sleeps at the table while a dog eats from a pie beside her and a small child in a high chair rests a hand on a string of pearls. In the middle a smiling woman in yellow satin sits with a laughing man whose leg lies across her lap. At right a woman in black raises a finger, and a pig noses a rose on the floor by a slate.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.khm.at/en/artworks/beware-of-luxury-in-weelde-siet-toe-1833-1"
   },
   "wikidata-Q3877556": {
     "tags": [
@@ -19656,10 +19686,13 @@
   },
   "wikidata-Q839359": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior",
+      "music"
     ],
-    "caption": "A young woman in a yellow jacket and a pearl necklace sits at a table by a window on the left, turning her head to look out while she tunes her lute, one hand at the pegs. A large map of Europe hangs on the white wall behind her, and books lie open on the table. In the dark foreground a chair is draped with a blue cloth, and another chair stands against the wall at the right.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "A young woman in a yellow jacket trimmed with white fur, with a pearl earring and a pearl necklace, sits at a table by a window at the left, tuning a lute while she looks toward the window. A map of Europe hangs on the white wall behind her, and books lie on the table. A chair with carved finials and a heavy dark blue cloth fill the dark foreground at left. Another chair stands against the wall at the right, and a book lies on the black-and-white tiled floor near the front.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/437880"
   },
   "wikidata-Q846213": {
     "tags": [
@@ -20235,8 +20268,9 @@
     "tags": [
       "religious"
     ],
-    "caption": "Saint Matthew, an old man with a long grey beard and a pale cloth wound round his head, sits in a brown robe before an open book, holding a pen in his right hand and raising his left hand to his chest beneath the beard. Close behind him, a young angel with curly golden-brown hair rests a hand on his shoulder and leans in, lips near his ear. The faces, hands and book pages are lit against a dark brown background.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "An old man with a long greying beard and a pale cloth wound round his head sits in a brown robe before an open book, a pen in his right hand and his left hand raised to his chest below the beard. Behind him a young angel with curly golden-brown hair rests a hand on his shoulder and leans in close to his ear. Faces, hands and pages catch the light against a dark brown background.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010059269"
   },
   "wikidata-Q9397770": {
     "tags": [
@@ -20711,9 +20745,10 @@
   "rijks-200108197": {
     "tags": [
       "cityscape",
+      "everyday-life",
       "landscape"
     ],
-    "caption": "Tall coconut palms rise over a crowded riverside market at Batavia, the low walls of the castle stretching behind beneath a heavy, cloud-filled sky.",
+    "caption": "Tall coconut palms crowd the middle of the canvas, rising over a busy market full of small figures. Behind, beyond open ground and water, the long, low walls and bastions of a fortress run across the picture under a grey, cloud-filled sky, and riders cross the field before them. At the lower right, boats lie in a river beside the market.",
     "title": "The Castle of Batavia",
     "artist": "Andries Beeckman",
     "artistSort": "Beeckman, Andries",
@@ -21575,7 +21610,7 @@
       "everyday-life",
       "interior"
     ],
-    "caption": "An elderly man in a black cap takes the pulse of a young woman who sits leaning on a pillow at the bedside, a lute hanging on the wall behind them and a clock at right.",
+    "caption": "A grey-bearded man in a black cap and black suit, wrapped in a brown cloak, holds the wrist of a young woman in a white hood. She sits in a chair with her head on a pillow, while a lute and a clock hang on the wall behind. On the floor at lower left stand a foot stove and a small pot of embers.",
     "title": "The Sick Woman",
     "artist": "Jan Steen",
     "artistSort": "Steen, Jan",
@@ -21587,15 +21622,16 @@
   "rijks-20015948": {
     "tags": [
       "animals",
-      "everyday-life"
+      "everyday-life",
+      "flowers"
     ],
-    "caption": "A woman with a plate on her lap dangles a scrap to a cat standing on its hind legs, while a dead hen lies over a barrel and tulips stand in a vase on a small table.",
+    "caption": "A seated woman in a white cap and collar holds bread in one hand and, with the other, dangles a fish bone above a striped grey cat stretching up on its hind legs. A plate of fish rests on her lap. In front of her a dead chicken hangs head down over a barrel, and at right flowers stand in a vase on a small table.",
     "title": "Woman Eating, Known as ‘The Cat’s Breakfast’",
     "artist": "Gabriel Metsu",
     "artistSort": "Metsu, Gabriel",
     "dateDisplay": "c. 1661 - c. 1664",
     "year": 1661,
-    "collectionURL": "https://www.rijksmuseum.nl/en/collection/SK-C-560",
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Woman-Eating-Known-as-The-Cats-Breakfast--8c6740d7316966693305e5d3db6860f0",
     "artistDeathYear": 1667
   },
   "rijks-20026074": {
@@ -21703,7 +21739,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "A white-bearded Paul in orange and red reaches toward a kneeling man on crutches with a bandaged head, as a veiled woman and other onlookers press in around them.",
+    "caption": "White-bearded Paul, in an orange robe and a red mantle, stands over a crowd and stretches a hand toward a young man who kneels on the ground, leaning on two crutches, a bandage round his head. A veiled woman kneels at the right and a woman holds up a small child at the left. Behind them, at the top left, the base of a huge column stands on a stone plinth, with cloudy sky beyond.",
     "title": "Paul Healing a Man Who Could Not Walk",
     "artist": "Karel du Jardin",
     "artistSort": "Jardin, Karel du",
