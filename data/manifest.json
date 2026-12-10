@@ -8745,7 +8745,7 @@
       "artist" : "Nicolas Poussin",
       "artistDeathYear" : 1665,
       "artistSort" : "Poussin, Nicolas",
-      "caption" : "The blind giant Orion strides toward the rising sun with tiny Diana perched in the clouds above; Poussin's mythic landscape dwarfs its figures beneath an immense, atmospheric sky.",
+      "caption" : "A giant seen from behind, bare but for a loincloth, strides through a wooded landscape with a bow in one hand and his other arm reaching ahead. A small man crouches on his shoulders, one arm pointing forward. Above them a woman stands on a bank of grey cloud, and on the path below a man in blue looks up.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437326",
       "dateDisplay" : "1658",
@@ -8773,7 +8773,8 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "landscape"
+        "landscape",
+        "mythological"
       ],
       "title" : "Blind Orion Searching for the Rising Sun",
       "wikidata" : "Q19911450",
@@ -8979,7 +8980,7 @@
       "artist" : "Rembrandt (Rembrandt van Rijn)",
       "artistDeathYear" : 1669,
       "artistSort" : "Rijn), Rembrandt (Rembrandt van",
-      "caption" : "Rembrandt painted himself here at fifty-four. Thick touches of paint catch the light across his brow, nose and cheeks, while his dark cap and brown coat frame a face rendered with close attention to its changing texture.",
+      "caption" : "An older man with grey curls and a moustache looks out from under a broad black hat set at a slant. Light falls from the left across his creased forehead and nose. He wears a full brown gown over a high turned-up collar and a red waistcoat, with a thin white edge at the throat, against a dark brown background. A signature and the date 1660 are at lower right.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437397",
       "dateDisplay" : "1660",
@@ -9523,7 +9524,7 @@
       "artist" : "Michiel Sweerts",
       "artistDeathYear" : 1664,
       "artistSort" : "Sweerts, Michiel",
-      "caption" : "Two half-length figures, one bare-chested and pleading, the other richly dressed in red satin, embody Sweerts' unusual blend of Caravaggesque charity and cool Northern restraint.",
+      "caption" : "Two figures, seen from the waist up against a dark background. At left a long-haired, bare-chested man presses his palms together in front of his chest and glances sideways. At right a youth in a red robe and a large fur hat holds out a crumpled white cloth towards him. A knotted pale sash crosses the youth's waist, and a dark grey-brown fold of cloth with buttons hangs at his arm at lower right.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437769",
       "dateDisplay" : "c. 1661",
@@ -9550,11 +9551,12 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "figure",
         "religious"
       ],
       "title" : "Clothing the Naked",
       "wikidata" : "Q20167131",
-      "year" : 1656
+      "year" : 1661
     },
     {
       "artist" : "Titian (Tiziano Vecellio)",
@@ -9872,7 +9874,7 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "A servant dozes over an untouched table of fruit and wine, sunlight slicing through a doorway beyond — Vermeer's early mastery of interior light and psychological suspension.",
+      "caption" : "A young woman in a reddish dress and white kerchief sits asleep at a table, her head propped on one hand. A patterned carpet lies rumpled across the table, with a white jug and a blue-and-white bowl of fruit at left. Behind her a door stands open onto a brighter room with a table and a mirror; an empty chair fills the right foreground.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437878",
       "dateDisplay" : "c. 1656–57",
@@ -9901,7 +9903,8 @@
         "sitelinks" : 21
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "A Maid Asleep",
       "wikidata" : "Q684935",
@@ -9950,7 +9953,7 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "A young woman in a white hood and broad white collar, a dark blue skirt and a dark bodice trimmed in gold, rests one hand on an open leaded window and the other on the handle of a gleaming metal pitcher. The pitcher stands in a wide basin on a table covered with a red patterned carpet, beside a small box. A blue cloth lies heaped on the chair behind, and a map hangs on the pale wall at upper right.",
+      "caption" : "A young woman in a white linen hood and wide white collar, a yellow jacket with dark bands and a deep blue skirt stands at an open leaded window. One hand holds the window; the other grips the handle of a gilt pitcher standing in a wide basin. On the red patterned carpet of the table sits a small box with a blue ribbon. A blue cloth is heaped on a chair at right, and a map hangs on the pale wall behind her.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437881",
       "dateDisplay" : "c. 1662",
@@ -9980,11 +9983,11 @@
       },
       "tags" : [
         "everyday-life",
-        "portrait"
+        "interior"
       ],
       "title" : "Young Woman with a Water Pitcher",
       "wikidata" : "Q386453",
-      "year" : 1657
+      "year" : 1662
     },
     {
       "artist" : "Paolo Veronese (Paolo Caliari)",
@@ -11073,7 +11076,7 @@
       "artist" : "Charles Le Brun",
       "artistDeathYear" : 1690,
       "artistSort" : "Brun, Charles Le",
-      "caption" : "A father gestures amid globes, busts, and a memento mori skull while his large family gathers close, Le Brun weaving portraiture and vanitas into one dense, shadowed interior.",
+      "caption" : "A long-haired man in a dark robe sits at left, one hand held out toward a gilded helmeted bust, a globe, books and a compass. Beside him his wife in blue is ringed by four children, a naked baby on red drapery among them; a boy holds a small dog, and a grey whippet sits on a patterned carpet. In a mirror behind him, a painter looks out with palette and brushes.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/626692",
       "dateDisplay" : "c. 1660",
@@ -11100,13 +11103,14 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
         "family",
         "group-portrait",
         "portrait"
       ],
       "title" : "The Jabach Family",
       "wikidata" : "Q19911433",
-      "year" : 1655
+      "year" : 1660
     },
     {
       "artist" : "Ferdinand Hodler",
@@ -11954,7 +11958,7 @@
       "artist" : "Bartolomé Esteban Murillo",
       "artistDeathYear" : 1682,
       "artistSort" : "Murillo, Bartolomé Esteban",
-      "caption" : "The younger woman's frank, dimpled smile as she leans on the sill plays against her companion's half-hidden amusement behind a white shawl, all framed by warm, worn wood.",
+      "caption" : "A smiling girl leans forward at a window, her cheek propped on one hand and her other forearm lying along the sill. Behind her, a second woman grips the edge of an open wooden shutter and half hides behind it, holding a fold of her white head-cloth over her mouth. Both look out of the picture.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/1185",
       "dateDisplay" : "c. 1655/1660",
@@ -14493,7 +14497,7 @@
       "artist" : "Rembrandt van Rijn",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt van Rijn",
-      "caption" : "Rembrandt confronts his own aged face with unsparing directness, thick impasto catching light on the brow while the surrounding darkness swallows everything else.",
+      "caption" : "Rembrandt, in a black beret and a dark coat, turns his head over his shoulder to look straight out. Light falls on his lined face and grey curls, and more dimly on his clasped hands at lower left. His signature is inscribed at centre left.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/79",
       "dateDisplay" : "1659",
@@ -15147,7 +15151,7 @@
       "artistBirthYear" : 1606,
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "A young man's face glows faintly from beneath a deep, shadow-swallowing cowl, the paint handling loose and atmospheric.",
+      "caption" : "A young man in a brown friar's habit, its hood drawn up to a point, looks down towards the left. Light catches his forehead, nose and cheeks inside the shadow of the hood. Behind him the background is dark, with leafy growth brushed in loosely, mostly at the right.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-3138",
       "dateDisplay" : "1660",
@@ -17185,7 +17189,7 @@
       "artist" : "Pieter de Hooch",
       "artistDeathYear" : 1683,
       "artistSort" : "Hooch, Pieter de",
-      "caption" : "A maidservant shows a small child the contents of her lidded jug on a checkered pantry floor. Doorways open toward the cellar and a front room where daylight streams in pure white.",
+      "caption" : "A woman in a white cap and dark apron bends toward a small child in a grey dress and embroidered cap, holding out a lidded jug that the child reaches for. They stand on an orange and grey checkered floor. At left a doorway opens on a dim room with a small window; at right an open door shows a bright room with an open window, a chair with a blue cushion and a portrait on the wall.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-182",
       "dateDisplay" : "c. 1656 - c. 1660",
@@ -17213,7 +17217,8 @@
         "sitelinks" : 9
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "Woman with a Child in a Pantry",
       "wikidata" : "Q17319893",
@@ -17448,7 +17453,7 @@
       "artist" : "Gabriel Metsu",
       "artistDeathYear" : 1667,
       "artistSort" : "Metsu, Gabriel",
-      "caption" : "A hunter holds out a dead bird to a seated woman in a fur-trimmed red jacket, a spaniel at his knee and his gun and a dead duck lying on the floorboards.",
+      "caption" : "A man in an ochre jacket holds up a dead bird by a cord toward a woman in a red, fur-trimmed jacket and white apron, a green cushion on her lap. A small dark dog stands on the carpet-covered table at left beside a little book, and a large brown-and-white dog stands by the man. A white statuette stands on the tall cupboard behind them, red slippers lie on the floor, and a gun and a dead duck lie in the right foreground.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-C-177",
       "dateDisplay" : "c. 1658 - c. 1661",
@@ -17475,6 +17480,7 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
         "everyday-life",
         "hunting",
         "interior"
@@ -17855,7 +17861,7 @@
     {
       "artist" : "Nicolaes Maes",
       "artistSort" : "Maes, Nicolaes",
-      "caption" : "Hands folded and eyes closed, an old woman gives thanks over bread, cheese, fish, and a bowl. A cat tugs at the tablecloth, adding a small test of self-control to this image of piety.",
+      "caption" : "An old woman in a white cap sits at a laid table with her eyes closed and her hands pressed together. In front of her are loaves of bread, a plate of fish, a pot with a spoon, a small dish and a stoneware jug. At lower right a cat reaches up and hooks its claws into the tablecloth. In a wall niche at upper right stand an hourglass in a red frame, a glass flask, a metal funnel and an open book, with a bunch of keys hanging below.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-C-535",
       "dateDisplay" : "c. 1656",
@@ -17882,6 +17888,7 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
         "everyday-life",
         "interior"
       ],
@@ -18259,7 +18266,7 @@
       "artist" : "Pieter de Ring",
       "artistDeathYear" : 1660,
       "artistSort" : "Ring, Pieter de",
-      "caption" : "A gilded covered goblet, a red lobster, oysters, a peeled lemon, and a basket of grapes and peaches crowd a table draped in deep blue velvet against a dark curtain.",
+      "caption" : "A red lobster lies on a blue-covered table among a basket of grapes and peaches, oysters, a crab, a peeled lemon, a leafy citrus fruit and a bread roll. Behind them stand a tall gilded goblet with a bird on its lid and a silver stand holding a blue-and-white dish, against a stone column and a dark curtain.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-335",
       "dateDisplay" : "c. 1655 - c. 1660",
@@ -22785,9 +22792,9 @@
       "artist" : "Gerrit Dou",
       "artistDeathYear" : 1675,
       "artistSort" : "Dou, Gerrit",
-      "caption" : "Daylight from the open window illuminates a mother with her needlework and a serving girl beside the wicker cradle. Gleaming vessels, folded cloth and baskets make this tall, shadowy room a study in carefully distinguished textures.",
-      "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q11787973",
+      "caption" : "A young woman sits sewing by a tall window with stained glass and looks out at the viewer. Beside her a maid kneels at a wicker cradle, where a baby lies awake under a blue cover. The high, dim room around them is full of things: a chandelier, hanging game, a cabbage, baskets, a broom, carrots and a lantern on its side.",
+      "collection" : "Mauritshuis, The Hague",
+      "collectionURL" : "https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/de-jonge-moeder-32/",
       "dateDisplay" : "1658",
       "id" : "wikidata-Q11787973",
       "image" : {
@@ -22812,7 +22819,9 @@
         "sitelinks" : 10
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "family",
+        "interior"
       ],
       "title" : "The Young Mother",
       "wikidata" : "Q11787973",
@@ -30252,9 +30261,9 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Titus pauses over his papers with a pen in his right hand and his thumb against his chin. An inkwell and pen case hang from his left hand, while Rembrandt's broad brushwork gives the desk a rough, tangible surface.",
+      "caption" : "A boy with curly golden-brown hair and a red cap leans over a stack of papers, his chin propped on the fist that holds his pen. His other hand dangles an inkwell and a pen case over the edge of the desk, whose roughly painted front fills the lower third of the picture.",
       "collection" : "Museum Boijmans Van Beuningen",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q16612320",
+      "collectionURL" : "https://www.boijmans.nl/en/collection/artworks/101465/titus-at-his-desk",
       "dateDisplay" : "1655",
       "id" : "wikidata-Q16612320",
       "image" : {
@@ -32929,9 +32938,9 @@
       "artist" : "Carel Fabritius",
       "artistDeathYear" : 1654,
       "artistSort" : "Fabritius, Carel",
-      "caption" : "A soldier slumps on a bench with his head lowered and a gun across his lap. A small dog sits beside him, while columns, an arch and a staircase carry the eye into the quiet space behind.",
+      "caption" : "A soldier in a steel helmet sits slouched on a low bench against a sunlit wall, head bent over the gun across his knees. A small black dog sits up on the ground and faces him. Behind them rise a stone column and a broad arch, with steps and a doorway at upper right and a carved relief of a robed figure and a pig at upper left.",
       "collection" : "Staatliches Museum Schwerin",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q18209644",
+      "collectionURL" : "https://artsandculture.google.com/asset/the-sentry/mQGt4wjpID1F8w",
       "dateDisplay" : "1654",
       "id" : "wikidata-Q18209644",
       "image" : {
@@ -32956,7 +32965,10 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "everyday-life"
+        "animals",
+        "architecture",
+        "everyday-life",
+        "military"
       ],
       "title" : "The Sentry",
       "wikidata" : "Q18209644",
@@ -33004,9 +33016,9 @@
       "artist" : "Carel Fabritius",
       "artistDeathYear" : 1654,
       "artistSort" : "Fabritius, Carel",
-      "caption" : "A young man with shoulder-length brown hair and a thin moustache turns his head to look straight at us over his shoulder. He wears a dark, curly-textured cap, a brown coat with an open white collar, and a steel breastplate held by a leather strap that catches the light. Behind him is a grey sky with a bank of pale cloud.",
+      "caption" : "A young man with dark, curly hair and a thin moustache looks straight out at us; his body is angled to the left. He wears a dark cap of tight curls, a brown coat with a white shirt open at the neck, and a steel breastplate fastened by a buckled strap at the shoulder. Behind him is a grey sky with a bank of pale cloud.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q18210290",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/carel-fabritius-young-man-in-a-fur-cap",
       "dateDisplay" : "1654",
       "id" : "wikidata-Q18210290",
       "image" : {
@@ -39486,7 +39498,7 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Saint Bartholomew sits in a brown robe, looking toward the left with a knife held across his lap. Light picks out his lined forehead, nose, hand and white cuff, while his beard and the folds of his clothing recede into shadow. The pale blade curves against the dark cloth beside a wooden chair arm at the right.",
+      "caption" : "A bearded man with curly hair sits in a brown robe against a dark background, his face lit from the left and his eyes turned to our left. At his waist his right hand, emerging from a white cuff, holds a knife with a pale handle and a curved blade pointing to the right.",
       "collection" : "Timken Museum of Art",
       "collectionURL" : "https://www.timkenmuseum.org/art/saint-bartholomew",
       "dateDisplay" : "1657",
@@ -39513,7 +39525,7 @@
         "sitelinks" : 7
       },
       "tags" : [
-        "portrait",
+        "figure",
         "religious"
       ],
       "title" : "Saint Bartholomew",
@@ -40536,9 +40548,9 @@
       "artist" : "Diego Velázquez",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez, Diego",
-      "caption" : "Eight-year-old Margarita Teresa stands within the broad outline of her blue and silver dress. Velázquez suggests the gleam of its trim with quick, broken touches, contrasting the formal shape of court clothing with the softness of the child's face.",
+      "caption" : "A fair-haired girl in a vast blue dress, banded with silver, stands looking straight out. A gold chain crosses her bodice below a blue bow and brooch, dark green bows are tied in her long hair, and her left hand rests on a dark brown fur at her side.",
       "collection" : "Kunsthistorisches Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q2264914",
+      "collectionURL" : "https://www.khm.at/en/artworks/infanta-margarita-in-a-blue-dress-2027-1",
       "dateDisplay" : "1659",
       "id" : "wikidata-Q2264914",
       "image" : {
@@ -76576,9 +76588,9 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "The woman in yellow opens her palm beneath a coin offered by the man behind her, while the older woman watches closely. A patterned carpet fills the foreground, its reds and golds echoed in the clothing, glass and blue-and-white jug above.",
+      "caption" : "A man in a red jacket and broad feathered hat leans over a smiling young woman in yellow, one hand on her breast, the other dropping a coin into her open palm. At left, a man in black raises a glass and grins out at us beside an old woman in a black hood. A patterned carpet covers the foreground.",
       "collection" : "Staatliche Kunstsammlungen Dresden",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q63692",
+      "collectionURL" : "https://skd-online-collection.skd.museum/Details/Index/415421",
       "dateDisplay" : "1656",
       "id" : "wikidata-Q63692",
       "image" : {
@@ -77268,10 +77280,10 @@
       "artist" : "Jan Steen",
       "artistDeathYear" : 1679,
       "artistSort" : "Steen, Jan",
-      "caption" : "Jan Steen's oyster girl smiles out at the viewer as she salts an oyster, the arched panel glowing with a blue-and-white jug, a blue tablecloth and her fur-trimmed red jacket.",
+      "caption" : "A girl in a red jacket trimmed with white fur leans over a table with a blue cloth, smiling out at us as she pinches salt over an oyster held in her other hand. Beside her are a blue-and-white jug, a glass of wine, open oysters and a silver tray with bread. Through a doorway behind her, a man and a woman are at a table in a back room. The top of the panel is arched.",
       "collection" : "Mauritshuis",
       "collectionURL" : "https://www.mauritshuis.nl/nl-nl/verdiep/de-collectie/kunstwerken/het-oestereetstertje-818/",
-      "dateDisplay" : "1658",
+      "dateDisplay" : "c. 1658–60",
       "id" : "wikidata-Q653607",
       "image" : {
         "format" : "jpeg",
@@ -77295,7 +77307,8 @@
         "sitelinks" : 9
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "Girl Eating Oysters",
       "wikidata" : "Q653607",
@@ -78982,10 +78995,10 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "A woman reads beside an open window, her face faintly reflected in the glass. Behind her, the painting of Cupid uncovered during restoration changes the room’s balance; a green curtain partly screens it from view.",
+      "caption" : "A girl in a yellow jacket with dark bands stands in profile at an open window, reading a letter held in both hands; her face shows faintly in the leaded glass. In front of her, a blue-and-white dish of fruit tips on a carpet-covered table. On the wall behind hangs a picture of a standing Cupid, partly hidden by a green curtain on the right.",
       "collection" : "Staatliche Kunstsammlungen Dresden",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q700251",
-      "dateDisplay" : "1650s",
+      "collectionURL" : "https://skd-online-collection.skd.museum/Details/Index/415429",
+      "dateDisplay" : "c. 1657–1659",
       "id" : "wikidata-Q700251",
       "image" : {
         "format" : "jpeg",
@@ -79010,7 +79023,8 @@
         "sitelinks" : 27
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "Girl Reading a Letter at an Open Window",
       "wikidata" : "Q700251",
@@ -79942,9 +79956,9 @@
       "artist" : "Pieter de Hooch",
       "artistDeathYear" : 1683,
       "artistSort" : "Hooch, Pieter de",
-      "caption" : "A maid in a white cap, white collar and blue skirt stands on a step at the right, holding a dish and the hand of a little girl in a yellow skirt who looks up at her. To the left, through a brick archway with an inscribed tablet above it and a red shutter beside it, a woman in a black jacket and red skirt stands with her back to us at the end of a passage. The sunny courtyard has a herringbone brick floor, a wooden bucket and a broom in the foreground.",
+      "caption" : "A sunlit courtyard paved with pale bricks in a herringbone pattern. On a step at the right, a maid in a white cap and collar, dark apron and blue skirt holds a dish and the hand of a little girl in a yellow skirt, who looks up at her with her white apron gathered in one hand. To the left, through a brick archway with an inscribed tablet above it and a red shutter open beside it, a woman in a black jacket and red skirt stands in a passage with her back to us. A wooden bucket stands in the foreground, with a broom lying beside it.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q7727872",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/pieter-de-hooch-the-courtyard-of-a-house-in-delft",
       "dateDisplay" : "1658",
       "id" : "wikidata-Q7727872",
       "image" : {
@@ -80597,7 +80611,7 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "A woman drinks from a wine glass while a man waits beside her with a jug. The patterned window, tiled floor and cloth-covered table give this small encounter an unusually spacious setting.",
+      "caption" : "A young woman in a red dress sits at a table spread with a patterned, fringed cloth, tipping a wine glass to her lips. A man in a wide black hat and grey-green cloak stands beside her, one hand on a white jug. A stringed instrument rests against the empty chair in front, and light comes through a half-open window of leaded and coloured glass.",
       "collection" : "Gemäldegalerie Berlin",
       "collectionURL" : "https://search.smb.museum/object/obj-870774",
       "dateDisplay" : "c. 1658–1660",
@@ -80625,7 +80639,9 @@
         "sitelinks" : 20
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior",
+        "music"
       ],
       "title" : "The Wine Glass",
       "wikidata" : "Q782639",
@@ -84953,9 +84969,9 @@
       "artist" : "Diego Velázquez",
       "artistDeathYear" : 1660,
       "artistSort" : "Velázquez, Diego",
-      "caption" : "Women spin and wind wool in a dim workshop: at the left an older woman in a white headscarf works a spinning wheel while a young woman leans in beside a red curtain, and at the right a young woman in a white blouse and dark blue skirt, her back to us, winds yarn from a reel. Between them a woman in an orange skirt sits low on the floor, and a cat lies among the scraps of wool. Through an opening behind, on a brighter raised floor, the helmeted goddess Pallas confronts Arachne in front of a tapestry with small winged figures flying in its sky.",
+      "caption" : "Women spin and wind wool in a dim room. At the left an older woman in a white headscarf sits at a spinning wheel, and a younger woman leans in beside a red curtain. At the right a young woman in a white blouse and dark blue skirt, her back to us, holds a ball of yarn and reaches towards a wooden reel. Between them a woman in an orange skirt sits on the floor, and a cat lies among scraps of wool. Up a step behind, in a brighter room, a woman in a helmet raises her arm in front of a large tapestry, with other women standing near it.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q984058",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-spinners-or-the-fable-of-arachne/3d8e510d-2acf-4efb-af0c-8ffd665acd8d",
       "dateDisplay" : "1655–1660",
       "id" : "wikidata-Q984058",
       "image" : {
@@ -84981,7 +84997,9 @@
       },
       "tags" : [
         "everyday-life",
-        "mythological"
+        "interior",
+        "mythological",
+        "work"
       ],
       "title" : "Las Hilanderas",
       "wikidata" : "Q984058",
