@@ -15864,7 +15864,7 @@
       "artist" : "Gerrit Berckheyde",
       "artistDeathYear" : 1698,
       "artistSort" : "Berckheyde, Gerrit",
-      "caption" : "Amsterdam's Town Hall rises in bright sunlight over Dam Square, where merchants gather in a crowd, horses stand by bales of goods and a lone dog crosses the foreground.",
+      "caption" : "Amsterdam's Town Hall fills the far side of Dam Square, its domed tower against a cloudy sky, with a Gothic church at the right. A dense crowd of men in hats and cloaks stands at the left. In the middle a white horse is harnessed to a huge sack, near bales and barrels, and in the foreground a dog walks along the edge of a band of shadow.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-34",
       "dateDisplay" : "1672",
@@ -16016,7 +16016,7 @@
       "artist" : "Willem van de Velde (II)",
       "artistDeathYear" : 1707,
       "artistSort" : "(II), Willem van de Velde",
-      "caption" : "A seventy-gun British warship pitches on a high wave after a squall has broken its mast and torn one sail loose. Van de Velde sets the dark, churning sea against a bright opening near the horizon.",
+      "caption" : "A large three-masted warship heels over on a high wave, its masts slanting steeply to the left, one broad sail flapping loose from its yard. A red pennant streams from the top of the tallest mast against towering clouds and a dark sky. At far left a small boat with one mast and several figures aboard rides the waves.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-1848",
       "dateDisplay" : "c. 1680",
@@ -16044,6 +16044,7 @@
         "sitelinks" : 3
       },
       "tags" : [
+        "military",
         "seascape"
       ],
       "title" : "A Ship on the High Seas Caught by a Squall, Known as ‘The Gust’",
@@ -17088,7 +17089,7 @@
       "artist" : "Melchior d' Hondecoeter",
       "artistDeathYear" : 1695,
       "artistSort" : "Hondecoeter, Melchior d'",
-      "caption" : "A pelican's outsized bill anchors a crowded menagerie of exotic waterfowl, each feather and reflection in the pool rendered with naturalist precision.",
+      "caption" : "A large white pelican with a long pale bill stands in the foreground beside a pool full of ducks. Behind it stand a cassowary, a flamingo and a black crowned crane, against dark trees and a cloudy sky. A white feather floats on the water at lower right.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-175",
       "dateDisplay" : "c. 1680",
@@ -17116,7 +17117,7 @@
         "sitelinks" : 7
       },
       "tags" : [
-        "still-life"
+        "animals"
       ],
       "title" : "A Pelican and other Birds near a Pool, Known as ‘The Floating Feather’",
       "wikidata" : "Q1219357",
@@ -17582,8 +17583,8 @@
       "artist" : "Melchior d' Hondecoeter",
       "artistDeathYear" : 1695,
       "artistSort" : "Hondecoeter, Melchior d'",
-      "caption" : "A dark turkey, a crested white hen with chicks, a peacock, and a peahen perched on a ruined block gather on bare ground beside a classical column under a cloudy sky.",
-      "collection" : "Rijksmuseum",
+      "caption" : "A dark turkey, seen from behind, turns its red head toward a crouching white crested hen. Chicks peck about on the bare ground around her. Behind them stand a green-necked peacock and a brown peafowl perched on a stone block, with the base of a column at the left, a large tree and a cloudy blue sky.",
+      "collection" : "City of Amsterdam (on loan to the Rijksmuseum)",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-C-146",
       "dateDisplay" : "c. 1680",
       "id" : "rijks-200110729",
@@ -17653,7 +17654,7 @@
       "artist" : "Gerrit Berckheyde",
       "artistDeathYear" : 1698,
       "artistSort" : "Berckheyde, Gerrit",
-      "caption" : "Berckheyde records the newly built mansions of Amsterdam's most expensive canal stretch with mathematical precision. By omitting the young trees that actually lined the quay, he gives the Golden Bend an unusually clear, monumental frontage.",
+      "caption" : "Tall brick houses with stone doorways, front steps and rooftop statues line one side of a canal that bends away into the distance under a pale sky. On the cobbled quay men roll barrels and small groups of people stand talking. A boat with several figures and a pale flag lies at the water's edge, and the far bank recedes at left.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-4750",
       "dateDisplay" : "1672",
@@ -18060,7 +18061,7 @@
     {
       "artist" : "Ludolf Bakhuysen",
       "artistSort" : "Bakhuysen, Ludolf",
-      "caption" : "Five Dutch warships struggle through a storm near Gibraltar while wreckage churns in the foreground. The fleet had been sent to protect merchant vessels; several ships sank or were damaged, including the Hollandia shown at the right.",
+      "caption" : "Five ships pitch through a heavy sea beneath dark storm clouds that open onto pale sky at the right. Right of centre a large warship with a carved stern heels over, flags streaming from its tilted masts. A smaller ship rides the waves at far right below a cliff topped by a tower, and a broken spar, a plank and a barrel float in the surf at lower left.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-4856",
       "dateDisplay" : "c. 1695",
@@ -31460,9 +31461,9 @@
       "artist" : "Willem van de Velde the Younger",
       "artistDeathYear" : 1707,
       "artistSort" : "Younger, Willem van de Velde the",
-      "caption" : "A Dutch warship fires a cannon shot over calm water, a white cloud of smoke spreading to the left of its carved stern. Pale sails hang from the densely rigged masts. Small open boats flank the ship, while another vessel lies farther away beneath the broad, clouded sky.",
+      "caption" : "A Dutch warship lies on still water, its pale sails hanging slack, as a cannon shot sends a cloud of white smoke rolling out to the left of its bow. A small boat with a crew floats on either side of it, and in the distance at left a second ship stands with its sails taken in, under a grey and blue sky.",
       "collection" : "Rijksmuseum",
-      "collectionURL" : "https://www.rijksmuseum.nl/en/collection/object/The-Cannon-Shot--0c987a7942d3809625b09d0e175ef1bf",
+      "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-C-244",
       "dateDisplay" : "c. 1680",
       "id" : "wikidata-Q17342294",
       "image" : {
@@ -31487,6 +31488,7 @@
         "sitelinks" : 8
       },
       "tags" : [
+        "military",
         "seascape",
         "transport"
       ],
@@ -69234,10 +69236,10 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "The young guitarist looks away from her instrument as her hands continue their separate tasks on strings and frets. Her yellow jacket and pale skirt brighten the room, while a framed landscape and stacked books fill the space behind her.",
-      "collection" : "Iveagh Bequest, 1929",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q4358442",
-      "dateDisplay" : "1672",
+      "caption" : "A young woman in a yellow, fur-trimmed jacket and a cream skirt plays a guitar, her head turned away toward the left. Long ringlets hang beside her face and pearls circle her neck. A gilt-framed landscape hangs on the wall behind her, and books are piled on a table draped in a blue cloth at right.",
+      "collection" : "English Heritage, Kenwood (Iveagh Bequest)",
+      "collectionURL" : "https://www.english-heritage.org.uk/visit/places/kenwood/history-stories-kenwood/guitar_player_vermeer/",
+      "dateDisplay" : "c. 1672",
       "id" : "wikidata-Q4358442",
       "image" : {
         "format" : "jpeg",
@@ -69262,7 +69264,9 @@
         "sitelinks" : 15
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior",
+        "music"
       ],
       "title" : "The Guitar Player",
       "wikidata" : "Q4358442",
@@ -76817,10 +76821,10 @@
       "artist" : "Johannes Vermeer",
       "artistDeathYear" : 1675,
       "artistSort" : "Vermeer, Johannes",
-      "caption" : "A woman bends over her letter while her maid waits by the window with folded arms. Behind them hangs the biblical Finding of Moses, a large, dark scene that sets off the writer’s bright sleeves and the light falling across the floor.",
+      "caption" : "A woman in a white cap leans over a table draped with a red patterned carpet, writing with a pen. Behind her a maid stands with folded arms, her head turned toward a leaded window with a stained-glass panel. A large dark-framed painting fills the back wall, and on the tiled floor in front lie a crumpled paper, a dark stick and a tiny red seal.",
       "collection" : "National Gallery of Ireland",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q641666",
-      "dateDisplay" : "1670",
+      "collectionURL" : "https://onlinecollection.nationalgallery.ie/objects/8707",
+      "dateDisplay" : "c. 1670",
       "id" : "wikidata-Q641666",
       "image" : {
         "format" : "jpeg",
@@ -76845,7 +76849,8 @@
         "sitelinks" : 19
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "Lady Writing a Letter with her Maid",
       "wikidata" : "Q641666",
@@ -82693,9 +82698,9 @@
       "artist" : "Meindert Hobbema",
       "artistDeathYear" : 1709,
       "artistSort" : "Hobbema, Meindert",
-      "caption" : "A rutted sandy road runs straight into the distance between two rows of tall, thin alders with tufts of foliage at the top, with water-filled ditches on either side. A man in a yellow coat walks towards us with his dog, and on the left the church tower of Middelharnis rises above red-roofed houses. On the right a couple stand by a farmhouse and, in the foreground, a gardener tends rows of young trees, all under a wide sky of grey-blue and white clouds.",
+      "caption" : "A sandy, rutted road runs straight away from us between two rows of tall, thin trees with their foliage bunched at the tops, with ditches of water on either side. A man in a yellow coat, a gun on his shoulder, walks towards us with his dog. On the left a church tower rises above red roofs; on the right a couple stand talking near a large barn, and in the foreground a gardener works among rows of young trees. Clouds fill a wide blue sky.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q9210889",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/meindert-hobbema-the-avenue-at-middelharnis",
       "dateDisplay" : "1689",
       "id" : "wikidata-Q9210889",
       "image" : {
