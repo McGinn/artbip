@@ -675,8 +675,10 @@
   },
   "met-10522": {
     "tags": [
+      "animals",
       "portrait"
-    ]
+    ],
+    "caption": "A boy in a rose-pink coat and breeches sits on a stone step at the foot of a column. In one raised hand he holds a gold chain; its other end is looped around the neck of a grey squirrel that clings to his knee. Behind him stand dark stone piers, and at the left a landscape opens onto trees and a distant hill."
   },
   "met-10810": {
     "tags": [
@@ -1152,9 +1154,11 @@
   },
   "met-437053": {
     "tags": [
+      "landscape",
       "still-life"
     ],
-    "movement": null
+    "movement": null,
+    "caption": "Fruit, bread and kitchenware crowd a stony ledge in the open air. A cut melon sits at the centre, with peaches on a white plate and three pears to its left, and a dark bottle and loaves of bread to its right. Behind them rise a heap of green and dark grapes, a copper pot and bowl, and a handled basket spilling white cloth. Trees and a cloudy sky open onto distant hills at the left."
   },
   "met-437056": {
     "tags": [
@@ -1273,9 +1277,12 @@
   },
   "met-437447": {
     "tags": [
+      "animals",
+      "military",
       "portrait"
     ],
-    "movement": "academic art"
+    "movement": "academic art",
+    "caption": "A young officer in a red coat with dark, gold-edged lapels leans back against a pale tree trunk, legs crossed, a black hat at his waist. Beside him a brown horse with a white blaze bends its head almost to the ground. Behind them, a cloudy sky over a green landscape."
   },
   "met-437455": {
     "tags": [
@@ -1458,8 +1465,10 @@
   },
   "met-437898": {
     "tags": [
+      "music",
       "portrait"
-    ]
+    ],
+    "caption": "A young woman with a cloud of fair curls and a pale blue bow and trailing ribbon in her hair turns her eyes upward, lips parted. She wears a shimmering silver-grey satin dress with a blue bow at the bodice and leans on a green velvet seat with a carved gilt frame, a folded sheet of music in her hand. Behind her, the oval is almost black."
   },
   "met-437900": {
     "tags": [
@@ -1678,10 +1687,12 @@
   },
   "nga-102": {
     "tags": [
+      "animals",
       "family",
       "group-portrait",
       "portrait"
-    ]
+    ],
+    "caption": "A woman in a white gown, a rose-pink mantle heaped across her knees, sits in front of a low grey balustrade with her arms around two children. Massive tree trunks rise behind her. A boy in a red suit leans into her lap, a fair-haired girl in white with a blue sash smiles out beside him, and a shaggy dog sits at their feet."
   },
   "nga-106382": {
     "tags": [
@@ -1691,8 +1702,11 @@
   },
   "nga-113": {
     "tags": [
+      "flowers",
+      "landscape",
       "portrait"
-    ]
+    ],
+    "caption": "A young girl in a frilled lace cap, a black hooded cape edged with lace and a full white dress with a teal-blue sash sits low on the ground in a landscape. Her right arm, in a pale-yellow mitten that runs up the forearm, reaches up to a pink rose on a bush growing from a large urn at the left. Her other hand rests closed on her skirt, and her eyes look away to the left."
   },
   "nga-1138": {
     "tags": [
@@ -1852,9 +1866,11 @@
   },
   "nga-39729": {
     "tags": [
-      "portrait"
+      "landscape",
+      "portrait",
+      "sport"
     ],
-    "caption": "William Grant glides toward us with folded arms, his head turned to the side and one skate trailing behind. Painted after a skating outing in London’s Hyde Park, the portrait sets his dark clothes against pale ice and a winter sky."
+    "caption": "A man in a black hat and dark suit skates toward us with his arms folded, his head turned to our right. Behind him other skaters move across grey ice, two men stand together beneath a bare tree, and two small towers rise far off at left under a pale winter sky."
   },
   "nga-41": {
     "tags": [
@@ -2207,9 +2223,10 @@
   },
   "nga-99": {
     "tags": [
+      "landscape",
       "portrait"
     ],
-    "caption": "Wind lifts Elizabeth Sheridan's loose curls and translucent scarf as she sits in a rose-pink gown beneath an arching tree. Gainsborough's swirling, fluttering strokes let sitter and landscape share the same restless air.",
+    "caption": "A woman in a long rose-pink gown with a blue-green sash sits on a rock beneath a large tree that arches over her from the right. Her brown curls, loosely tied with a green ribbon, spill over one shoulder together with a pale, gauzy scarf, whose ends she holds in her lap. To the left a landscape opens under a cloudy sky, with a few white sheep in the middle distance.",
     "movement": "Romanticism"
   },
   "rijks-200106038": {
@@ -5727,9 +5744,12 @@
   },
   "wikidata-Q1652023": {
     "tags": [
-      "everyday-life"
+      "historical",
+      "interior",
+      "night"
     ],
-    "caption": "An alchemist kneels beside a flask glowing with phosphorus in a vaulted laboratory. Two assistants watch from the left, where a small flame provides another pool of light; the moon is visible through the window above."
+    "caption": "An old, bearded man in a long pale robe kneels on a tiled floor beside a large round flask that glows white on a tall stand. One arm is flung out and his eyes are raised, and a thin streak of light rises from the top of the flask. At left a boy sits at a table by a small flame, a man standing beside him. Through a pointed leaded window at upper right a full moon shines. The vaulted room is crowded with books, jars, bottles and a globe.",
+    "collectionURL": "https://www.derbymuseums.org/collection/joseph-wright-of-derby/"
   },
   "wikidata-Q1652361": {
     "tags": [
@@ -7001,12 +7021,13 @@
   },
   "wikidata-Q18686539": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "landscape"
     ],
-    "caption": "A young man climbs over a garden wall as a woman in a pale yellow gown turns to look left, her arms spread. Roses and dense foliage surround the pair. Above them, a statue of a woman with a small winged child stands on a pedestal beneath the tall trees.",
+    "caption": "A young man in a red jacket climbs over a stone balustrade at right, one knee on its top, with a ladder behind him. At left a woman in a white and yellow silk dress sits on the ground, one arm flung out and a folded paper under her other hand. Both look off to the left. Above them, on a tall pedestal among high trees, stands a statue of a woman with a small winged child at her side. Roses bloom around the pair.",
     "dateDisplay": "1771–1772",
     "year": 1771,
-    "collectionURL": "https://www.frick.org/interact/virtual_tours/fm4-24"
+    "collectionURL": "https://collections.frick.org/objects/174"
   },
   "wikidata-Q18686599": {
     "tags": [
@@ -12640,10 +12661,13 @@
   },
   "wikidata-Q3228069": {
     "tags": [
+      "everyday-life",
       "interior"
     ],
-    "caption": "A man reaches up to slide the bolt while holding a woman close beside the bedroom door. Her raised hand and turned head make the encounter difficult to read; a strong diagonal of light connects their gestures to the rumpled bedding and heavy red curtain.",
-    "movement": "Rococo"
+    "caption": "In a dim bedroom, a barefoot young man in a loose white shirt stretches up to push the bolt on the door, pressed close against a woman in yellow. Her head tips back and one hand is at his jaw. On the left a red curtain hangs over a tumbled bed, and an apple sits on a small draped table.",
+    "movement": "Rococo",
+    "dateDisplay": "c. 1777–1778",
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010064766"
   },
   "wikidata-Q3228387": {
     "tags": [
@@ -18508,11 +18532,13 @@
   },
   "wikidata-Q6106762": {
     "tags": [
+      "animals",
       "family",
       "group-portrait",
       "portrait"
     ],
-    "caption": "Lady Cockburn sits beneath heavy red curtains with her three small sons clambering over her: one on her lap at the left points upward as she turns to him, another peers over her shoulder towards us, and the baby lies across her lap. A red-and-blue macaw perches on the base of a stone column at the right, against a blue sky."
+    "caption": "Lady Cockburn sits beneath heavy red curtains with her three small sons clambering over her. One, perched on her lap at the left, points upward as she turns to him; another peers over her shoulder towards us; the baby lies across her lap in her arms, looking up at her. A red-and-blue macaw perches on the base of a stone column at the right. Between the curtains, trees and blue sky open behind the boy at her shoulder.",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/sir-joshua-reynolds-lady-cockburn-and-her-three-eldest-sons"
   },
   "wikidata-Q6106764": {
     "tags": [
@@ -21346,7 +21372,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "Four corner scenes framed by gold-brown scrollwork surround the crowned Virgin of Guadalupe, hands joined in prayer, her starry green mantle edged in gold within a blaze of golden rays.",
+    "caption": "The crowned Virgin of Guadalupe stands on a dark crescent moon, hands joined, in a green mantle scattered with gold stars over a rose robe patterned in gold, inside a ring of golden rays. Below her a winged child holds up the hems of her robe and mantle. In three corners, framed by gold-brown scrollwork, a small scene shows the same figure in miniature above a man; in the fourth, at lower right, figures open a cloak bearing her image before a kneeling man in a cape. Four lines of writing run along the bottom.",
     "title": "The Virgin of Guadalupe with the Four Apparitions",
     "artist": "Nicolás Enríquez",
     "artistSort": "Enríquez, Nicolás",
