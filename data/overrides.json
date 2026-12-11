@@ -819,7 +819,8 @@
   "met-435839": {
     "tags": [
       "cityscape"
-    ]
+    ],
+    "caption": "A high view down a long paved square to a domed church at the far end, with a tall, slender bell tower rising just to its right. Arcaded buildings line both sides, with white cloths and awnings hanging from the windows on the left. Small figures stroll and stand about on pale paving crossed by white lines, under a blue sky with white clouds."
   },
   "met-435844": {
     "tags": [
@@ -857,7 +858,8 @@
   "met-435888": {
     "tags": [
       "everyday-life"
-    ]
+    ],
+    "caption": "A young man in a brown jacket leans on a stone ledge and blows a clear bubble from a thin straw; the bubble hangs in front of the ledge. At left a glass of whitish liquid holds a second straw. At right a small child in a dark plumed cap peers over the ledge, only eyes, nose, cap and fingertips showing. Leaves show at upper left against the dark."
   },
   "met-436002": {
     "tags": [
@@ -1047,7 +1049,8 @@
     "tags": [
       "flowers",
       "still-life"
-    ]
+    ],
+    "caption": "A tall bouquet rises from a dark, carved vase on a stone ledge, set in a shadowy niche with a rounded top. Near the top a white tulip streaked with red stands out, with pale hollyhocks to its left and pink roses and a passionflower lower down. A peach and bunches of green and dark grapes lie at the foot of the vase, and a snail climbs a broad leaf at lower left."
   },
   "met-436658": {
     "tags": [
@@ -2448,7 +2451,7 @@
       "flowers",
       "still-life"
     ],
-    "caption": "Flowers spill from an earthenware vase decorated with playing putti, with a nest of eggs on the ledge beside it. The towering crown imperial and curling tulip petals stand against a pale garden setting, where a statue of Flora appears at the left."
+    "caption": "Flowers spill from an earthenware vase decorated with playing putti, set on a stone ledge with a bird's nest of speckled eggs at the right. An orange crown imperial towers over the bouquet, and butterflies hover and settle among the blooms. Behind, a statue of Flora stands at the left in a light park landscape."
   },
   "rijks-200108883": {
     "tags": [
@@ -2705,11 +2708,11 @@
       "flowers",
       "still-life"
     ],
-    "caption": "More than ten flower species, including iris, poppy, rose, and carnation, share a bouquet that could never have existed in nature because they bloom at different times. Rachel Ruysch assembled it from extensive studies of living and preserved flowers.",
+    "caption": "Roses, poppies, an iris, carnations and blue-and-white bindweed spill from a round glass vase on a marble tabletop. Insects crawl and fly among the blooms. The wall behind is dark at left and turns grey at right, and a single rose lies on the front edge of the marble at lower left.",
     "artist": "Rachel Ruysch",
     "artistSort": "Ruysch, Rachel",
     "artistDeathYear": 1750,
-    "collectionURL": "https://www.rijksmuseum.nl/en/collection/object/Still-Life-with-Flowers-on-a-Marble-Tabletop--c85a26dc4e6bc4b7712f050305f30524"
+    "collectionURL": "https://www.rijksmuseum.nl/en/collection/SK-A-2338"
   },
   "rijks-20027803": {
     "tags": [
@@ -2755,7 +2758,7 @@
       "group-portrait",
       "portrait"
     ],
-    "caption": "The ten regents of Amsterdam's Aalmoezeniersweeshuis sit and stand around a carpeted table while an orphan boy waits at the right. Troost identifies the orphanage's governors as an imposing civic body within a monumental interior."
+    "caption": "Ten men in long powdered wigs sit and stand around a table draped with a fringed, patterned red rug, on a raised floor framed by a great arch. Behind them is a room with columns and an arched doorway. At the lower right, at the foot of the steps, a boy in dark clothes looks out over his shoulder."
   },
   "rijks-2003051": {
     "tags": [
@@ -2875,7 +2878,7 @@
     ],
     "title": "The Lady with the Veil. The Artist's Wife Marie Suzanne Giroust",
     "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/21152/",
-    "caption": "Marie Suzanne Giroust, an accomplished artist and Roslin's wife, appears dressed for a masquerade in the Bolognese style. She holds a closed fan to her cheek and half-hides her smiling face behind a black silk veil, balancing intimacy with disguise."
+    "caption": "A smiling young woman with pale hair looks out from under a black silk veil that falls over one eye. In a long fingerless red glove she holds a folded, painted fan up against her cheek. White lace and pink silk show at her sleeve."
   },
   "wikidata-Q10467459": {
     "tags": [
@@ -5714,11 +5717,13 @@
   },
   "wikidata-Q1651874": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
     "title": "A Philosopher Lecturing on the Orrery",
     "collectionURL": "https://derbymuseums.org/collection/joseph-wright-of-derby/",
-    "caption": "Children and adults gather around a model of the solar system as a philosopher explains its workings. A lamp takes the place of the Sun, lighting the watching faces while the nearest figure becomes a dark silhouette."
+    "caption": "In a dark room a white-haired man in a red gown stands behind a model of the planets, one hand on its curved bands. Two children peer in beneath the bands, their faces brightly lit, while a figure seen from behind in the foreground is a dark shape against the glow. At left a man writes notes beside a woman in a wide hat; at right two men watch, below shelves of books.",
+    "dateDisplay": "1764–1766"
   },
   "wikidata-Q1652023": {
     "tags": [
@@ -6326,9 +6331,11 @@
   },
   "wikidata-Q17635065": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "music",
+      "theatre"
     ],
-    "caption": "Mezzetin sits with crossed legs in an overgrown garden, playing a guitar and tilting his face upward. His striped costume is paired with a white ruff, pink hat and short cape. A female statue in the background turns away from the theatrical character.",
+    "caption": "A man in a striped pink, blue and white suit, a white ruff and a pink beret sits on a bench in an overgrown garden, playing a guitar. His head tips back and his eyes roll upward. Behind him among the trees, a statue of a woman stands with her back turned.",
     "dateDisplay": "c. 1718–1720",
     "year": 1718,
     "collectionURL": "https://www.metmuseum.org/art/collection/search/437926"
@@ -6539,9 +6546,10 @@
   },
   "wikidata-Q18167078": {
     "tags": [
+      "architecture",
       "historical"
     ],
-    "caption": "Cleopatra holds a pearl above a tall glass as Mark Antony watches from across the banquet table. Servants, guests and a dog surround them beneath monumental columns, with musicians on a balcony beyond. The scene illustrates her legendary wager to consume a fortune by dissolving the pearl in vinegar.",
+    "caption": "Cleopatra, in a gold gown and white ruff, sits at a banquet table holding up a small pearl beside a tall glass. Mark Antony, in a red cloak and plumed helmet, sits at the right end of the table with his back half-turned to us, a large hound by his chair. Servants and guests crowd round beneath fluted columns, and figures lean over a balcony against the sky; two of them blow curved horns.",
     "dateDisplay": "1743–1744",
     "year": 1743,
     "collectionURL": "https://www.ngv.vic.gov.au/explore/collection/work/4409/"
@@ -6713,9 +6721,11 @@
   },
   "wikidata-Q18552705": {
     "tags": [
+      "animals",
+      "flowers",
       "portrait"
     ],
-    "caption": "Madame de Pompadour stands in a pink gown trimmed with pale ruffles and bows, resting one arm on the pedestal of a garden sculpture. She holds a closed fan, with a small spaniel seated on the green bench below. Flowers and dark foliage surround her, and one slipper projects beneath the skirt.",
+    "caption": "A woman in a full pink silk gown, heavy with pale ruffles, lace and bows, stands in a dark green garden and looks straight out. Her arm rests on the pedestal of a stone statue of a woman holding a winged child, and that hand lets a closed fan hang down. A small spaniel sits on a green bench at the left, with roses growing around it.",
     "dateDisplay": "1759",
     "year": 1759,
     "collectionURL": "https://www.wallacecollection.org/explore/explore-in-depth/bouchers-paintings/the-paintings/madame-de-pompadours-portrait/"
@@ -7112,7 +7122,7 @@
     "tags": [
       "nude"
     ],
-    "caption": "A woman reclines on her stomach among white pillows and deep blue drapery, turning her face toward the viewer. A loose white garment covers her upper body while her bare legs extend across the cushions. A red flower decorates her dark hair; a lidded vessel and small open box sit at lower left.",
+    "caption": "A young woman with dark hair lies on her front across a low couch piled with white cushions and deep blue drapery, turning her face toward the viewer. A white shift has slipped off one shoulder and is pushed up, leaving her buttocks and legs bare. At lower left, a lidded jar, an open box and strings of pearls sit on a small gilded table.",
     "title": "Brown Odalisque",
     "dateDisplay": "1745",
     "year": 1745,
@@ -7341,7 +7351,7 @@
       "architecture",
       "cityscape"
     ],
-    "caption": "Gondolas and a richly decorated covered barge cross the green-blue Grand Canal. The pink facade of Santa Croce rises beside the quay on the right, while pale buildings line the opposite bank. A dome and bell towers mark the distant bend, beneath a broad blue sky crossed by low bands of white cloud.",
+    "caption": "An ornate covered barge sits at the far left of the green-blue Grand Canal, ropes running forward from its bow, while gondolas and rowing boats cross the water in front. The pink facade of Santa Croce rises beside the quay on the right, and pale buildings line the opposite bank. A green dome and a bell tower mark the distance, beneath a broad blue sky crossed by low bands of white cloud.",
     "title": "Venice: Upper Reaches of the Grand Canal facing Santa Croce",
     "dateDisplay": "c. 1738",
     "year": 1738,
@@ -7635,9 +7645,12 @@
   "wikidata-Q19911765": {
     "tags": [
       "allegorical",
-      "mythological"
+      "animals",
+      "mythological",
+      "nsfw",
+      "nude"
     ],
-    "caption": "In this ceiling design, Apollo stands in a golden glow beneath a broad expanse of pale sky. Horses, winged figures and other deities gather on banks of cloud. Groups representing the continents line the edges, surrounded by a painted architectural border with white figures and gold ornament.",
+    "caption": "A ceiling design seen from below. Apollo stands in a burst of sunlight on clouds left of centre; to the right, winged figures lead a dark horse, a white horse and a tan one up a bank of cloud. A helmeted figure and a woman recline on a dark cloud below, and other gods float across a pale sky. Crowds of figures and animals line all four edges, the top group upside down, inside a painted cornice with pale sculptural figures at the corners.",
     "title": "Allegory of the Planets and Continents",
     "dateDisplay": "1752",
     "year": 1752,
@@ -18650,7 +18663,9 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Lady Howe stands full-length in a landscape in a pale pink silk dress, a sheer patterned apron over the skirt and deep lace ruffles at her elbows, under a wide straw hat trimmed with white ribbon. A choker of pearls circles her neck, and one hand rests on her hip, a black bracelet round its wrist. A slender tree rises at right against a heavy, cloudy sky, with a wooden fence behind her."
+    "caption": "A young woman stands full-length out of doors in a pink silk dress, a sheer white apron sprigged with flowers over the skirt and layers of white lace falling from her elbows. A wide straw hat tied with white ribbon sits on her head and several strands of pearls circle her neck. One hand rests on her hip, a black band at its wrist. A tall tree with a broken limb rises at right, a fence of rough palings runs behind her, and the sky is dark with cloud.",
+    "dateDisplay": "c. 1764",
+    "collectionURL": "https://artsandculture.google.com/asset/mary-countess-howe-thomas-gainsborough/kQGlwSY2hCyDIQ"
   },
   "wikidata-Q6314660": {
     "tags": [
@@ -20462,10 +20477,13 @@
   },
   "wikidata-Q956541": {
     "tags": [
-      "historical"
+      "battle",
+      "historical",
+      "military"
     ],
-    "caption": "General Wolfe lies dying on the battlefield in a red coat and breeches, held by officers in red uniforms while a man in a blue coat presses a white cloth to his body. An Indigenous warrior crouches at lower left with his chin on his fist, watching him, and a soldier raises a large flag above the group. A musket lies on the ground in front, and smoke from the battle drifts across the sky, with ships' masts at the right.",
-    "movement": null
+    "caption": "A young officer in a red coat lies back on the ground, eyes turned upward, supported by men in red and blue coats; one presses a white cloth to his body. At lower left an Indigenous man crouches with his chin on his hand, watching him. Above the group a man holds up a large flag against dark smoke and cloud. A musket lies in front; troops fight in the smoke at far left, and ships' masts rise from the water at right.",
+    "movement": null,
+    "collectionURL": "https://artsandculture.google.com/asset/9QFn3QQn2sQaZw"
   },
   "wikidata-Q956738": {
     "tags": [
@@ -21098,9 +21116,10 @@
   "cleveland-109245": {
     "tags": [
       "family",
+      "group-portrait",
       "portrait"
     ],
-    "caption": "Elizabeth Shewell West presses her cheek to her son Raphael's within a dark painted oval, his white shirt and her gold-flecked green shawl catching the light.",
+    "caption": "Elizabeth Shewell West presses her cheek to her son Raphael's within a dark painted circle, his white shirt and her gold-flecked green shawl catching the light.",
     "title": "Elizabeth Shewell West and Her Son, Raphael",
     "artist": "Benjamin West",
     "artistSort": "West, Benjamin",
@@ -21173,7 +21192,7 @@
       "interior",
       "portrait"
     ],
-    "caption": "Four members of the Dutton family play cards at a green-topped table in a teal drawing room hung with gilt-framed paintings, a fire burning in the white marble fireplace.",
+    "caption": "A family gathers over cards in a blue-green drawing room hung with gilt-framed paintings. On the left a young woman in pale pink faces an older man at a green-topped table; on the right a young man in grey plays a card while an older woman in black sits beside him with an open book. A fire burns in a white marble fireplace at the right.",
     "title": "The Dutton Family in the Drawing Room of Sherborne Park, Gloucestershire",
     "artist": "Johann Zoffany",
     "artistSort": "Zoffany, Johann",
@@ -21384,7 +21403,7 @@
       "animals",
       "seascape"
     ],
-    "caption": "A hawk perched on a blue-green rock turns its head toward a red sun, its brown plumage drawn in fine overlapping strokes above curling, white-crested waves.",
+    "caption": "A brown-and-white hawk stands on a tall blue-green rock that rises out of white-crested waves, its head turned in profile to the right. A red sun hangs in the upper right corner of the silk.",
     "title": "Hawk at Sunrise",
     "artist": "Jeong Hong-Rae",
     "artistSort": "Jeong Hong-Rae",
@@ -22042,14 +22061,15 @@
   },
   "wikidata-Q12912886": {
     "tags": [
+      "animals",
       "interior",
       "portrait"
     ],
-    "caption": "Madame de Pompadour sits at her embroidery frame in a flower-patterned gown with lace and striped bows, while a black spaniel stands on a stool with its paws on the frame.",
+    "caption": "A woman in a white, flower-patterned gown with lace ruffles and striped bows sits at an embroidery frame, holding a needle, and looks out at the viewer. A small black dog stands on its hind legs on a stool, front paws on the frame. A gilded worktable and bookcase fill the right; a red curtain hangs at the left.",
     "title": "Madame de Pompadour at her Tambour Frame",
     "artist": "François-Hubert Drouais",
     "artistSort": "Drouais, François-Hubert",
-    "dateDisplay": "1763",
+    "dateDisplay": "1763–1764",
     "year": 1763,
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/francois-hubert-drouais-madame-de-pompadour-at-her-tambour-frame",
     "artistDeathYear": 1775
