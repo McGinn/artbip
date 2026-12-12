@@ -4314,7 +4314,7 @@
       "artist" : "Thomas Lawrence",
       "artistDeathYear" : 1830,
       "artistSort" : "Lawrence, Thomas",
-      "caption" : "A young woman in a diaphanous white gown pauses on a garden terrace beside a live peacock, a single rose held out toward the viewer. Silvery, feathery brushwork unites her gauzy dress with the bird's shimmering tail.",
+      "caption" : "A young woman in a white dress with a dark teal sash leans on a stone pier on a terrace, a pink rose hanging from her fingers and a grey glove in her other hand. To the right a peacock perches on the balustrade beside a carved urn, its long tail falling down the stone; at the left the land drops to a river and distant hills.",
       "collection" : "Cleveland Museum of Art",
       "collectionURL" : "https://clevelandart.org/art/1961.220",
       "dateDisplay" : "1794",
@@ -4341,6 +4341,8 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
+        "mythological",
         "portrait"
       ],
       "title" : "Portrait of Catherine Grey, Lady Manners",
@@ -5362,7 +5364,7 @@
       "artist" : "Ralph Earl",
       "artistDeathYear" : 1801,
       "artistSort" : "Earl, Ralph",
-      "caption" : "A man in a buff coat and white stockings stands at a green-topped desk with quill pens, beside an open door revealing shelves stacked with folded bolts of patterned cloth.",
+      "caption" : "A man with pale hair tied back stands full length in a buff coat, white waistcoat, black breeches and white stockings. One hand rests on a green-topped desk that holds an inkwell with two quills and a book; his other hand holds a folded paper. At left, an open door shows shelves piled with folded cloth.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/10830",
       "dateDisplay" : "1789",
@@ -5630,7 +5632,7 @@
       "artist" : "Gilbert Stuart",
       "artistDeathYear" : 1828,
       "artistSort" : "Stuart, Gilbert",
-      "caption" : "Washington’s pale face and white neckcloth stand out against his dark coat and a green curtain. This portrait belongs to Stuart’s Vaughan group, one of the sets of likenesses through which he established the president’s public image.",
+      "caption" : "Washington looks out at the viewer, his white hair rolled into curls over the ears, with a black ribbon at the back of his neck. A white ruffled neckcloth fills the opening of a buttoned coat so dark it is nearly black. Behind him hangs a green curtain, drawn back at lower right to show pale pink and blue clouds.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/16584",
       "dateDisplay" : "begun 1795",
@@ -6926,7 +6928,7 @@
       "artist" : "Rose Adélaïde Ducreux",
       "artistDeathYear" : 1802,
       "artistSort" : "Ducreux, Rose Adélaïde",
-      "caption" : "Ducreux paints herself mid-performance at the harp, striped silk gown catching the light as she turns to meet the viewer with an easy, confident smile.",
+      "caption" : "A young woman with powdered curls and a pale blue-green ribbon stands beside a tall harp whose neck ends in a gilded scroll. One hand is raised to the top of the harp; the other reaches toward the strings. She turns her head to look out with a slight smile. Her green-and-white striped gown opens over a pale, shining skirt, and sheets of music lie on a red-draped table at the left.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436222",
       "dateDisplay" : "1791",
@@ -6955,6 +6957,7 @@
         "sitelinks" : 7
       },
       "tags" : [
+        "music",
         "portrait",
         "self-portrait"
       ],
@@ -7082,7 +7085,7 @@
       "artist" : "Henry Fuseli",
       "artistDeathYear" : 1825,
       "artistSort" : "Fuseli, Henry",
-      "caption" : "Fuseli conjures a ghastly night-hag looming over a corpse-pale infant, a spectral witches' ride glimpsed in the murk behind her, the whole scene lit like a fever dream.",
+      "caption" : "A heavy witch in a black fur cape, her breasts bare, bends over a naked child laid on a fringed white cloth and looks up at a pale, ghostly figure bursting through light in the dark sky. From the bottom edge two disembodied hands climb a ladder, one raising a long white knife, while shadowy figures dance in the gloom to either side.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436423",
       "dateDisplay" : "1796",
@@ -7110,7 +7113,11 @@
         "sitelinks" : 3
       },
       "tags" : [
-        "night"
+        "literary",
+        "night",
+        "nsfw",
+        "nude",
+        "supernatural"
       ],
       "title" : "The Night-Hag Visiting Lapland Witches",
       "wikidata" : "Q19905322",
@@ -8007,7 +8014,7 @@
       "artist" : "Sir Thomas Lawrence",
       "artistDeathYear" : 1830,
       "artistSort" : "Lawrence, Sir Thomas",
-      "caption" : "Lawrence lets the fur-trimmed cloak billow into the landscape, the sitter caught mid-turn with a knowing half-smile against a wind-scudded sky.",
+      "caption" : "A young woman in a white cloak trimmed with fur stands in a meadow under a wide, cloudy blue sky, looking back at us over her shoulder. One gloved hand holds a large fur muff with a blue ribbon. Trees and a distant valley lie behind her.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436851",
       "dateDisplay" : "1790",
@@ -10082,7 +10089,7 @@
       "artist" : "Elisabeth Louise Vigée Le Brun",
       "artistDeathYear" : 1842,
       "artistSort" : "Brun, Elisabeth Louise Vigée Le",
-      "caption" : "Vigée Le Brun poses her sitter in a broad-brimmed hat and cascading black ribbon against emerald velvet — informal, direct, and remarkably fresh in handling.",
+      "caption" : "A young woman in a white muslin dress and lace-edged fichu sits on a green velvet sofa, turning to look straight out. Her wide straw hat is bound with gray silk and piled with large dark bows. A broad dark sash circles her waist, and her crossed hands rest on a green cushion, one holding a small red-edged book.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437900",
       "dateDisplay" : "1789",
@@ -14672,7 +14679,7 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Layers of lace, white ribbon, and pink roses ornament the marquesa's silvery gown. Goya sets its elaborate shepherdess fashion against a small bell-collared pug and a pale green park landscape.",
+      "caption" : "A young woman in a wide straw hat and a silvery, flower-trimmed gown stands in a park, a pink carnation in her right hand. Pink roses and white ribbons are tucked into her gauzy overskirt, and a pink sash binds her narrow waist. At lower right a pug in a belled collar stands with one paw raised.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/92",
       "dateDisplay" : "c. 1786",
@@ -14700,6 +14707,7 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "animals",
         "portrait"
       ],
       "title" : "The Marquesa de Pontejos",
@@ -25610,9 +25618,9 @@
       "artist" : "Thomas Gainsborough",
       "artistDeathYear" : 1788,
       "artistSort" : "Gainsborough, Thomas",
-      "caption" : "William Hallett and Elizabeth Stephen walk arm in arm beneath trees, with a white dog looking up beside her. Gainsborough's light brushstrokes connect the dog's shaggy coat, her pale silk dress and the surrounding foliage.",
+      "caption" : "A young couple with powdered hair walk arm in arm along a woodland path. She wears a pale silk dress, a filmy grey stole and a broad black hat with plumes; he wears a dark suit and white stockings and carries a black hat. A shaggy white dog at her side lifts its head towards her, mouth open. Trees close in on the right; cloudy sky and distant trees open on the left.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q12738203",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/thomas-gainsborough-mr-and-mrs-william-hallett-the-morning-walk",
       "dateDisplay" : "1785",
       "id" : "wikidata-Q12738203",
       "image" : {
@@ -25637,6 +25645,8 @@
         "sitelinks" : 9
       },
       "tags" : [
+        "animals",
+        "group-portrait",
         "portrait"
       ],
       "title" : "Mr and Mrs William Hallett ('The Morning Walk')",
@@ -32802,7 +32812,7 @@
       "artist" : "Thomas Gainsborough",
       "artistDeathYear" : 1788,
       "artistSort" : "Gainsborough, Thomas",
-      "caption" : "Georgiana, Duchess of Devonshire, turns toward the viewer beneath a broad black hat trimmed with feathers. Loose curls fall around her face and shoulders, and a pink rose rests against her pale dress. Light, sweeping strokes describe the gauzy neckline and folds gathered in her hands.",
+      "caption" : "Georgiana, Duchess of Devonshire, turns to the right but looks back out at the viewer from under a wide black hat with black plumes and a pale ribbon. Long light-brown curls fall past her shoulders onto a white dress with a frilled neckline. A pink rose rests at her breast, and her hands meet at her waist beside a green ribbon. Dark foliage rises behind her at right.",
       "collection" : "Chatsworth House",
       "collectionURL" : "https://www.chatsworth.org/media/hwgciahq/the-gorgeous-nothings-room-cards-2025.pdf",
       "dateDisplay" : "1785–1787",
@@ -35511,7 +35521,7 @@
       "artist" : "Élisabeth Louise Vigée Le Brun",
       "artistDeathYear" : 1842,
       "artistSort" : "Brun, Élisabeth Louise Vigée Le",
-      "caption" : "Vigée Le Brun turns toward the viewer while holding a brush beside an unfinished portrait of Marie Antoinette. She wears a black dress with a white ruffled collar and a white head wrap tied above her curls. A bright red sash bows at her waist; her other hand supports a palette and a bundle of brushes.",
+      "caption" : "A young woman in a white turban and a black dress with a frilled lace collar turns from a large canvas to smile at the viewer. Her raised hand holds a long, slim tool to the canvas, where a woman's face and pearl necklace show at the left edge. A red sash is knotted in a big bow at her waist; her other hand grips a palette and a sheaf of brushes.",
       "collection" : "Uffizi Gallery",
       "collectionURL" : "https://www.uffizi.it/en/artworks/self_portrait_vigee_le_brun",
       "dateDisplay" : "1790",
@@ -35539,6 +35549,7 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "art",
         "portrait",
         "self-portrait"
       ],
@@ -35967,9 +35978,9 @@
       "artist" : "Anne-Louis Girodet",
       "artistDeathYear" : 1824,
       "artistSort" : "Girodet, Anne-Louis",
-      "caption" : "A shaft of moonlight illuminates Endymion's sleeping body as a winged youth lifts the branches above him. The Louvre identifies this figure as Zephyr; Girodet contrasts the sleeper's smooth, pale skin with the dense darkness of leaves and rock.",
+      "caption" : "A naked young man sleeps stretched out on a leopard skin and dull red cloth, one arm thrown back behind his head. A misty beam of light falls across his chest and face. At upper left a naked boy, seen from behind, reaches up into the dark leaves; a dog lies in the shadows at lower left.",
       "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q19753132",
+      "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010064831",
       "dateDisplay" : "1791",
       "id" : "wikidata-Q19753132",
       "image" : {
@@ -35995,6 +36006,7 @@
       },
       "tags" : [
         "mythological",
+        "night",
         "nsfw",
         "nude"
       ],
@@ -36814,7 +36826,7 @@
       "artist" : "Adélaïde Labille-Guiard",
       "artistDeathYear" : 1803,
       "artistSort" : "Labille-Guiard, Adélaïde",
-      "caption" : "Labille-Guiard sits before an easel in a pale blue satin dress and a broad hat trimmed with ribbons and feathers. She holds a palette and brushes while two pupils stand behind her green chair. Sculpted figures emerge from the dark background, and the shining folds of her skirt extend across the wooden floor.",
+      "caption" : "A woman in a shimmering blue satin dress and a straw hat trimmed with blue ribbons and white plumes sits at an easel with palette and brushes, looking out at us. Two young women stand behind her green velvet chair. A marble bust and a draped statue loom in the dark at left; at right a red-cushioned stool holds a pink cloth and a chalk holder, with a roll of paper or canvas behind.",
       "collection" : "Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436840",
       "dateDisplay" : "1785",
@@ -36843,7 +36855,9 @@
         "sitelinks" : 7
       },
       "tags" : [
+        "art",
         "group-portrait",
+        "interior",
         "portrait",
         "self-portrait"
       ],
@@ -37358,9 +37372,9 @@
       "artist" : "William Blake",
       "artistDeathYear" : 1827,
       "artistSort" : "Blake, William",
-      "caption" : "Newton, nude and muscular, sits hunched on a rock crusted with orange, green and blue growths, apparently on the sea bed. He bends low over a scroll unrolled on the ground, holding a pair of compasses to it with one hand and touching the drawn diagram with the other, a white cloth falling from his shoulder. The background is a deep, speckled blue-black.",
+      "caption" : "A naked, muscular young man with curly hair crouches on a large rock covered in mottled orange, green and blue growths. He bends low over a long sheet laid on the ground, its end curled into a roll. One hand holds a pair of compasses to a diagram on the sheet while a finger of the other points at it. A white cloth falls from under his chin, past his arm. The background is a dark, speckled blue.",
       "collection" : "Tate",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1996494",
+      "collectionURL" : "https://www.tate.org.uk/art/artworks/blake-newton-n05058",
       "dateDisplay" : "1795–c. 1805",
       "id" : "wikidata-Q1996494",
       "image" : {
@@ -37385,7 +37399,8 @@
         "sitelinks" : 9
       },
       "tags" : [
-        "portrait"
+        "allegorical",
+        "figure"
       ],
       "title" : "Newton",
       "wikidata" : "Q1996494",
@@ -38200,7 +38215,7 @@
       "artist" : "Thomas Gainsborough",
       "artistDeathYear" : 1788,
       "artistSort" : "Gainsborough, Thomas",
-      "caption" : "Sarah Siddons turns her head to the left beneath a broad black hat with dark feathers. A blue sash crosses her striped gown, and a yellow mantle wraps her shoulders. Her hands rest around a brown fur muff in her lap, while red drapery fills the background.",
+      "caption" : "Sarah Siddons sits turned to the left, her face almost in profile, under a wide black hat heaped with black ostrich feathers and a ribbon. She wears a blue-and-white striped gown with a blue sash and a yellow fur-edged mantle, and rests her hands on a large fox-fur muff in her lap. A dark red curtain hangs behind her, and a red chair back shows at the right.",
       "collection" : "National Gallery",
       "collectionURL" : "https://www.nationalgallery.org.uk/paintings/thomas-gainsborough-mrs-siddons",
       "dateDisplay" : "1785",
@@ -49681,10 +49696,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Truth stands in a white dress holding a book and a sceptre, beside the winged figure of Time with his hourglass. Below them, History writes in an open book. The pale clothing and broad wings open a luminous space against the surrounding darkness.",
+      "caption" : "A young woman in a white dress stands with one arm stretched out, a small book in her hand. Her other hand holds a slender rod, and an old bearded man with huge white wings grips her wrist, an hourglass in his free hand. In front, a woman bare to the waist sits on a rock writing in a book, a green cloth across her lap. A large open book lies on the ground at the lower left.",
       "collection" : "Nationalmuseum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q2837807",
-      "dateDisplay" : "1797",
+      "collectionURL" : "https://collection.nationalmuseum.se/en/collection/item/22643/",
+      "dateDisplay" : "1804–1808",
       "id" : "wikidata-Q2837807",
       "image" : {
         "format" : "jpeg",
@@ -49708,7 +49723,9 @@
         "sitelinks" : 11
       },
       "tags" : [
-        "allegorical"
+        "allegorical",
+        "nsfw",
+        "nude"
       ],
       "title" : "Truth, Time and History",
       "wikidata" : "Q2837807",
@@ -65263,9 +65280,9 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Red bows and a wide sash punctuate the duchess’s white dress, with another red bow on the little dog beside her. Her pointing hand draws attention to Goya’s dedication and the date on the ground, balancing the formal pose with a small, specific gesture.",
-      "collection" : "Liria Palace",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q3937445",
+      "caption" : "A woman with a mass of black curls stands full-length in a long white dress, a wide red sash at her waist, red bows in her hair and at her breast, and red beads at her throat. Her outstretched right hand points down towards a faint inscription on the ground, above a small white dog with a red bow on its leg. Behind her a low landscape stretches under a pale sky.",
+      "collection" : "Fundación Casa de Alba, Liria Palace, Madrid",
+      "collectionURL" : "https://www.fundacioncasadealba.com/en/obras-maestras/dona-maria-del-pilar-teresa-cayetana-de-silva-alvarez-de-toledo-xiii-duquesa-de-alba",
       "dateDisplay" : "1795",
       "id" : "wikidata-Q3937445",
       "image" : {
@@ -74731,7 +74748,7 @@
       "artist" : "Thomas Gainsborough",
       "artistDeathYear" : 1788,
       "artistSort" : "Gainsborough, Thomas",
-      "caption" : "A white horse draws a cart carrying two women along a woodland track under towering trees, as boys walk beside it, a man gathers sticks at right, and a dog runs in front.",
+      "caption" : "A white horse pulls a heavily laden cart along a woodland track beneath tall trees, two girls sitting on top of the load. Two boys and a pale dog walk beside the big wheel. At right a man bends over a pile of branches; at lower left two figures rest by the path with a dark dog.",
       "collection" : "National Gallery",
       "collectionURL" : "https://www.nationalgallery.org.uk/paintings/thomas-gainsborough-the-market-cart",
       "dateDisplay" : "1786",
@@ -74758,6 +74775,8 @@
         "sitelinks" : 9
       },
       "tags" : [
+        "animals",
+        "everyday-life",
         "landscape",
         "pastoral"
       ],
@@ -76196,9 +76215,9 @@
       "artist" : "Jacques-Louis David",
       "artistDeathYear" : 1825,
       "artistSort" : "David, Jacques-Louis",
-      "caption" : "Marie-Anne Lavoisier, in a white dress with a ruffled lace collar and a pale blue sash, her powdered hair falling in long curls down her back, stands leaning on her husband's shoulder and looks out at us. Antoine Lavoisier, seated in black with a white lace jabot, keeps his quill on the paper and looks up at her. The red-draped table carries papers, an inkwell and glass scientific apparatus, and a large glass flask lies on the floor at right, before a grey marble wall with fluted pilasters.",
+      "caption" : "Madame Lavoisier, in a white dress with a lace collar and a blue sash, leans an arm on her seated husband's shoulder and looks out at us. Antoine Lavoisier, in black with a pleated linen neck cloth, holds his quill to the papers and looks up at her. Glass-and-brass apparatus stands on the red velvet tablecloth, and a large glass globe lies on the floor by his foot. Behind them is a grey marble wall.",
       "collection" : "Metropolitan Museum of Art",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q613928",
+      "collectionURL" : "https://www.metmuseum.org/art/collection/search/436106",
       "dateDisplay" : "1788",
       "id" : "wikidata-Q613928",
       "image" : {
@@ -84316,10 +84335,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Four young women in full skirts and fitted bodices stand in a ring on a grassy rise, holding out a cream blanket and tossing a life-size straw doll into the air. The limp figure, with a white painted face and red cheeks, wears a dark blue coat, red breeches and grey stockings. Trees, a square tower and a cloudy sky fill the background.",
+      "caption" : "Four young women in full skirts stand in a ring on open ground, holding a cream blanket stretched between them. Above it a limp doll flies through the air, with a white face, red cheeks, a dark blue coat, red breeches and grey stockings. Trees, a square tower and a cloudy sky fill the background.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q952796",
-      "dateDisplay" : "1790s",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-straw-manikin/a1af2133-ff7b-4f47-a4ac-030cb23cb5b6",
+      "dateDisplay" : "1791–1792",
       "id" : "wikidata-Q952796",
       "image" : {
         "format" : "jpeg",
@@ -84343,6 +84362,7 @@
         "sitelinks" : 9
       },
       "tags" : [
+        "allegorical",
         "everyday-life"
       ],
       "title" : "The Straw Manikin",
