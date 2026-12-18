@@ -484,7 +484,8 @@
     "tags": [
       "cityscape",
       "historical"
-    ]
+    ],
+    "caption": "A fire blazes on the far side of a wide river, its orange, yellow and red flames streaming up and to the left across a grey sky. Its glare lights the arches of a long bridge and runs down into the water. People crowd the near bank at lower left, and at lower right a dark boat with a tall stack leads a long, crowded craft toward the blaze."
   },
   "cleveland-127571": {
     "tags": [
@@ -540,8 +541,10 @@
   },
   "cleveland-136911": {
     "tags": [
-      "cityscape"
-    ]
+      "cityscape",
+      "landscape"
+    ],
+    "caption": "Florence spreads out below a low stone wall in evening light, the sun sinking toward the mountains at the left. A river with bridges winds through the red-roofed city; to the right rise a tall square tower and a great orange dome beside a slender bell tower. On the wall's near side an old man in a brown habit sits, a man plays a stringed instrument to a small group, and goats stand or lie on the wall and in the grass."
   },
   "cleveland-138464": {
     "tags": [
@@ -662,9 +665,12 @@
   },
   "met-10159": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "landscape",
+      "transport"
     ],
-    "caption": "A trader and his son travel down the Missouri in a narrow canoe, their reflections stretching across still water. A small tethered animal sits at the bow, its dark silhouette balancing the paddler against the pale, hazy distance.",
+    "caption": "Two men and a small black animal drift down a broad, glassy river in a long canoe. At the right an older man in a tall red-banded cap and a pink striped shirt holds a paddle in the water, a pipe in his mouth. In the middle a younger man in a blue striped shirt leans on the covered load, chin in hand, a dead bird beside him. Both look out at the viewer. The animal sits tethered by a chain at the left end, and wooded banks fade into haze behind.",
     "movement": "Luminism"
   },
   "met-10497": {
@@ -676,7 +682,8 @@
   "met-10499": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "A giant goblet stands on a rocky outcrop above a wide valley, the rim of its brown bowl and the ring around its foot thick with greenery. Small sailboats float on the water in the bowl, and thin streams spill over the edge. A pale sun shines through a hazy sky over distant mountains, and small buildings sit at the water's edge below."
   },
   "met-10522": {
     "tags": [
@@ -1420,9 +1427,13 @@
   },
   "met-437854": {
     "tags": [
+      "animals",
+      "hunting",
       "seascape"
     ],
-    "movement": "Romanticism"
+    "movement": "Romanticism",
+    "caption": "A dark, rounded hump rears out of a churning greenish sea at left, a streak of red on its side and a plume of pinkish spray above it. Behind it a sailing ship with pale sails leans through the haze, small reddish-brown boats in the water at its foot. A pale, streaked sky fills most of the canvas.",
+    "year": 1845
   },
   "met-437869": {
     "tags": [
@@ -3017,8 +3028,8 @@
       "religious"
     ],
     "title": "Fallen Angel",
-    "collectionURL": "https://www.museefabre.fr/sites/default/files/2022-07/dossier_pedagogique_peintures_italiennes_du_musee_fabre.pdf",
-    "caption": "The defeated Satan shields his face beneath folded dark wings while looking outward with wounded pride. Above him, a legion of radiant angels rises toward God, sharpening Cabanel's contrast between despairing rebellion and heavenly joy."
+    "collectionURL": "https://www.museefabre.fr/lange-dechu",
+    "caption": "A naked young man with wings and a mass of red curls reclines on a rock, a great dark wing rising behind him and running down beneath his body. His raised right forearm covers his face below the eyes, his hands clasped beside it, and the eyes look out from under knitted brows. High in a pale blue sky, a long stream of pale, blue-robed angels drifts across the picture."
   },
   "wikidata-Q10749451": {
     "tags": [
@@ -3947,10 +3958,13 @@
   },
   "wikidata-Q11938897": {
     "tags": [
-      "everyday-life"
+      "dance",
+      "everyday-life",
+      "music"
     ],
-    "caption": "Guests at a Jewish wedding in Morocco fill the shaded edges of a white-walled courtyard trimmed in blue-green. At left a woman in a gold-embroidered bodice and dark skirt dances with one arm raised, a white scarf in her hands, while musicians sit cross-legged on mats in the centre, one in a white turban and red vest playing a round-bodied stringed instrument beside a man with a frame drum. Faces peer down from the balconies above.",
-    "movement": "Orientalism"
+    "caption": "A woman dances in a white-walled courtyard trimmed in blue-green, one arm raised and a white cloth in her hands. Guests crowd the shaded sides. In the centre men sit cross-legged on mats: one in a white turban and red vest plays a round-bodied stringed instrument, and the man beside him, on the viewer's right, holds up a frame drum. Above, figures look down from a balcony at left and over the roof edge at right.",
+    "movement": "Orientalism",
+    "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010065868"
   },
   "wikidata-Q1194663": {
     "tags": [
@@ -4252,10 +4266,16 @@
   },
   "wikidata-Q1214313": {
     "tags": [
-      "allegorical"
+      "allegorical",
+      "family",
+      "seascape"
     ],
-    "caption": "Five figures of different ages gather on the shore beneath a luminous yellow sky. Five sailing vessels lie at different distances offshore, giving Friedrich’s quiet coastal scene the rhythm of a journey through life.",
-    "movement": "Romanticism"
+    "caption": "An old man in a long coat and fur cap stands with his back to us on a grassy shore, leaning on a stick. Ahead of him a man in a top hat turns and gestures, while two small children, one holding up a blue flag with a yellow cross, and a young woman in a red dress sit on the slope. Five sailing ships stand at different distances on a calm sea under a yellow and violet evening sky.",
+    "movement": "Romanticism",
+    "dateDisplay": "c. 1834",
+    "year": 1834,
+    "collection": "Museum der bildenden Künste Leipzig",
+    "collectionURL": "https://web.archive.org/web/20170604122942/http://www.mdbk.de/sammlungen/detailseiten/caspar-david-friedrich"
   },
   "wikidata-Q1214779": {
     "tags": [
@@ -5618,7 +5638,7 @@
       "seascape",
       "transport"
     ],
-    "caption": "A dark steam boat sits low among rough waves, with a slender mast rising against a pale opening in the storm. Broad curves of grey, white and brown sweep around the vessel, while a dark plume bends across the upper part of the sky.",
+    "caption": "The dark hull of a steamboat sits low at the centre of a storm, a thin mast with a small flag leaning up into a patch of white light. A brown plume curls up beside the mast and sweeps across the top, while strokes of grey, white and brown swirl round the boat through sea and sky.",
     "dateDisplay": "exhibited 1842",
     "year": 1842,
     "collection": "Tate Britain",
@@ -6155,10 +6175,12 @@
   },
   "wikidata-Q17189258": {
     "tags": [
+      "interior",
       "portrait"
     ],
-    "caption": "The Comtesse d'Haussonville, in a pale blue dress with red ribbons in her hair, stands in front of a blue-draped mantel and looks out at us, the fingers of one hand at her chin and the other arm folded across her waist. The tall mirror behind her shows the back of her head and shoulders. On the mantel stand vases, flowers, a few white cards with turned-up corners and a pair of black opera glasses, and a yellow shawl lies over a chair at lower right.",
-    "movement": "Neoclassicism"
+    "caption": "A young woman in a shimmering pale lavender-blue dress, red ribbons in her hair, stands before a mantel draped in dark blue velvet. One hand is raised to her chin; the other arm is folded across her waist. A gilt-framed mirror behind her shows the back of her head and shoulders. Vases of flowers, a few white cards and a pair of black opera glasses sit on the mantel, and a yellow shawl lies over a chair at lower right.",
+    "movement": "Neoclassicism",
+    "collectionURL": "https://collections.frick.org/objects/105"
   },
   "wikidata-Q1720631": {
     "tags": [
@@ -6263,12 +6285,14 @@
   },
   "wikidata-Q17491812": {
     "tags": [
+      "animals",
       "everyday-life",
-      "nsfw",
-      "nude"
+      "figure",
+      "nsfw"
     ],
-    "caption": "A young man crouches beside two fighting roosters while a young woman watches from a fountain. Gérôme sets their smooth, pale bodies against weathered stone and a distant sea, with a damaged sphinx carved behind them.",
-    "movement": "Neo-Greek"
+    "caption": "A young man, bare but for a cloak over his shoulders and a wreath of leaves in his hair, kneels on bare ground with one hand on the back of a red-brown rooster. A black rooster leaps at it, wings raised and claws out. Beside them a young woman in sheer white drapery and a yellow cloak leans away, hand at her throat, looking down at the birds. Behind them stand a stone pillar with a key-pattern frieze, a broken carved figure with a human head, flowering shrubs and a blue sea with a distant headland.",
+    "movement": "Neo-Greek",
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE001311"
   },
   "wikidata-Q17491886": {
     "tags": [
@@ -6330,7 +6354,7 @@
       "architecture",
       "cityscape"
     ],
-    "caption": "An architect reclines among books and drawings atop a monumental column, framed by green curtains and an arch. Beyond him, an imaginary waterfront combines classical temples, arcades and distant pyramids with a dark Gothic church at the left. Tiny boats and crowds emphasize the enormous scale of the buildings.",
+    "caption": "A man in a dark coat reclines on huge books on top of a giant column, with papers and drawings around him, under an arch hung with green curtains. Beyond him boats and crowds fill a waterfront lined with temples, arcades, a domed rotunda and a fountain. A pyramid rises in the far distance, and a Gothic church stands among dark trees at the left.",
     "dateDisplay": "1840",
     "year": 1840,
     "collectionURL": "https://artsandculture.google.com/asset/the-architect-s-dream/bAEN33kJ19wwgg"
@@ -6503,15 +6527,15 @@
   },
   "wikidata-Q18010742": {
     "tags": [
-      "everyday-life",
       "interior",
+      "music",
       "nsfw",
       "nude"
     ],
-    "caption": "A woman reclines with her arms raised behind her head on patterned cushions, white cloth covering her legs. Beside her, a seated musician plays a long-necked string instrument, while a turbaned attendant stands behind a golden railing. Red curtains, blue fabric and geometric patterns fill the interior.",
+    "caption": "A woman, nude to the hips, lies back on cushions with her arms folded behind her head and a white sheet over her legs. At left a woman in a white headdress and green jacket sits playing a long-necked stringed instrument. Behind a gold balustrade a dark-skinned attendant in a white headdress and flowered robe stands looking away.",
     "dateDisplay": "1839–1840",
     "year": 1839,
-    "collectionURL": "https://artsandculture.google.com/asset/odalisque-with-a-slave/twESkuiQcTe9fg",
+    "collectionURL": "https://harvardartmuseums.org/collections/object/299806",
     "movement": "Orientalism"
   },
   "wikidata-Q1803755": {
@@ -6927,7 +6951,7 @@
     "tags": [
       "interior"
     ],
-    "caption": "Sunlight streams past a white curtain into an unoccupied room, casting bright patches across the wooden floor. Two chairs stand beside a tall, dark-framed mirror, which reflects an upholstered seat and a picture on the opposite wall. The curtain curves into the room beside the balcony doorway.",
+    "caption": "Sunlight pours through a billowing white curtain at a balcony doorway into an empty room, laying bright streaks across the wooden floor. One chair stands in the light near the doorway; another stands in front of a tall mirror in a carved dark frame, which reflects a striped sofa and a framed picture. A small rug lies at lower left.",
     "dateDisplay": "1845",
     "year": 1845,
     "collectionURL": "https://search.smb.museum/object/obj-963470"
@@ -7873,7 +7897,7 @@
     "tags": [
       "cityscape"
     ],
-    "caption": "Gondolas and masted boats crowd a blue-green canal beneath a pale, cloud-streaked sky. Tall waterfront buildings line the left bank, their façades reflected in the water. At the right, figures gather on broad church steps, while a covered gondola casts a dark reflection in the foreground.",
+    "caption": "Gondolas and masted boats fill a wide canal under a blue sky streaked with white cloud; one mast near the centre is hung with banners. Pale palaces line the left bank, a tall bell tower behind them, their fronts reflected in the water. At right, small figures walk and sit on the broad steps of a columned church. In the foreground two standing men row a black covered gondola, which throws a long dark reflection.",
     "title": "Venice, from the Porch of Madonna della Salute",
     "dateDisplay": "c. 1835",
     "year": 1835,
@@ -8633,10 +8657,10 @@
     "tags": [
       "religious"
     ],
-    "caption": "Broad arcs of yellow, white and red surround a pale center, with violet at the upper right and darker brown near the lower left. A faint seated figure appears above the middle. Below, small rounded heads and loosely drawn forms gather around a dark mound, while thin curves cross the golden foreground.",
-    "dateDisplay": "1843",
+    "caption": "A vortex of yellow and white light fills the canvas, ringed with orange, red and brown, with a patch of violet at the top right. A faint seated figure sits high in the glow. Below it a dark mass rises in the centre, with a thin looped shape standing above it, and many small round faces float across the lower right.",
+    "dateDisplay": "exhibited 1843",
     "year": 1843,
-    "collectionURL": "https://www.acmi.net.au/works/120218--light-and-colour-goethes-theory-the-morning-after-the-deluge-moses-writing-the-book-of-genesis/",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/turner-light-and-colour-goethes-theory-the-morning-after-the-deluge-moses-writing-the-book-n00532",
     "collection": "Tate",
     "movement": ""
   },
@@ -8647,7 +8671,7 @@
       "seascape",
       "transport"
     ],
-    "caption": "A ship’s masts rise at the left beneath dark red clouds, while a pale sun casts a bright vertical reflection across the rough sea. Hands and a shackled leg emerge among chains in the foreground, with birds and fish crowding the waves. Red, gold and gray strokes spread across the water beneath the luminous sky.",
+    "caption": "A ship’s masts rise at the left beneath dark red clouds, while a low yellow sun casts a bright vertical reflection across the rough sea. Hands and a shackled leg emerge among chains in the foreground, with birds and fish crowding the waves. Red, gold and gray strokes spread across the water beneath the luminous sky.",
     "dateDisplay": "1840",
     "year": 1840,
     "collectionURL": "https://collections.mfa.org/objects/31102/slave-ship-slavers-throwing-overboard-the-dead-and-dying-t",
@@ -19048,10 +19072,12 @@
   "wikidata-Q6644913": {
     "tags": [
       "everyday-life",
-      "nude"
+      "figure",
+      "interior"
     ],
-    "caption": "A woman stands with her bare back to us, a white cloth wrapped round her hips and a gold hoop in her ear, raising one hand to the bun of her dark hair. Her other hand rests on a green-covered table beside a small open box. In an oval mirror with a red frame on the grey-green wall, her reflection looks down, her face lit and her arm lifted to her head.",
-    "movement": "Danish Golden Age painting"
+    "caption": "A woman stands with her back to us, bare to the hips, where a white cloth is wrapped round her; a gold hoop hangs from her ear. She lifts her right hand to the bun of her dark hair, and her left hand rests on a green-covered table beside an open, blue-lined box. In an oval mirror with a red frame on the grey-green wall, her reflection looks down, a panelled door behind it.",
+    "movement": "Danish Golden Age painting",
+    "collectionURL": "https://www.europeana.eu/da/item/2063604/DEN_280_007"
   },
   "wikidata-Q665337": {
     "tags": [
@@ -19237,9 +19263,12 @@
   },
   "wikidata-Q6888851": {
     "tags": [
+      "animals",
+      "cityscape",
       "landscape"
     ],
-    "caption": "A domed church and ancient ruins around the Roman Forum fade into a golden haze, with a pale moon in the misty sky left of centre. Two tall columns carrying a broken piece of entablature rise on the right. In the foreground women and children gather on a slope at left, and goats climb and graze across the rocky ground."
+    "caption": "A panorama of Rome melts into a pale golden haze: a domed church at left, a great arcaded ruin near the centre, and a soft disc of light in the sky above. Two tall columns carrying a broken entablature rise on the right. In the foreground women and children gather on a slope at left, and goats stand and graze on the rocky ground.",
+    "collectionURL": "https://www.getty.edu/art/collection/object/103QTP"
   },
   "wikidata-Q689236": {
     "tags": [
@@ -19725,10 +19754,12 @@
   },
   "wikidata-Q783563": {
     "tags": [
-      "historical"
+      "historical",
+      "interior"
     ],
-    "caption": "The sick prince Antiochus lies back on a canopied bed under a dark green curtain, while the physician Erasistratus, wrapped in a grey mantle, keeps one hand on him and raises the other to his mouth, looking across the room. Another figure lies collapsed face down across the bed in red and orange drapery. At far left Stratonice, in a pale violet robe, stands apart with her head bowed, in a red-walled room of columns and painted decoration.",
-    "movement": "Neoclassicism"
+    "caption": "A young man lies back on a canopied bed under a heavy dark green curtain. A bearded man in a grey mantle leans over him from behind the bed, one hand resting on him and the other raised to his mouth, looking across the room. A figure lies face down across the bed in red and orange drapery. At left a young woman in a pale violet robe stands apart with her head bowed, in a red and grey room of columns and painted walls.",
+    "movement": "Neoclassicism",
+    "collectionURL": "https://chateaudechantilly.fr/en/categ-collection/paintings/antiochus-and-stratonice/"
   },
   "wikidata-Q7840471": {
     "tags": [
@@ -20864,7 +20895,7 @@
       "landscape",
       "religious"
     ],
-    "caption": "Hagar sits on the ground with one hand to her brow and the other raised toward an angel flying overhead, a child lying limp beside her in a sunlit, rocky landscape of trees and boulders.",
+    "caption": "A woman in a dark cloak and white headcloth kneels on bare ground, one hand pressed to her forehead and the other arm raised as she looks upward. Beside her a small boy in a white cloth lies slumped, his head tipped back. High in the sky, above the big trees, a winged angel flies. Behind them are large boulders, spiky plants, dark trees, tall yellow-brown cliffs and a wide, dry plain under a blue sky with clouds.",
     "title": "Hagar in the Wilderness",
     "artist": "Jean-Baptiste Camille Corot",
     "artistSort": "Corot, Jean-Baptiste Camille",
@@ -21388,9 +21419,10 @@
   "met-11764": {
     "tags": [
       "family",
+      "group-portrait",
       "portrait"
     ],
-    "caption": "Mrs. Mayer, in a black dress and white lace bonnet, holds her child in a bright red dress and coral necklace, both gazing out against a plain dark red-brown ground.",
+    "caption": "A dark-haired woman in a black dress and a white lace bonnet tied with a sheer ribbon holds a fair-haired small girl in a red dress, red shoes and strands of red beads. The girl holds a red bud on a thin stem and a leafy sprig; her mother holds a leafy stem ending in a pink bud. Both look out from a plain dark red-brown background.",
     "title": "Mrs. Mayer and Daughter",
     "artist": "Ammi Phillips",
     "artistSort": "Phillips, Ammi",
@@ -21487,9 +21519,10 @@
   "met-61429": {
     "tags": [
       "animals",
+      "music",
       "portrait"
     ],
-    "caption": "Maharana Sarup Singh, haloed and seated on a cushion beneath a vast red-and-gold canopy, appraises a stallion in a zigzag-patterned blanket as rows of pink-robed courtiers sit around him.",
+    "caption": "Under a red-and-gold canopy on poles, set beneath trees, a haloed ruler in pink sits on a broad pink cushioned seat, facing a red-brown horse in a pink-and-white zigzag blanket. Rows of men in pink turbans fill the right side. At lower left, women in pink veils sit with musicians, and an attendant holds a black dog in a spotted blanket.",
     "title": "Maharana Sarup Singh Inspects a Prize Stallion",
     "artist": "Tara",
     "artistSort": "Tara",
@@ -22095,9 +22128,10 @@
   },
   "wikidata-Q6799225": {
     "tags": [
-      "landscape"
+      "landscape",
+      "pastoral"
     ],
-    "caption": "A double rainbow arcs over a steep mountain valley under a dark sky, sunlight falling on green slopes and a cluster of farm buildings while goats graze in the foreground.",
+    "caption": "A bright rainbow, with a paler second arc above it, spans a steep mountain valley under a dark sky. Sunlit pastures and a cluster of farm buildings fall away on the left, a river runs through the gorge, and goats stand and lie on the ridge to the right of a broken birch in the foreground.",
     "title": "View from Stalheim",
     "artist": "Johan Christian Dahl",
     "artistSort": "Dahl, Johan Christian",
