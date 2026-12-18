@@ -4469,7 +4469,7 @@
       "artist" : "Sakai Hōitsu",
       "artistDeathYear" : 1828,
       "artistSort" : "Hōitsu, Sakai",
-      "caption" : "A gnarled, hollow-trunked tree arches over a winding blue stream and drifts of white chrysanthemums, all set against a flat gold ground. The tree's dark, twisting silhouette gives structure to an otherwise pure decorative surface.",
+      "caption" : "A massive tree with a dark, mottled trunk leans in from the right, its broad green leaves and clusters of blue flowers spreading across the top of a two-panel gold screen. White and yellow chrysanthemums crowd a pale green bank below, and a dark blue stream traced with fine gold lines winds across the lower left.",
       "collection" : "Cleveland Museum of Art",
       "collectionURL" : "https://clevelandart.org/art/1964.386",
       "dateDisplay" : "early 1800s",
@@ -7509,7 +7509,7 @@
       "artist" : "Attributed to Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco (attributed)",
-      "caption" : "Two majas in pale, gold-trimmed dresses lean across a wrought-iron balcony rail, sharing a teasing glance as shadowy, cloaked men loom behind them. The scene's authorship is currently attributed to Francisco Goya.",
+      "caption" : "Two young women with gold-flecked sleeves lean on a dark balcony railing: one in a white dress under dark lace, the other in a black skirt under a white veil. Behind them stand two men in dark hats: one peers down over the left woman's shoulder, the other is wrapped in a brown cloak, his face covered below the eyes.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436548",
       "dateDisplay" : "c. 1800–1810",
@@ -14757,7 +14757,7 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "A pale, direct face emerges from an almost black ground. Goya's vibrant, economical brushwork suggests the white lace mantilla and the broad orange-and-black shawl wrapped around the sitter's shoulders.",
+      "caption" : "A young woman with curly brown hair looks out over her shoulder from a near-black background. A sheer white veil covers her head and falls to her shoulders, and a shawl of golden yellow and brown is wrapped around her. Her hands, in long white gloves, are clasped at her waist.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/95",
       "dateDisplay" : "c. 1806/1811",
@@ -17529,7 +17529,7 @@
       "artist" : "Pierre-Paul Prud'hon",
       "artistDeathYear" : 1823,
       "artistSort" : "Prud'hon, Pierre-Paul",
-      "caption" : "A seated man with a red book, a woman with her hand on his shoulder, a girl holding flowers and a boy with a dark dog gather beneath tall trees in a park.",
+      "caption" : "A man in a brown coat sits on a mossy bank under tall trees, a red book under his hand. A woman in a pale high-waisted dress stands beside him, her arm behind his head and her fingers on his far shoulder. At the left a girl in white holds a garland of flowers over a dark goat, which a boy in a dark suit holds in his arms.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-3097",
       "dateDisplay" : "1801 - 1802",
@@ -17556,6 +17556,7 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
         "family",
         "group-portrait",
         "landscape",
@@ -18755,7 +18756,7 @@
       "artist" : "Anne-Louis Girodet",
       "artistDeathYear" : 1824,
       "artistSort" : "Girodet, Anne-Louis",
-      "caption" : "Hortense de Beauharnais, pearl drops in her curled hair and ears, looks out faintly smiling in a coral gown with white puffed sleeves before a dark ground opening onto a waterfall.",
+      "caption" : "A young woman with dark curls looks out with a slight smile. Pearl drops on gold sprays run through her hair, and pearls hang from her ears. She wears a rose-pink dress with white puffed sleeves, a jewelled clasp at the shoulder and a pale shawl over one arm. The dark background opens at right onto a small waterfall among trees.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-4943",
       "dateDisplay" : "c. 1805 - c. 1809",
@@ -25657,7 +25658,7 @@
       "artist" : "Jean-Auguste-Dominique Ingres",
       "artistDeathYear" : 1867,
       "artistSort" : "Ingres, Jean-Auguste-Dominique",
-      "caption" : "Napoleon faces forward on his imperial throne, wrapped in red velvet and white ermine beneath a gold laurel crown. A sceptre and the Hand of Justice flank his body, turning the portrait into an imposing display of authority.",
+      "caption" : "Napoleon sits facing straight out on a gold throne with a round back, a gold laurel wreath on his head and a lace ruff at his neck. A deep red mantle dotted with small gold bees, lined and collared with white ermine, spills over the throne onto the carpet. His raised right hand holds a tall sceptre topped by a tiny seated figure; his left holds a rod ending in a small white hand.",
       "collection" : "Musée de l'Armée",
       "collectionURL" : "https://www.wikidata.org/wiki/Q1282840",
       "dateDisplay" : "1806",
@@ -27834,10 +27835,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "A naked woman with loose dark curls reclines on a green divan, propped on lace-edged white pillows at the right with both arms folded behind her head. She looks straight out at us. A white sheet spreads beneath her towards the left end of the couch, where her bare feet rest close together, against a plain brown background.",
+      "caption" : "A naked woman with loose dark curls reclines on a green divan, propped on lace-edged white pillows at the right with both arms folded behind her head. She looks straight out at us. A thin white sheet spreads beneath her towards the left end of the couch, where her bare feet rest close together, against a plain brown background.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q152867",
-      "dateDisplay" : "1800",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-naked-maja/65953b93-323e-48fe-98cb-9d4b15852b18",
+      "dateDisplay" : "1795–1800",
       "id" : "wikidata-Q152867",
       "image" : {
         "format" : "jpeg",
@@ -27864,8 +27865,7 @@
       },
       "tags" : [
         "nsfw",
-        "nude",
-        "portrait"
+        "nude"
       ],
       "title" : "La maja desnuda",
       "wikidata" : "Q152867",
@@ -28273,7 +28273,7 @@
       "artistSort" : "Ingres, Jean-Auguste-Dominique",
       "caption" : "Philibert Rivière sits in a wooden armchair with gilt decorations, wearing a black coat, white cravat and pale trousers. One hand rests on the chair arm and displays two rings; the other is tucked inside his coat. Books and printed sheets lie on a red-covered table beside him.",
       "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q15617821",
+      "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010059562",
       "dateDisplay" : "1805",
       "id" : "wikidata-Q15617821",
       "image" : {
@@ -28311,7 +28311,7 @@
       "artistSort" : "Ingres, Jean-Auguste-Dominique",
       "caption" : "Madame Rivière leans against blue velvet cushions in a white dress, with a cream cashmere shawl spreading across her shoulders and lap. Its patterned border and fringe fall beside her arm; a translucent veil frames her dark curls, and gold jewellery accents her neck, wrist and hands.",
       "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q15617847",
+      "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010059985",
       "dateDisplay" : "1805",
       "id" : "wikidata-Q15617847",
       "image" : {
@@ -28384,10 +28384,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Three figures in tall pointed hats hover in darkness, holding a naked man between them. On the ground, one man covers his ears while another moves away beneath a white cloth; a donkey watches from the shadows.",
+      "caption" : "Three bare-chested figures in tall pointed hats float against a black background, carrying a naked man between them. Below, one man lies on the ground covering his ears, while another walks forward with a white sheet pulled over his head. At the right edge a donkey stands with its head lowered.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q15728649",
-      "dateDisplay" : "1798",
+      "collectionURL" : "https://www.museodelprado.es/coleccion/obra-de-arte/vuelo-de-brujas/5e44d19d-7cda-472b-b6d8-8868c599d252",
+      "dateDisplay" : "c. 1798",
       "id" : "wikidata-Q15728649",
       "image" : {
         "format" : "jpeg",
@@ -28411,6 +28411,7 @@
         "sitelinks" : 12
       },
       "tags" : [
+        "figure",
         "supernatural"
       ],
       "title" : "Witches' Flight",
@@ -28460,9 +28461,9 @@
       "artist" : "Jean-Auguste-Dominique Ingres",
       "artistDeathYear" : 1867,
       "artistSort" : "Ingres, Jean-Auguste-Dominique",
-      "caption" : "Ingres turns his head toward the viewer beside an upright canvas. A brown cloak falls over his dark clothing and white collar; one hand holds it near his chest, while the other holds a pale drawing tool near the canvas edge.",
+      "caption" : "A dark-haired young man in a white shirt looks back over his shoulder at the viewer. A heavy brown coat hangs from his shoulder. One hand rests at his chest; the other holds a white stick toward the side of a canvas on an easel at the right edge.",
       "collection" : "Condé Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q15844756",
+      "collectionURL" : "https://www.pop.culture.gouv.fr/notice/joconde/00000076458",
       "dateDisplay" : "1804",
       "id" : "wikidata-Q15844756",
       "image" : {
@@ -28500,10 +28501,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Black lace spreads over the sitter’s pink dress and rises around her reddish hair. Her turned head and outward glance animate the compact pose, while the pale neckline makes the mantilla’s delicate pattern especially clear.",
+      "caption" : "A young woman, seen to the waist, is wrapped in black lace over a pink dress with a pale cream neckline. The lace rises from a large black bow on top of her brown hair and falls over her shoulders. She turns her head and looks off to our left, one elbow bent out at her hip and the other hand resting at her waist, against a plain olive-brown background.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1585399",
-      "dateDisplay" : "1800s",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/francisco-de-goya-dona-isabel-de-porcel",
+      "dateDisplay" : "before 1805",
       "id" : "wikidata-Q1585399",
       "image" : {
         "format" : "jpeg",
@@ -28616,10 +28617,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Antonia Zárate sits on a golden sofa in a black dress and lace mantilla. Pale silk mitts cover her forearms, and a closed fan rests in her hands; Goya gives her face a calm, direct presence.",
+      "caption" : "A dark-haired woman in a black dress and black lace mantilla sits on a yellow sofa before a plain olive-brown wall. Long white mitts cover her forearms, leaving her fingers bare, and she holds a slim white fan. She looks straight out, her expression faintly melancholy.",
       "collection" : "National Gallery of Ireland",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q15880867",
-      "dateDisplay" : "1805",
+      "collectionURL" : "https://onlinecollection.nationalgallery.ie/objects/details/8711",
+      "dateDisplay" : "c. 1805",
       "id" : "wikidata-Q15880867",
       "image" : {
         "format" : "jpeg",
@@ -35409,9 +35410,9 @@
       "artist" : "Marie-Guillemine Benoist",
       "artistDeathYear" : 1826,
       "artistSort" : "Benoist, Marie-Guillemine",
-      "caption" : "A young Black woman sits in an armchair draped with a deep blue cloth, turning her head to look straight at us. A white cloth is wound round her head, its loose end hanging beside her face, and she wears a gold hoop earring. Her white dress, tied at the waist with a red sash, has slipped to bare one breast, against a plain pale grey-beige background.",
+      "caption" : "A young Black woman sits sideways in an armchair draped with a deep blue shawl and turns her head to look straight out. A white cloth is wound high on her head, one loose end falling beside her face, and a gold hoop hangs from her ear. Her arms are bare and her white dress, gathered at the waist by a red sash, is open to bare one breast. Behind her is a plain wall.",
       "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1923320",
+      "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010065532",
       "dateDisplay" : "1800",
       "id" : "wikidata-Q1923320",
       "image" : {
@@ -35436,6 +35437,8 @@
         "sitelinks" : 8
       },
       "tags" : [
+        "nsfw",
+        "nude",
         "portrait"
       ],
       "title" : "Portrait of Madeleine",
@@ -36869,7 +36872,7 @@
       "artist" : "Marie-Denise Villers",
       "artistDeathYear" : 1821,
       "artistSort" : "Villers, Marie-Denise",
-      "caption" : "A young woman in a white dress with a pink sash looks toward the viewer, one hand resting on a drawing board tilted across her lap. A pink garment hangs over her chair. Light enters through a large window with a broken pane, beyond which two figures stand beside a railing.",
+      "caption" : "A young woman in a white high-waisted dress with a pink sash sits by a tall window, a large dark portfolio propped across her lap, and looks straight out. A rose-red cloth is draped over her chair. Through the window, past a cracked pane, a man and a woman stand at a parapet in front of a pale building.",
       "collection" : "Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437903",
       "dateDisplay" : "1801",
@@ -36898,6 +36901,8 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "art",
+        "interior",
         "portrait"
       ],
       "title" : "Marie Joséphine Charlotte du Val d'Ognes (1786–1868)",
@@ -37602,10 +37607,10 @@
       "artist" : "François Gérard",
       "artistDeathYear" : 1837,
       "artistSort" : "Gérard, François",
-      "caption" : "Juliette Récamier sits sideways on a cushioned chair, her white dress falling towards her bare feet. A golden shawl gathers around her lap, while a hanging cloth and an arched garden view frame Gérard's quietly poised sitter.",
+      "caption" : "Juliette Récamier sits on a cushioned chair with a scrolled end, in a white dress, barefoot, one foot on a low stool. A golden-yellow shawl is wrapped over her lap and trails to the marble floor. The room is an antique-style bathroom. Behind her a russet cloth hangs between columns, below an arch that opens onto trees.",
       "collection" : "Musée Carnavalet",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q20087570",
-      "dateDisplay" : "1800s",
+      "collectionURL" : "https://www.carnavalet.paris.fr/en/collections/portrait-de-juliette-recamier-nee-bernard-1777-1849",
+      "dateDisplay" : "1802–1805",
       "id" : "wikidata-Q20087570",
       "image" : {
         "format" : "jpeg",
@@ -51452,10 +51457,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "The actress María del Rosario Fernández, known as La Tirana, stands with one hand on her hip. A reddish shawl with gold decoration falls over her white dress, its long fringe catching the light against the subdued outdoor setting.",
+      "caption" : "A woman with dark curly hair and gold drop earrings stands at full length, her right hand on her hip, looking straight out. A pink stole banded with gold is draped across a white dress and ends in a gold fringe just above white shoes. Behind her a dark railing runs across a dim blue-grey setting.",
       "collection" : "Royal Academy of Fine Arts of San Fernando",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q2944272",
-      "dateDisplay" : "1799",
+      "collectionURL" : "https://www.academiacolecciones.com/pinturas/inventario.php?id=0677",
+      "dateDisplay" : "1799–1800",
       "id" : "wikidata-Q2944272",
       "image" : {
         "format" : "jpeg",
@@ -55929,7 +55934,7 @@
       "artist" : "Jacques-Louis David",
       "artistDeathYear" : 1825,
       "artistSort" : "David, Jacques-Louis",
-      "caption" : "Madame de Pastoret, in a white dress with a blue sash, pauses over her sewing beside a wooden cradle where her infant son lies, set against a loosely brushed gray ground.",
+      "caption" : "A young woman with loose light-brown curls, in a white dress with a blue-grey sash, sits on a chair and looks out at the viewer. She holds a piece of white cloth, one hand raised with its fingers pinched together. Beside her a wooden cradle with turned spindles shows the top of a baby's head above the bedding, against a mottled grey background.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/27307",
       "dateDisplay" : "1791–92",
@@ -61544,9 +61549,9 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "A frightened cleric pours oil into a lamp as shadowy donkeys rear behind him. Goya draws on a comic play in which the man has been tricked into believing that his life will end if the flame goes out.",
+      "caption" : "A priest in a black cassock and wide black hat leans forward, one hand pressed over his mouth, pouring oil from a metal jug into a small flaming lamp. The lamp rests on the arm of a horned figure at the far left. Behind him, three donkeys rear on their hind legs in the gloom, and a sheet with a pale edge at bottom right bears the letters LAM and DESC.",
       "collection" : "National Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q3822732",
+      "collectionURL" : "https://www.nationalgallery.org.uk/paintings/francisco-de-goya-a-scene-from-the-forcibly-bewitched",
       "dateDisplay" : "1798",
       "id" : "wikidata-Q3822732",
       "image" : {
@@ -61571,7 +61576,9 @@
         "sitelinks" : 10
       },
       "tags" : [
-        "portrait"
+        "satirical",
+        "supernatural",
+        "theatre"
       ],
       "title" : "The Bewitched Man",
       "wikidata" : "Q3822732",
@@ -72191,7 +72198,7 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "The countess sits with her hands together, her pale gown spreading across the chair into the dark surrounding space. Blue ribbons and ears of wheat decorate her hair, while small touches of gold pick out the chair and jewellery.",
+      "caption" : "A young woman in a white gown sits a little sideways on a gilded armchair, alone in a wide, dark space. Her hands are clasped in her lap, with a large oval ring on one finger. Green plumes and blue ribbons top her bonnet, and she looks off to one side rather than at the viewer.",
       "collection" : "Museo del Prado",
       "collectionURL" : "https://www.wikidata.org/wiki/Q5177084",
       "dateDisplay" : "1800",
@@ -78737,10 +78744,10 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "A lone, bare-headed monk in a dark robe, seen from behind, is on a pale strip of shore before a nearly black sea. A few white gulls fly over the water, and above them the huge sky passes from grey mist low down to clear blue at the top.",
+      "caption" : "A tiny bare-headed figure in a dark robe, his back to us, is on a pale, rolling shore. Beyond him a nearly black sea is flecked with whitecaps, and a few white gulls fly low. Above, a wall of grey-blue mist rises from the horizon and opens higher up onto pale clouds and clear blue sky.",
       "collection" : "Alte Nationalgalerie",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q693746",
-      "dateDisplay" : "1800s",
+      "collectionURL" : "https://search.smb.museum/object/obj-965511",
+      "dateDisplay" : "1808–1810",
       "id" : "wikidata-Q693746",
       "image" : {
         "format" : "jpeg",
@@ -78765,7 +78772,8 @@
         "sitelinks" : 21
       },
       "tags" : [
-        "landscape"
+        "landscape",
+        "seascape"
       ],
       "title" : "The Monk by the Sea",
       "wikidata" : "Q693746",
@@ -80816,10 +80824,10 @@
       "artist" : "Johann Zoffany",
       "artistDeathYear" : 1810,
       "artistSort" : "Zoffany, Johann",
-      "caption" : "Gentlemen in powdered wigs and knee breeches fill a corner of the Tribuna in the Uffizi, its red walls hung frame to frame with paintings above shelves of busts and statues. Near the centre the Venus of Urbino, a painting of a reclining nude, is held up before a group of visitors, while at right others gather beneath a marble statue of Venus. At left a second group crowds round a painting of a woman and a small child, and more sculpture lies across the floor in front.",
+      "caption" : "Gentlemen in powdered wigs and knee breeches fill a corner of the Tribuna in the Uffizi, its red walls hung frame to frame with paintings above shelves of busts and small statues. Near the centre a large painting of a reclining nude, the Venus of Urbino, is held up before a group of visitors, while at right others gather beneath a marble statue of Venus. At left a second group crowds round a painting of a woman and a small child, and more sculpture lies across the floor in front.",
       "collection" : "Royal Collection",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q7840471",
-      "dateDisplay" : "1770s",
+      "collectionURL" : "https://www.rct.uk/collection/406983/the-tribuna-of-the-uffizi",
+      "dateDisplay" : "1772–77",
       "id" : "wikidata-Q7840471",
       "image" : {
         "format" : "jpeg",
@@ -80844,7 +80852,9 @@
       },
       "tags" : [
         "art",
-        "interior"
+        "group-portrait",
+        "interior",
+        "self-portrait"
       ],
       "title" : "The Tribuna of the Uffizi",
       "wikidata" : "Q7840471",
@@ -81777,9 +81787,9 @@
       "artist" : "François Gérard",
       "artistDeathYear" : 1837,
       "artistSort" : "Gérard, François",
-      "caption" : "Psyche sits on a pink cloth on a grassy bank, a sheer white veil over her lap and her arms folded across her chest, looking straight out at us as the winged Cupid leans in to kiss her forehead. His large brown and gold wings spread to the right, and a pale butterfly hovers above her head against a blue sky. Green hills stretch away behind them.",
+      "caption" : "Psyche sits on a pink cloth on a grassy bank, bare to the waist, a sheer white veil over her lap and her arms crossed over her body. She looks straight out at us as the naked, winged Cupid leans over to kiss her forehead, one hand on her shoulder and the other behind her head. His large brown and gold wings spread to the right, and a pale butterfly hovers above her against a blue sky. Green hills stretch away behind them, and small pale blue flowers grow in the foreground.",
       "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q8777422",
+      "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010066604",
       "dateDisplay" : "1798",
       "id" : "wikidata-Q8777422",
       "image" : {
@@ -81806,7 +81816,8 @@
       },
       "tags" : [
         "mythological",
-        "nsfw"
+        "nsfw",
+        "nude"
       ],
       "title" : "Cupid and Psyche",
       "wikidata" : "Q8777422",
@@ -82708,10 +82719,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "A dark banner painted with a huge grinning face is held high above a carnival crowd beneath tall trees and a blue, cloudy sky. At the centre two masked women in white dresses dance with outstretched arms, one hand in hand with a black-clad figure in a skull mask. At the left a man in a broad hat brandishes a lance and a crouching figure in a dark, bear-like costume reaches out with clawed hands, while revellers seated in the foreground throw up their arms.",
+      "caption" : "A dark banner painted with a huge grinning face rises above a carnival crowd under tall trees and a blue, cloudy sky. At the centre two masked women in white dresses dance with arms flung wide, one holding hands with a black-clad figure in a horned skull mask. At the left a man in a broad hat grips a lance and a crouching figure in a dark, bear-like costume reaches out with clawed hands, while revellers seated in the foreground throw up their arms.",
       "collection" : "Royal Academy of Fine Arts of San Fernando",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q920041",
-      "dateDisplay" : "19th century",
+      "collectionURL" : "https://www.academiacolecciones.com/pinturas/inventario.php?id=0676",
+      "dateDisplay" : "1808–1812",
       "id" : "wikidata-Q920041",
       "image" : {
         "format" : "jpeg",
@@ -82735,6 +82746,7 @@
         "sitelinks" : 12
       },
       "tags" : [
+        "dance",
         "everyday-life"
       ],
       "title" : "The Burial of the Sardine",
@@ -82898,9 +82910,9 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "The Marchioness reclines on a divan heaped with rose-red silk cushions, wearing a white high-waisted dress with thin straps and a wreath of golden leaves and fruit in her hair. She looks out at us, a white handkerchief in her lowered right hand, while her left hand rests on the frame of a gilded lyre. Dark red curtains hang behind her.",
+      "caption" : "A young woman crowned with vine leaves and grapes reclines on a couch draped in rose-red cloth, propped on pink cushions, and looks straight out. She wears a thin white sleeveless dress and white pointed slippers. Her raised left hand holds a gold-coloured lyre-shaped guitar; her lowered right hand clutches a white handkerchief. A dark shawl winds over her arm and across the couch, and dark red drapery hangs behind.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q926809",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-marchioness-of-santa-cruz/e1d2cbc6-8549-4ade-9383-2dde4ee6dfeb",
       "dateDisplay" : "1805",
       "id" : "wikidata-Q926809",
       "image" : {
@@ -82925,7 +82937,7 @@
         "sitelinks" : 12
       },
       "tags" : [
-        "historical",
+        "music",
         "portrait"
       ],
       "title" : "Portrait of the Marchioness of Santa Cruz",
