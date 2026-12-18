@@ -1968,9 +1968,11 @@
   },
   "nga-46114": {
     "tags": [
+      "interior",
       "portrait"
     ],
-    "movement": "Neoclassical painting"
+    "movement": "Neoclassical painting",
+    "caption": "Napoleon stands full-length in his study, in a dark blue coat with gold epaulettes over a white waistcoat and breeches, his right hand tucked into the waistcoat. Behind him a desk holds a green-shaded lamp and a candle burned down to a stub. A sword lies on the gilded red-velvet armchair at right, and the tall clock reads 4:13."
   },
   "nga-46144": {
     "tags": [
@@ -5474,10 +5476,11 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A woman with dark curled hair turns her face toward the viewer, wearing a red shawl over a brown low-necked dress. A pearl necklace, dangling earrings and a slanting comb accompany the portrait, set within an oval against pale blue and white sky.",
+    "caption": "A young woman with black hair, set in spiral curls and held by a comb on top, looks out at the viewer. She wears a brown dress with a square neckline, a pearl necklace and gold drop earrings, and a red shawl covers her shoulders. The oval picture places her against blue sky and white clouds.",
     "dateDisplay": "1806",
     "year": 1806,
-    "movement": "Neoclassicism"
+    "movement": "Neoclassicism",
+    "collectionURL": "https://www.pop.culture.gouv.fr/notice/joconde/07290021191"
   },
   "wikidata-Q15930386": {
     "tags": [
@@ -5786,10 +5789,11 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Three large leafless trees rise around a snow-covered stone tomb, their broken trunks and twisting branches outlined against a pale yellow and blue-grey sky. Snow catches along the branches and low shrubs, while smaller bare trees recede into the mist at the right.",
+    "caption": "A large flat stone rests on smaller rocks on a snow-covered mound, framed by three tall oaks with bare, snow-dusted branches. The middle tree leans, and the right-hand trunk ends in a broken-off top, where a small bird perches. Above, the sky is a pale pinkish cream; lower down it turns to blue-grey mist, where thinner bare trees stand at the right.",
     "dateDisplay": "1807",
     "year": 1807,
-    "movement": "Romanticism"
+    "movement": "Romanticism",
+    "collectionURL": "https://skd-online-collection.skd.museum/Details/Index/241955"
   },
   "wikidata-Q1652981": {
     "tags": [
@@ -5900,7 +5904,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Madame Duvaucey faces the viewer from a red upholstered chair, wearing a black dress and a cream shawl with a patterned border. A partly opened ornate fan rests near her lap, while necklaces, bracelets and rings stand out against her bare neck and arms.",
+    "caption": "A dark-haired woman in a black velvet dress sits in a red armchair with a gold-patterned, curving back, looking straight out with a faint smile. A beige shawl with a red-and-gold border is draped over her arms. Her hands rest in her lap, holding a gilded fan; thin bangles circle one wrist, rings show on her fingers, and long beaded necklaces hang at her throat.",
     "dateDisplay": "1807",
     "year": 1807,
     "collectionURL": "https://www.musee-conde.fr/fr/notice/pe-431-portrait-de-madame-duvaucey-a12d0298-ca13-4fbc-8450-098770d86bc5",
@@ -8579,10 +8583,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Antonia Zárate faces the viewer beneath a pale headscarf edged with blue and gold. Dark curls fall across her forehead, and a translucent scarf wraps loosely around her neck and chest. Broad pale fur trim borders her reddish-brown coat, while the dark background leaves her large eyes and softly lit face prominent.",
-    "dateDisplay": "c. 1811",
+    "caption": "Antonia Zárate looks straight out from under a white headscarf with lace edges, a blue band and a crescent-shaped pin. Dark curls fall over her forehead, and a sheer scarf is tied loosely at her neck. Broad spotted fur trims her reddish coat against a plain dark background.",
+    "dateDisplay": "1810–1811",
     "year": 1811,
-    "collectionURL": "https://fundaciongoyaenaragon.es/eng/obra/antonia-zarate-1/314"
+    "collectionURL": "https://hermitagemuseum.org/digital-collection/32811?lng=en"
   },
   "wikidata-Q21806470": {
     "tags": [
@@ -13098,11 +13102,12 @@
   "wikidata-Q3349704": {
     "tags": [
       "animals",
-      "everyday-life",
+      "military",
       "portrait"
     ],
-    "caption": "The officer twists in his saddle as his grey horse rears, his curved sabre pointing down beside its flank. A spotted saddlecloth and flashes of gold braid stand out amid the smoke, giving the turning bodies a sharp, restless energy.",
-    "movement": "Romanticism"
+    "caption": "A moustached officer in a tall fur hat with a plume twists in the saddle of a rearing grey horse, a curved sabre held low in his gloved hand. Gold braid crosses his dark jacket, and a leopard skin, head and all, lies over the horse's back. Smoke fills the sky; low at the right, a large wheel and small riders show through the haze.",
+    "movement": "Romanticism",
+    "collectionURL": "https://www.louvre.fr/decouvrir/les-parcours-de-visite/sur-les-pas-de-beyonce-et-de-jay-z/officier-de-chasseurs-a-cheval-de-la-garde-imperiale-chargeant"
   },
   "wikidata-Q3356655": {
     "tags": [
@@ -14897,9 +14902,12 @@
   },
   "wikidata-Q3819135": {
     "tags": [
-      "historical"
+      "historical",
+      "interior"
     ],
-    "caption": "The accused wear tall penitential caps before a tribunal in a crowded, vaulted hall. Light catches their bowed heads and pale garments, separating them from the mass of dark-clothed spectators and making their public exposure especially stark."
+    "caption": "Four figures in tall white cone-shaped caps marked with red sit in a crowded hall under pointed arches. One sits alone on a platform at left, head bowed and hands clasped; the other three are grouped at right, one bent almost double. Behind them, a man at a raised desk leans over an open book beside a burning candle, in front of a lit pillar.",
+    "dateDisplay": "1808–1812",
+    "collectionURL": "https://realacademiabellasartessanfernando.com/assets/docs/guia_museo/guia_museo.pdf"
   },
   "wikidata-Q3819661": {
     "tags": [
@@ -19800,9 +19808,13 @@
   },
   "wikidata-Q8341785": {
     "tags": [
-      "everyday-life"
+      "interior",
+      "satirical"
     ],
-    "caption": "Naked and half-clothed inmates crowd the floor of a vaulted cell lit by a high barred window at the upper left. At the centre a naked man in a three-cornered hat stands with his back to us, one arm thrust forward, and to the left a man in a feathered headdress holds what looks like a bow. On the right a man in white with a crown of cards grips a sceptre, and in front of him a reclining figure in a makeshift tiara raises one hand."
+    "caption": "Naked and half-clothed inmates crowd the floor of a vaulted cell under a single high barred window. In the middle a naked man in a three-cornered hat stands with his back to us, one arm stretched out. To the left a man in a feathered headdress, with what looks like a bow, holds out a hand to a huddled crowd. On the right a man in a white shift sits gripping a short rod, and in front of him a reclining man in an open, arched crown lifts one hand.",
+    "dateDisplay": "c. 1814–1816",
+    "year": 1814,
+    "collectionURL": "https://fundaciongoyaenaragon.es/eng/obra/casa-de-locos/463"
   },
   "wikidata-Q835286": {
     "tags": [
@@ -19951,10 +19963,12 @@
   "wikidata-Q884782": {
     "tags": [
       "landscape",
-      "mythological"
+      "religious"
     ],
-    "caption": "A small crucifix stands on the summit of a dark rocky peak ringed by tall fir trees, the figure of Christ on it seen from the side, facing left. Pale rays from the setting sun, hidden below the hill, fan upward into a sky of grey and orange-pink clouds. The canvas has a rounded, arched top.",
-    "movement": "Romanticism"
+    "caption": "A slender crucifix stands among pinkish rocks on the top of a dark hill ringed by tall fir trees, the figure of Christ on it seen from the side, facing left. Pale beams of light fan upward from behind the hill into a sky of grey and orange-pink clouds. The canvas has a rounded, arched top.",
+    "movement": "Romanticism",
+    "dateDisplay": "1807–1808",
+    "collectionURL": "https://skd-online-collection.skd.museum/Details/Index/241967"
   },
   "wikidata-Q8874171": {
     "tags": [
@@ -20680,10 +20694,13 @@
   "wikidata-Q972295": {
     "tags": [
       "historical",
+      "military",
+      "nsfw",
       "nude"
     ],
-    "caption": "Leonidas, naked but for a plumed golden helmet, a sword belt, a red cloak and sandals, sits on a rock at the centre with a sword in one hand and a round shield and spear at his side, while his Spartans make ready around him in a rocky pass. At the upper left a warrior clings to the cliff to carve an inscription, young men raise flower wreaths beside a stone altar, and in the foreground one kneels to tie his sandal. At the upper right trumpeters on a height blow long horns as men reach up for weapons hung in the trees, and at the right of centre an old man embraces a young one. A temple stands among the rocks in the distance.",
-    "movement": "Neoclassical painting"
+    "caption": "A nude man in a crested gold helmet sits on a rock at the centre of a rocky pass, a drawn sword in one hand and a spear and large round shield at his other side. Soldiers crowd around him, many of them nude. At the upper left a man clings to the cliff with a sword raised beside lines of lettering cut in the rock; below, young men hold up flower wreaths near a stone block, and in front of it one kneels to fasten his sandal. At the upper right two men blow long trumpets from a height and others reach up into the trees; right of centre an old man in a helmet embraces a young one. A temple stands among the rocks in the distance.",
+    "movement": "Neoclassical painting",
+    "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010065425"
   },
   "wikidata-Q974674": {
     "tags": [
@@ -22069,7 +22086,7 @@
       "literary",
       "religious"
     ],
-    "caption": "Inside a dark cave, a hooded, bearded monk supports Atala's pale body while a crouching young man clasps her legs, an opening in the rock showing trees and a cross against the sky.",
+    "caption": "Inside a cave, an old man in a hooded brown cloak holds up the body of a young woman wrapped in a white shroud, her hands clasped over a small cross. A young man, bare to the waist, sits at left hugging her shrouded legs, his face pressed against them. Through an opening in the rock, trees and a tall cross stand against a pale sky. Lines of French are carved into the rock above, and a spade lies on the ground in front.",
     "title": "The Entombment of Atala",
     "artist": "Anne-Louis Girodet",
     "artistSort": "Girodet, Anne-Louis",
