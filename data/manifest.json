@@ -4390,7 +4390,7 @@
       "artist" : "Jacques-Louis David",
       "artistDeathYear" : 1825,
       "artistSort" : "David, Jacques-Louis",
-      "caption" : "A smirking, winged Cupid leans back against a sleeping Psyche on a richly carved daybed, crimson drapery pooling around them. David's cool, sculptural precision gives the embrace an oddly knowing, unsentimental edge.",
+      "caption" : "A naked young man with large white wings sits on the edge of a bed and smiles straight out. Beside him a naked young woman lies asleep against him, one arm curled over her head, his arm across her body. Behind them hangs a red curtain, and a window at right opens onto mountains and trees.",
       "collection" : "Cleveland Museum of Art",
       "collectionURL" : "https://clevelandart.org/art/1962.37",
       "dateDisplay" : "1817",
@@ -4431,7 +4431,7 @@
       "artist" : "Jean-Baptiste Camille Corot",
       "artistDeathYear" : 1875,
       "artistSort" : "Corot, Jean-Baptiste Camille",
-      "caption" : "A rider, a man and a child pause on a sunlit track between pale rock outcrops as a mounted herdsman drives cattle behind them, under a high blue sky streaked with cloud.",
+      "caption" : "On a sunlit track below a pale rock cliff, a rider in a red cap has stopped beside a man and a child in red trousers. Further along, a herdsman on a white horse holds a long pole out over a few cattle, with a white dog among them and a figure in red at the back. Bare trees and a big leafy tree stand against a blue sky streaked with cloud; far off, smoke rises from the plain.",
       "collection" : "Cleveland Museum of Art",
       "collectionURL" : "https://clevelandart.org/art/1963.91",
       "dateDisplay" : "c. 1830–31",
@@ -7822,7 +7822,7 @@
       "artist" : "Jean Auguste Dominique Ingres",
       "artistDeathYear" : 1867,
       "artistSort" : "Ingres, Jean Auguste Dominique",
-      "caption" : "Ingres renders porcelain skin and a cascading gold chain with crystalline precision, the sitter's poised half-smile and richly patterned shawl anchoring a masterclass in Neoclassical portraiture.",
+      "caption" : "A dark-haired woman in a black off-the-shoulder dress sits half-turned in a wooden armchair, looking straight out. One arm rests along the chair back, and a long gold chain falls from her neck to her waist. Over the chair in front of her lies a shawl in yellow, orange, white and black stripes, covered in small flowers. At the right edge, flowers stand on a marble-topped table.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436703",
       "dateDisplay" : "1823",
@@ -10403,7 +10403,7 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "Two tiny silhouettes stand dwarfed beneath a gnarled, half-dead oak, their backs to us as they gaze at a sliver of moon — Friedrich's Romantic sublime distilled to near silence.",
+      "caption" : "Two men in caps and long coats stand on a rocky rise with their backs to us. One rests his arm on the other's shoulder; the other, in a cape, leans on a stick. They face a thin crescent moon low in a rose-mauve sky, framed by the branches of a large leaning tree. Firs stand in the distance at right.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/438417",
       "dateDisplay" : "c. 1825–30",
@@ -10430,8 +10430,9 @@
         "museumHighlight" : true
       },
       "tags" : [
-        "everyday-life",
-        "landscape"
+        "figure",
+        "landscape",
+        "night"
       ],
       "title" : "Two Men Contemplating the Moon",
       "wikidata" : "Q17281208",
@@ -11819,7 +11820,7 @@
       "artist" : "John Constable",
       "artistDeathYear" : 1837,
       "artistSort" : "Constable, John",
-      "caption" : "Cattle graze beside the lake on Francis Slater Rebow’s Essex estate, with his red-brick house visible between the trees. Constable gives almost half the picture to clouds, whose shifting shadows cross the lawns and water.",
+      "caption" : "Cattle graze on a sloping field above a lake, the nearest one behind a rough wooden fence. Two swans float on the water, and at the right two men in a rowing boat tend a long curving net. Across the lake a house stands among dense trees under a big sky of piled white and grey clouds.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/1147",
       "dateDisplay" : "1816",
@@ -11848,6 +11849,7 @@
         "sitelinks" : 8
       },
       "tags" : [
+        "animals",
         "landscape"
       ],
       "title" : "Wivenhoe Park, Essex",
@@ -14910,7 +14912,7 @@
       "artist" : "Jan Willem Pieneman",
       "artistDeathYear" : 1853,
       "artistSort" : "Pieneman, Jan Willem",
-      "caption" : "Smoke and battle haze roll across a churned field crowded with mounted officers and fallen soldiers, Pieneman staging the historic moment with sweeping panoramic ambition.",
+      "caption" : "At the centre a man in a dark cloak on a chestnut horse holds out his hat, among mounted officers in red coats and plumed hats. At lower left, soldiers carry a wounded officer on a striped blanket; at lower right, dead and wounded men lie on the ground. Crowds of troops fill the distance under heavy grey-brown clouds, with flames at the far right.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-1115",
       "dateDisplay" : "1824",
@@ -14938,7 +14940,10 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "historical"
+        "battle",
+        "group-portrait",
+        "historical",
+        "military"
       ],
       "title" : "The Battle of Waterloo",
       "wikidata" : "Q11688247",
@@ -16456,7 +16461,7 @@
       "artist" : "Nicolaas Pieneman",
       "artistDeathYear" : 1860,
       "artistSort" : "Pieneman, Nicolaas",
-      "caption" : "Prince Diponegoro, promised safe conduct and then arrested during peace talks, is escorted from the veranda as his followers sit below. Commissioned by De Kock, the work recasts the Dutch betrayal as the prince's submission.",
+      "caption" : "A man in a green turban and a long white robe stands before the steps of a columned house, facing an officer in a plumed bicorne who points away to the left. More officers stand at the top of the steps, and a red, white and blue flag flies above the roof. At left, men sit on the ground beside a pile of spears, with soldiers and a dark carriage behind them. The scene shows Prince Diponegoro being handed over to Major De Stuers after his arrest in 1830.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-2238",
       "dateDisplay" : "c. 1830 - c. 1835",
@@ -16837,7 +16842,7 @@
       "artist" : "Francisco de Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco de",
-      "caption" : "Seventy-six-year-old Goya gives the judge Don Ramon Satue an unusually informal portrait: he stands with hands in his pockets, black coat open at a red-lined collar. The sparse setting makes his relaxed pose carry the image.",
+      "caption" : "A man with tousled dark hair and long side-whiskers stands against a plain dark ground, his hands in his pockets. His black coat hangs open over red that shows at his neck and waist, and a white shirt with a frilled front and a high, open collar. Lettering at lower left gives his name, his post, Goya's signature and the date 1823.",
       "collection" : "Rijksmuseum",
       "collectionURL" : "https://www.rijksmuseum.nl/en/collection/SK-A-2963",
       "dateDisplay" : "1823",
@@ -26534,9 +26539,9 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "Two women and a man sit on dark shoreline rocks, facing the sea and two sailing ships. The rising moon is partly hidden by horizontal clouds, casting a bright band across the water beneath a violet and gold sky.",
+      "caption" : "Seen from behind, two women and a man sit on a great dark boulder on a rocky shore, looking out to sea. Two sailing ships ride on the water at left. On the horizon a half-hidden moon glows through cloud, under a sky of violet and gold.",
       "collection" : "Alte Nationalgalerie",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1423223",
+      "collectionURL" : "https://search.smb.museum/object/obj-959550",
       "dateDisplay" : "1822",
       "id" : "wikidata-Q1423223",
       "image" : {
@@ -26562,6 +26567,7 @@
         "sitelinks" : 9
       },
       "tags" : [
+        "figure",
         "night",
         "seascape",
         "transport"
@@ -28078,9 +28084,9 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "A large sailing ship with furled sails stands in the harbour beneath a broad yellow evening sky. Smaller boats cross the water before the distant town and church towers, while three dark figures gather beside a boat and fishing nets on the near shore.",
+      "caption" : "A large two-masted ship with bare yards stands in the middle of a harbour under a yellow evening sky, with a thin crescent moon at left. Behind it, in haze, is a town with church towers, and smaller sailing boats are out on the water. On the dark near shore two men work at a boat, a third stands holding a long pole, and fishing nets hang from posts at right.",
       "collection" : "Alte Nationalgalerie",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1545495",
+      "collectionURL" : "https://search.smb.museum/object/obj-963154",
       "dateDisplay" : "c. 1818–1820",
       "id" : "wikidata-Q1545495",
       "image" : {
@@ -29039,9 +29045,9 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "A woman seen from behind stands on a path between large rocks, her arms extended slightly away from her dark dress. An orange-gold sky spreads above layered hills, with a small group of trees to the left and distant ridges beyond.",
+      "caption" : "A woman in a long dark dress stands with her back to us in the middle of the picture, arms held a little out from her sides and hands open. A spiky ornament crowns her hair. She faces a low, hidden sun; the orange-yellow sky fills the top half of the canvas. Rocks rise on either side of the sandy path at her feet. To the left are two trees and a small church spire, and layers of hills and far ridges run to the horizon.",
       "collection" : "Museum Folkwang",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q15971584",
+      "collectionURL" : "https://sammlung-online.museum-folkwang.de/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=3005&viewType=detailView",
       "dateDisplay" : "c. 1818",
       "id" : "wikidata-Q15971584",
       "image" : {
@@ -29067,6 +29073,7 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "figure",
         "landscape"
       ],
       "title" : "Woman in Front of the Setting Sun",
@@ -33920,7 +33927,7 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "Two men stand on rocks near the water while two women sit closer to shore. Beyond them, a pale golden glow spreads across the sea beneath a bank of cloud, drawing the four figures into the same quiet act of looking.",
+      "caption" : "Two women sit on a large boulder in the foreground, one with a hand on the other's shoulder, while two men stand farther out on a rock in the water. All four look out to sea, where a moon low over the horizon, half hidden by a bank of cloud, lights the sky above it gold. Two anchors stand among the dark rocks at lower left, one leaning against the other, and sailing ships lie near the horizon.",
       "collection" : "Hermitage Museum",
       "collectionURL" : "https://www.wikidata.org/wiki/Q18602483",
       "dateDisplay" : "1821",
@@ -33948,7 +33955,9 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "landscape"
+        "landscape",
+        "night",
+        "seascape"
       ],
       "title" : "Moonrise over the Sea",
       "wikidata" : "Q18602483",
@@ -38725,10 +38734,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "A young woman inclines her head and looks down to the left, wrapped in a loosely painted shawl. Warm colour touches her face against the cool blue-grey background, while broken strokes soften the boundaries between clothing, light and air.",
+      "caption" : "A young woman in a headscarf and a loosely painted shawl leans forward, her head tilted down towards the left. Dark fabric fills her lap, and a reddish-brown jug with a pale top stands at lower left. The background is a cloudy mix of grey and blue-green.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q2088930",
-      "dateDisplay" : "1827",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-milkmaid-of-bordeaux/b531f836-85c4-4cf3-b76a-70f3106d9e41",
+      "dateDisplay" : "c. 1827",
       "id" : "wikidata-Q2088930",
       "image" : {
         "format" : "jpeg",
@@ -38753,7 +38762,8 @@
         "sitelinks" : 15
       },
       "tags" : [
-        "portrait"
+        "everyday-life",
+        "figure"
       ],
       "title" : "The Milkmaid of Bordeaux",
       "wikidata" : "Q2088930",
@@ -40155,7 +40165,7 @@
       "artist" : "Johan Christian Dahl",
       "artistDeathYear" : 1857,
       "artistSort" : "Dahl, Johan Christian",
-      "caption" : "A tall standing stone rises from the snowy foreground beside a calm blue-gray fjord. Small dark birds gather among the rocks and bare shrubs nearby. Across the water, steep cliffs and snow-covered mountains recede beneath a pale pink sky, with warm light touching the highest peaks and the stone’s tip.",
+      "caption" : "A tall standing stone rises from snowy ground at the edge of a still, grey fjord. A dark bird perches on a bare bush by the water, and two more stand on the snow between the bush and the stone. Across the fjord, steep cliffs and snow-covered mountains rise under a pale sky, with warm light on the tip of the stone.",
       "collection" : "National Museum of Art, Architecture and Design",
       "collectionURL" : "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03138",
       "dateDisplay" : "February 1827",
@@ -40183,7 +40193,6 @@
         "sitelinks" : 11
       },
       "tags" : [
-        "animals",
         "landscape"
       ],
       "title" : "Winter at the Sognefjord",
@@ -43109,7 +43118,7 @@
       "artist" : "Eugène Delacroix",
       "artistDeathYear" : 1863,
       "artistSort" : "Delacroix, Eugène",
-      "caption" : "Dante, in a red hood and pale robe, raises one hand while Virgil stands beside him in a rust-coloured mantle. A boatman turns his bare back toward the viewer at right. Nude figures grip the boat or struggle in dark green water, with flames illuminating distant walls at left.",
+      "caption" : "In a small boat, a man in a red hood and a pale green robe raises one hand beside a laurel-crowned man wrapped in a red-brown cloak. At right a bare-backed man bends forward, a blue cloth at his hips. Naked figures cling to the boat or twist in dark green water, and flames glow behind dark towers at far left.",
       "collection" : "Department of Paintings of the Louvre",
       "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010065871",
       "dateDisplay" : "1822",
@@ -43138,6 +43147,7 @@
       },
       "tags" : [
         "literary",
+        "nsfw",
         "nude",
         "supernatural",
         "transport"
@@ -43307,9 +43317,9 @@
       "artist" : "John Constable",
       "artistDeathYear" : 1837,
       "artistSort" : "Constable, John",
-      "caption" : "Broken castle walls and a tall ruined tower rise above rough ground at left. A small figure with a dog stands near the ruins, while cattle occupy the slope beyond. The Thames estuary stretches toward the distant horizon beneath an expansive sky of grey and white clouds.",
+      "caption" : "A ruined castle stands on a hilltop at left: a broken wall pierced by an arch, and a tall round tower with a jagged top above a rocky outcrop. Below them a man with a staff walks on the open ground, a black-and-white dog behind him, and further down the slope a figure sits near cattle. Beyond, marshes and the wide estuary stretch to the horizon, the water bright under a heavy sky of grey and white cloud. A small tower stands on a distant headland.",
       "collection" : "Yale Center for British Art",
-      "collectionURL" : "https://interactive.britishart.yale.edu/critique-of-reason/359/hadleigh-castle-the-mouth-of-the-thames%E2%80%94morning-after-a-stormy-night",
+      "collectionURL" : "https://collections.britishart.yale.edu/catalog/tms:5001",
       "dateDisplay" : "1829",
       "id" : "wikidata-Q23758099",
       "image" : {
@@ -45010,10 +45020,10 @@
       "artist" : "Théodore Géricault",
       "artistDeathYear" : 1824,
       "artistSort" : "Géricault, Théodore",
-      "caption" : "The man turns his eyes to the side, away from our gaze. A loosely tied white cravat interrupts his dark coat, while uneven light picks out his forehead, cheek and greying beard against the muted background.",
+      "caption" : "A man with spiky, uncombed dark hair and a short rough beard is seen to the chest against a dark brown ground. His eyes look off to our right, not at us. A white cloth is wound high around his neck above a black coat.",
       "collection" : "Museum of Fine Arts Ghent (MSK)",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q2459266",
-      "dateDisplay" : "1820s",
+      "collectionURL" : "https://www.mskgent.be/en/collection/1908-f",
+      "dateDisplay" : "c. 1820–1824",
       "id" : "wikidata-Q2459266",
       "image" : {
         "format" : "jpeg",
@@ -51537,9 +51547,9 @@
       "artist" : "Jacques-Louis David",
       "artistDeathYear" : 1825,
       "artistSort" : "David, Jacques-Louis",
-      "caption" : "The Bonaparte sisters sit close together, one in silvery grey and the other in black, with a letter held before them. Jewelled tiaras and a crimson sofa patterned with gold bees suggest their family's status, while the encircling arm brings the portrait down to an intimate scale.",
+      "caption" : "Two young women in gold tiaras sit pressed together on a red velvet sofa dotted with gold bees. On the right, Zénaïde, in black velvet with a striped shawl, looks straight out and stretches an arm across to hold a creased letter. On the left, Charlotte, in grey-blue silk with a white ruff, tilts her head and puts an arm round her sister's waist.",
       "collection" : "J. Paul Getty Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q2961038",
+      "collectionURL" : "https://www.getty.edu/art/collection/objects/802/jacques-louis-david-portrait-of-the-sisters-zenaide-and-charlotte-bonaparte-french-1821/",
       "dateDisplay" : "1821",
       "id" : "wikidata-Q2961038",
       "image" : {
@@ -51565,6 +51575,7 @@
         "sitelinks" : 4
       },
       "tags" : [
+        "family",
         "group-portrait",
         "portrait"
       ],
@@ -76648,10 +76659,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "A long, dense file of pilgrims trudges out of the distance along a path at the foot of a dark wooded hill and a great reddish-brown rock. At right, a close-packed group in black and white shawls and hoods comes towards us, among them a man in black with a white collar and a chain who has been identified as an inquisitor. On the left, pale cloudy sky opens over a bare brown plain.",
+      "caption" : "A long, dense file of people comes out of the distance along a path below a dark wooded hill and a great rust-brown rock. At right a close-packed group in dark clothes and pale shawls and hoods faces us, wide-eyed; among them a grinning man in black wears a white collar and a chain of beads. On the left a pale cloudy sky opens over a bare brown plain.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q6368790",
-      "dateDisplay" : "1820s",
+      "collectionURL" : "https://www.museodelprado.es/coleccion/obra-de-arte/wd/00d854fa-9279-477b-b82d-219602d3f3a1",
+      "dateDisplay" : "1820–1823",
       "id" : "wikidata-Q6368790",
       "image" : {
         "format" : "jpeg",
@@ -76675,7 +76686,8 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "religious"
       ],
       "title" : "Pilgrimage to the Fountain of San Isidro",
       "wikidata" : "Q6368790",
@@ -80362,9 +80374,9 @@
       "artist" : "John Constable",
       "artistDeathYear" : 1837,
       "artistSort" : "Constable, John",
-      "caption" : "A man in a red waistcoat, presumably the lock-keeper, strains at a crowbar with one knee raised against the post of a wooden lock gate on the River Stour. Beyond him a dark barge waits in the lock under a tall, leafy tree at right, a man in a white shirt holding its rope. At left a boy in a red cap, a dog and a horse wait by the far gate, and a church tower stands far off across flat green meadows under grey and white clouds and blue sky.",
-      "collection" : "",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q7747960",
+      "caption" : "A man in a red waistcoat leans hard on a crowbar at the post of a wooden lock gate, one knee bent up. Behind him on the right a dark barge sits in the lock below a big tree, and a man in a white shirt pulls on a rope. On the far side of the lock at left wait a boy in a red cap, a dog and a horse. A church tower rises across flat fields under a wide, cloudy sky.",
+      "collection" : "Private collection",
+      "collectionURL" : "https://www.christies.com/en/lot/lot-5584815",
       "dateDisplay" : "1824",
       "id" : "wikidata-Q7747960",
       "image" : {
@@ -80389,7 +80401,10 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "landscape"
+        "animals",
+        "landscape",
+        "transport",
+        "work"
       ],
       "title" : "The Lock",
       "wikidata" : "Q7747960",
@@ -80633,7 +80648,7 @@
       "artist" : "Thomas Cole",
       "artistDeathYear" : 1848,
       "artistSort" : "Cole, Thomas",
-      "caption" : "Seen from within a rocky cave mouth, still floodwaters stretch toward jagged peaks in a hazy golden light, with a small ark in the middle distance and a skull at lower right.",
+      "caption" : "From inside a dark, rocky cave, the view opens onto still water and tall pale peaks in a golden haze. A small ark floats near the centre, with a tiny bird in flight just below it. A waterfall spills from the rocks at left, and a skull lies on a rock at the bottom edge.",
       "collection" : "Smithsonian American Art Museum",
       "collectionURL" : "https://americanart.si.edu/artwork/subsiding-waters-deluge-5080",
       "dateDisplay" : "1829",
@@ -81329,9 +81344,9 @@
       "artist" : "Jacques-Louis David",
       "artistDeathYear" : 1825,
       "artistSort" : "David, Jacques-Louis",
-      "caption" : "Venus lifts a flower crown towards Mars as Cupid loosens his sandal below. Behind the reclining pair, three attendants handle his helmet, sword and shield, turning the god of war’s disarmament into an elaborate scene of leisure.",
+      "caption" : "Mars sits on a draped couch in the clouds, spear in hand and a flower garland across his chest. Venus, naked and seen from behind, leans across his lap and holds up a wreath of flowers, while two white doves perch between them. Cupid kneels to untie his sandal. Behind, three naked women hold up his red-crested helmet and round shield, a cup and a jug, before a white colonnade with gilded capitals.",
       "collection" : "Royal Museums of Fine Arts of Belgium",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q835286",
+      "collectionURL" : "https://fine-arts-museum.be/fr/la-collection/jacques-louis-david-mars-desarme-par-venus",
       "dateDisplay" : "1824",
       "id" : "wikidata-Q835286",
       "image" : {
@@ -84621,10 +84636,10 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Two figures float through a pale ochre sky, one hiding her face in a bright red cloak, the other pointing ahead towards a huge flat-topped rock crowned with buildings. Below them a crowd of riders and people on foot gathers on a ridge. In the dark foreground at lower right, two dark figures, apparently soldiers, point long guns towards the crowd.",
+      "caption" : "Two figures fly through a pale yellowish sky. One, wrapped in a red cloak up to the eyes, rides behind a man who points ahead at a huge flat-topped rock with buildings along its summit. Below, a group of riders crosses a slope, and in the dark at lower right two figures aim long guns towards them.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q959628",
-      "dateDisplay" : "1820s",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/asmodea/1025ddbf-50b6-41ae-bb8a-006ddde8a791",
+      "dateDisplay" : "1820–1823",
       "id" : "wikidata-Q959628",
       "image" : {
         "format" : "jpeg",
@@ -84649,7 +84664,9 @@
         "sitelinks" : 11
       },
       "tags" : [
-        "religious"
+        "landscape",
+        "military",
+        "supernatural"
       ],
       "title" : "Asmodea",
       "wikidata" : "Q959628",
@@ -85196,9 +85213,9 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "Sailing boats lie moored in a shallow harbour at dusk under a streaked violet sky, with a thin crescent moon low among the clouds above the sea. In the foreground a dark rowing boat, lettered on its side, rests on the water's edge, and at the right a wooden hut, nets and poles with small flags stand on the shore. Further out, a few sails move across the open water.",
+      "caption" : "Sailing boats with raised sails lie moored along a low shore at dusk, nets strung on poles behind them, under a violet sky streaked with yellow. A thin crescent moon sits low above the sea between the masts. In the dark foreground a rowing boat with faint lettering on its end lies drawn up; at the right stand a wooden hut on posts, a hanging net and poles with small pennants. Further out, a few sails cross the open water.",
       "collection" : "Staatliche Kunstsammlungen Dresden",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q999836",
+      "collectionURL" : "https://skd-online-collection.skd.museum/Details/Index/241983",
       "dateDisplay" : "1828",
       "id" : "wikidata-Q999836",
       "image" : {
@@ -85223,7 +85240,8 @@
         "sitelinks" : 6
       },
       "tags" : [
-        "seascape"
+        "seascape",
+        "transport"
       ],
       "title" : "Boats in the Harbour at Evening",
       "wikidata" : "Q999836",
