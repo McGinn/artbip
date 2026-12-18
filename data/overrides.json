@@ -715,7 +715,7 @@
       "landscape",
       "work"
     ],
-    "caption": "A lone farmer, seen from behind in a broad-brimmed hat, white shirt, braces and grey trousers, swings a scythe through a field of tall golden wheat under a blue sky. Cut stalks lie around his feet, and a discarded dark jacket in the stubble at lower right marks him as a former Union soldier."
+    "caption": "A man seen from behind, in a broad-brimmed hat, white shirt, braces and grey-green trousers, swings a long single-bladed scythe through a field of tall golden wheat under a blue sky. Cut stalks lie around his feet. At the lower right a dark jacket and a rounded brown object lie in the stubble."
   },
   "met-12127": {
     "tags": [
@@ -877,10 +877,12 @@
   },
   "met-436002": {
     "tags": [
+      "animals",
       "nsfw",
       "nude"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "A naked woman lies on her back across a white sheet, head tipped back and long brown hair spread out beneath it. One arm is raised, and a parrot with outstretched wings perches on her fingers. At the right is a tall stand with rungs and a dish at the top."
   },
   "met-436037": {
     "tags": [
@@ -900,9 +902,12 @@
   },
   "met-436095": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "family",
+      "transport"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "Inside a dim brown railway carriage, three people sit side by side on the front bench: a young woman nursing a baby, an old woman in a hood holding a basket on her lap with both hands, and a boy asleep with his head sunk forward. Beside the boy a box stands on the floor. Behind them, above a high seat back, a packed crowd of other passengers sits, several in tall hats. Two small windows at the upper left let in pale light."
   },
   "met-436102": {
     "tags": [
@@ -1149,14 +1154,19 @@
   },
   "met-436944": {
     "tags": [
-      "portrait"
+      "figure",
+      "music"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "A man in a broad black hat over a white headcloth sits on a long green bench, mouth open in song. His left hand strums a guitar while his right holds the neck, and a red ribbon trails from it. He wears a black jacket, white shirt, grey trousers and white rope-soled shoes, one foot raised. On the floor at right stand a red-brown earthenware jar and a few papery-skinned bulbs, against a dark brown wall."
   },
   "met-436945": {
     "tags": [
-      "everyday-life"
-    ]
+      "animals",
+      "figure",
+      "sport"
+    ],
+    "caption": "A young woman in a black bullfighter's suit, wide black hat and white stockings stands in a sandy arena. One hand raises a sword, the other holds out a pink cape, and she looks straight out. Behind her, a rider on a piebald horse gallops beside a brown bull, and men gather by a red barrier."
   },
   "met-436947": {
     "tags": [
@@ -1196,9 +1206,11 @@
   },
   "met-437153": {
     "tags": [
-      "mythological"
+      "mythological",
+      "nude"
     ],
-    "movement": "Symbolism"
+    "movement": "Symbolism",
+    "caption": "A winged creature with a woman's head and bare breasts clings to a young man holding a spear, forepaws on his chest and a hind paw at his thigh, and the two stare into each other's faces. Below the rocky ledge lie hands, a foot, bones and a gold crown."
   },
   "met-437261": {
     "tags": [
@@ -1549,9 +1561,12 @@
   },
   "met-438144": {
     "tags": [
-      "seascape"
+      "historical",
+      "military",
+      "seascape",
+      "transport"
     ],
-    "caption": "The Union warship Kearsarge lies off Boulogne, its long dark hull set against a turquoise sea and the brown sail of a nearer boat. Manet painted it after its victory over the Confederate Alabama off the French coast in 1864."
+    "caption": "A dark steamship with three masts and a single funnel lies side-on across a choppy turquoise-green sea, with small sailing boats around it. In the right foreground a black-hulled boat under a large brown sail heads into the waves, a small flag at its masthead."
   },
   "met-438338": {
     "tags": [
@@ -1569,9 +1584,12 @@
   },
   "met-438820": {
     "tags": [
+      "animals",
+      "everyday-life",
       "landscape"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "Three young women in long dresses, two in hats and one under a parasol, stand on a green valley floor below pale rock faces. The one nearest the left, a basket on her arm, hands something to a barefoot girl who carries a stick and has a straw hat slung at her back. A black-and-white dog stands beside the women, its head turned toward two cattle on the right."
   },
   "met-438822": {
     "tags": [
@@ -1760,9 +1778,11 @@
   },
   "nga-1179": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "sport"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "A bullfighter in a black costume and white stockings lies dead on bare brown ground, his head turned toward us and his eyes closed. One hand rests on his chest; the other still grips a pink cloth. A sword hilt shows behind his shoulder, and a small patch of blood marks the ground below his shoulder."
   },
   "nga-1181": {
     "tags": [
@@ -1802,7 +1822,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Joanna Hiffernan stands in a white dress against a white curtain, holding a lily at her side. Her red hair, the blue patterned carpet and scattered flowers interrupt the pale surfaces; an animal pelt confronts us with glassy eyes and bared teeth."
+    "caption": "A young woman with long red hair stands full length in a white dress before a pale curtain, a drooping sprig in her left hand. Under her feet an animal-skin rug ends in a head that faces out, mouth open on its teeth. Flowers lie on the skin and on a blue-patterned carpet. 'Whistler. 1862' is painted at upper right."
   },
   "nga-1236": {
     "tags": [
@@ -1817,7 +1837,8 @@
     "tags": [
       "landscape"
     ],
-    "movement": "Hudson River school"
+    "movement": "Hudson River school",
+    "caption": "The Horseshoe Fall seen from just above its brink. Green water curves round toward the viewer at the right, and the left side dissolves into white spray. A rainbow shows in the spray, with another fragment in the sky at upper left. Rapids fill the foreground, where a leafless branch is caught in the current."
   },
   "nga-21": {
     "tags": [
@@ -2066,9 +2087,11 @@
   },
   "nga-46637": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "figure",
+      "music"
     ],
-    "caption": "Five people in tattered clothes gather around an old violinist, their varied poses spread across a bare patch of ground. Manet gives the displaced figures the scale and gravity of a public statement."
+    "caption": "A grey-bearded old man sits on a low block with a violin and bow in his hands, looking out, a cloth bundle at his feet. Spread out on either side of him stand a barefoot girl holding a baby, two boys, a man in a top hat and brown cloak, and, cut off by the right edge, an old bearded figure with a cane. Open country and a cloudy sky fill the background, with leafy branches at top left."
   },
   "nga-46681": {
     "tags": [
@@ -2939,7 +2962,7 @@
       "nude"
     ],
     "collectionURL": "https://collection.barnesfoundation.org/objects/5221/Woman-with-White-Stockings-%28La-Femme-aux-bas-blancs%29/",
-    "caption": "A nude woman sits on the ground at the edge of a wood, crossing her arms and bending one leg toward her body. Her white stockings and red shoes punctuate the dark earth, foliage, and water around the isolated figure."
+    "caption": "A naked red-haired woman reclines on a grassy bank beside water, one bare knee drawn up high. On her other leg she wears a white stocking and a red buckled shoe. She holds a scrap of white cloth to her raised bare foot, and more clothes lie in a heap on the ground at left."
   },
   "wikidata-Q10468599": {
     "tags": [
@@ -4147,8 +4170,9 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Venus reclines on a foaming wave, her long hair spread across the water and one arm curved above her face. A chain of winged children sweeps through the blue sky, echoing the long curves of her body.",
-    "movement": "academic art"
+    "caption": "A nude Venus lies stretched along the crest of a breaking wave, one arm bent across her brow and her long auburn hair spilling over the foam. Five winged children fly above her through a blue sky, two of them blowing shells.",
+    "movement": "academic art",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/naissance-de-venus-98"
   },
   "wikidata-Q1212920": {
     "tags": [
@@ -4548,10 +4572,12 @@
   },
   "wikidata-Q12406964": {
     "tags": [
-      "landscape"
+      "landscape",
+      "portrait"
     ],
-    "caption": "Thomas Cole and the poet William Cullen Bryant stand on a rocky ledge above a wooded ravine. Durand brings several Catskill landmarks together in an imagined view, making the landscape a tribute to Cole and their shared love of nature.",
-    "movement": "Hudson River school"
+    "caption": "Thomas Cole and the poet William Cullen Bryant stand together on a jutting rock ledge above a deep, wooded gorge. One is bareheaded, holding a hat and cane; the other wears a straw hat and holds a red folder and a stick. Tall trees frame them at left and arch overhead, a sheer cliff rises at right, and waterfalls drop toward a rocky stream below hazy blue mountains.",
+    "movement": "Hudson River school",
+    "collectionURL": "https://crystalbridges.org/artworks/2010-106"
   },
   "wikidata-Q1241088": {
     "tags": [
@@ -4857,7 +4883,7 @@
       "landscape",
       "work"
     ],
-    "caption": "Two teams of oxen pull ploughs across a field, their white and russet coats catching the light above the freshly turned soil. Men guide the animals and ploughs, while green fields and wooded hills extend beneath a broad pale-blue sky.",
+    "caption": "Two teams of oxen, most of them pale and one red-brown, drag ploughs from left to right across a field of freshly turned dark earth. A man in a white shirt holds the handles of a wooden plough, and ahead of him another raises a long goad. Behind them a green wooded hill with a few roofs rises under a wide pale sky.",
     "dateDisplay": "1849",
     "year": 1849,
     "movement": "Realism"
@@ -5042,10 +5068,11 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Delphine Ramel rests her cheek against one finger, with a jeweled ring and pearl bracelet on the raised hand. Her blue dress and translucent white sleeves stand out against a dark background, while ribbons, lace and ornaments surround her neatly parted hair.",
+    "caption": "A woman with dark hair parted in the middle rests her face on a raised hand and looks straight out. She wears a deep blue dress with white lace at the neckline, sheer puffed white sleeves and a lace headdress with a gold-coloured bow. Two rings, a pearl bracelet, a brooch, an earring and gold bracelets stand out against the dark background. Small painted lettering sits in both upper corners.",
     "dateDisplay": "1859",
     "year": 1859,
-    "movement": "Classicism"
+    "movement": "Classicism",
+    "collectionURL": "https://www.bundessammlungen.ch/de/collection/item/11392/"
   },
   "wikidata-Q14866847": {
     "tags": [
@@ -5181,10 +5208,11 @@
       "everyday-life",
       "narrative"
     ],
-    "caption": "A young woman in a violet dress stands beneath an ivy-covered opening, holding a long striped scarf near her chest. A man bends over her other hand behind her, while scattered pink petals lie on the stone floor below.",
-    "dateDisplay": "c. 1855",
+    "caption": "A young woman with red-gold hair, in a violet dress and a sheer striped scarf with fringed ends, stands under a dark, ivy-hung arch with a sunlit garden beyond. One hand is raised to the scarf at her chest and she looks down to one side. Behind her at the right a dark-haired man bends his head low, his face hidden. Pink petals lie scattered on the stone floor.",
+    "dateDisplay": "1855–56",
     "year": 1855,
-    "movement": "Pre-Raphaelitism"
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/hughes-april-love-n02476"
   },
   "wikidata-Q1523506": {
     "tags": [
@@ -5324,9 +5352,10 @@
       "seascape",
       "transport"
     ],
-    "caption": "A small sailing boat cuts across the foreground of a choppy blue-green sea. Beyond it, warships are partly obscured by thick grey smoke, with white sails, dark hulls and rigging visible against the pale sky.",
+    "caption": "A small boat with one pale and one dark sail heels across choppy blue-green water in the foreground, a dark dinghy close behind it at the lower left edge. Beyond it a large sailing warship rides low at the stern under thick grey smoke, with another ship half-hidden behind it and a steamer to the right. Small dark figures are in the water at right of centre.",
     "dateDisplay": "1864",
-    "year": 1864
+    "year": 1864,
+    "collectionURL": "https://philamuseum.org/collection/object/101707"
   },
   "wikidata-Q1551926": {
     "tags": [
@@ -5470,9 +5499,10 @@
       "flowers",
       "portrait"
     ],
-    "caption": "Romaine Lacaux sits facing the viewer in a grey dress edged with blue over a white blouse, holding red flowers in her lap. Pale drapery fills the left background, while a colourful bouquet and the wooden chair appear at the right.",
+    "caption": "A girl with brown hair sits on a reddish-brown wooden chair and looks straight out. She wears a white blouse under a grey dress edged with wavy blue bands and tied with a black sash, and holds red flowers with green leaves in her lap. Pale grey drapery hangs behind her at left; pink, red and blue flowers fill the background at right.",
     "dateDisplay": "1864",
-    "year": 1864
+    "year": 1864,
+    "collectionURL": "https://clevelandart.org/art/1942.1065"
   },
   "wikidata-Q1589802": {
     "tags": [
@@ -5720,7 +5750,8 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Ten artists and writers gather around a framed portrait of Delacroix. Fantin-Latour includes himself in a white shirt at the left, its brightness breaking the surrounding dark suits and turning the group portrait into a personal tribute."
+    "caption": "Ten men gather in front of a large gold-framed portrait of Delacroix, with a bunch of flowers at its lower edge. All wear dark coats except one near the lower left, who wears a white shirt and holds a palette. None of them looks up at the portrait.",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/hommage-delacroix-208"
   },
   "wikidata-Q1627187": {
     "tags": [
@@ -6115,10 +6146,10 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Dark storm clouds gather above a mountain lake, with pale peaks appearing through a brighter opening at the upper left. Sunlight catches cliffs beyond the water, while the wooded slope at the right falls into shadow; small mounted figures cross the grassy foreground near fallen trees and rocks.",
+    "caption": "Dark storm clouds fill the sky over a mountain valley, and snowy peaks show through a bright gap at upper left. Below, a lake shines between sunlit cliffs, and a wooded slope climbs at right. In the foreground, small figures and horses hurry across the grass among rocks and a stream.",
     "dateDisplay": "1866",
     "year": 1866,
-    "collectionURL": "https://artsandculture.google.com/asset/a-storm-in-the-rocky-mountains-mt-rosalie-albert-bierstadt/rQFn_yMzurNDsQ?hl=en",
+    "collectionURL": "https://www.brooklynmuseum.org/objects/1558",
     "movement": "Hudson River school"
   },
   "wikidata-Q17029800": {
@@ -6875,7 +6906,8 @@
       "figure",
       "sport"
     ],
-    "caption": "Two barefoot wrestlers grapple on a patch of bare earth at a Paris racecourse. The paler man, in dark trunks, buries his face against his bearded opponent and hooks one arm over his head, while the bearded man in red trunks lays an arm across his shoulders. Spectators fill a covered stand at right, with trees and a pale building beyond under a blue sky."
+    "caption": "Two barefoot wrestlers grapple on grass and bare earth at a Paris racecourse. The paler man, in dark trunks, buries his face against his bearded opponent, hooks one arm over the other's head and flings the other arm out wide. The bearded man, in red trunks, lays a forearm across his back with a hand on his head. Behind them a crowd lines the field and fills a roofed stand at right, with trees, a pale building and a blue sky beyond.",
+    "collectionURL": "https://en.mng.hu/artworks/114/"
   },
   "wikidata-Q18578019": {
     "tags": [
@@ -7124,13 +7156,14 @@
   },
   "wikidata-Q18689510": {
     "tags": [
+      "animals",
       "landscape",
       "seascape"
     ],
-    "caption": "Sheep and lambs gather on a sunlit coastal slope, some standing or grazing and others lying on the ground. Brambles and small pink and white flowers fill the foreground. Beyond the flock, a steep cliff drops towards the blue-green sea, with a grassy headland extending across the distance.",
+    "caption": "Sheep crowd a sunlit clifftop above the sea, some standing, some lying down and one nosing at the rocks. In front, brambles and pink and white wild flowers grow, with butterflies among them. To the left a grassy headland with steep, scrubby slopes runs out above turquoise water.",
     "dateDisplay": "1852",
     "year": 1852,
-    "collectionURL": "https://shop.tate.org.uk/hunt-our-english-coasts/wilhol001.html",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/hunt-our-english-coasts-1852-strayed-sheep-n05665",
     "movement": "Pre-Raphaelite Brotherhood"
   },
   "wikidata-Q18705520": {
@@ -7798,6 +7831,7 @@
   },
   "wikidata-Q19923771": {
     "tags": [
+      "landscape",
       "seascape"
     ],
     "caption": "A man and a small dog sit beside dark water under a heavy band of storm clouds. Sunlight picks out the rocky foreground and narrow grassy shores. A rower crosses the inlet, a white sail rises farther away, and a thin bolt of lightning appears beneath the clouds at the left.",
@@ -8021,7 +8055,7 @@
       "everyday-life",
       "work"
     ],
-    "caption": "A field worker leans forward on a hoe, both hands resting on its handle and his mouth slightly open. He wears a pale shirt, dark cap, blue trousers and heavy clogs. Stones and clods cover the foreground; small figures and rising smoke appear across the distant field beneath a pale sky.",
+    "caption": "A field worker in a pale shirt, blue trousers and heavy clogs leans forward on the handle of his hoe, both hands on top of it and his mouth open. Stones and clods cover the ground around him, with thistles at the far left. Far off to the right, smoke rises over a field where a small figure works, under a pale grey sky.",
     "title": "Man with a Hoe",
     "dateDisplay": "1860–1862",
     "year": 1860,
@@ -8031,7 +8065,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Cotopaxi sends a dark plume into a broad red-orange cloud at the left of a glowing sun. The sun casts a bright reflection across a distant lake. Below, water plunges into a mist-filled gorge between steep cliffs, with trees and tiny figures along the foreground's left edge.",
+    "caption": "Cotopaxi sends a dark plume into a broad red-orange cloud that fills the sky to the right, where a glowing sun hangs low. The sun casts a bright reflection across a distant lake. Below, water plunges into a mist-filled gorge between steep cliffs. Trees crowd the lower left edge, where a tiny figure in red stands with a pale animal on a path.",
     "title": "Cotopaxi",
     "dateDisplay": "1862",
     "year": 1862,
@@ -8099,9 +8133,11 @@
   },
   "wikidata-Q20354732": {
     "tags": [
+      "landscape",
       "religious"
     ],
-    "caption": "Three figures flee along a rocky ledge as a blaze engulfs the cities behind them. A jagged bolt of lightning cuts through the darkness, while the enormous curve of fire makes the people seem small and vulnerable."
+    "caption": "A huge arch of red and yellow fire rises over a city on the left, its walls and buildings breaking apart. A zigzag of lightning strikes down towards the centre. On the right, three figures in pale robes hurry along a rocky slope away from the blaze, one of them holding a gold vessel above her head. Between them and the city, a single small pale figure stands alone. Dark red towers rise behind the group.",
+    "collectionURL": "https://artuk.org/discover/artworks/the-destruction-of-sodom-and-gomorrah-37049"
   },
   "wikidata-Q20429680": {
     "tags": [
@@ -8152,7 +8188,7 @@
       "everyday-life",
       "work"
     ],
-    "caption": "A sower steps across a dark field, extending one hand to scatter seed while the other holds a bag at his waist. His brown jacket, blue trousers and wrapped lower legs fill the foreground. Along the pale horizon, a much smaller worker follows a team of animals.",
+    "caption": "A man in a dark hat strides down a shadowed hillside, flinging seed from his right hand while his left grips a bag slung from his shoulder. He wears a reddish-brown jacket, blue trousers and pale wrappings round his lower legs. On the ridge at right, against a bright sky, a small figure walks behind two oxen, and birds fly in the dusky sky.",
     "title": "The Sower",
     "dateDisplay": "1850",
     "year": 1850,
@@ -8308,7 +8344,7 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "A dense crowd gathers beneath tall trees, with black top hats scattered among pale dresses and bonnets. Two seated women in yellow occupy the left foreground; children stand near the centre. Curving metal chairs and a fallen umbrella fill the lower right, while distant faces merge into small strokes of colour.",
+    "caption": "A crowd of men in black top hats and women in bonnets gathers under tall trees, among gold-coloured scrolled chairs. At left two women in wide pale yellow dresses sit side by side, blue ribbons at their bonnets. In front, two small girls in white play beside a pair of green pails, and an open grey umbrella lies on the ground at lower right.",
     "title": "Music in the Tuileries Gardens",
     "dateDisplay": "1862",
     "year": 1862,
@@ -9810,11 +9846,14 @@
   },
   "wikidata-Q24055777": {
     "tags": [
+      "flowers",
       "mythological",
-      "nsfw"
+      "nsfw",
+      "nude"
     ],
-    "caption": "Venus holds an apple and an arrow amid roses and honeysuckle. Yellow butterflies settle on the fruit, the arrow and her golden halo, while her steady gaze and pale skin stand out against the dense red flowers and dark foliage.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "caption": "Venus, red-haired and bare-breasted, holds up an arrow in one hand and a round golden-orange fruit in the other. Small yellow butterflies sit on the arrow, on the fruit and around a gold halo behind her head. Roses fill the background, a blue bird perches at top right, and honeysuckle crowds the foreground.",
+    "movement": "Pre-Raphaelite Brotherhood",
+    "dateDisplay": "1864–1868"
   },
   "wikidata-Q24090": {
     "tags": [
@@ -11006,11 +11045,12 @@
   "wikidata-Q2665048": {
     "tags": [
       "figure",
-      "mythological",
-      "nude"
+      "literary",
+      "supernatural"
     ],
-    "caption": "Two damned men wrestle on the ground, one biting the other's neck. Dante and Virgil watch from the left as a winged demon hovers behind them; the harsh light and strained limbs make Bouguereau's scene painfully physical.",
-    "movement": "academic art"
+    "caption": "Two naked men grapple on rocky ground. The red-haired one bites into the neck of the dark-haired one, whose head is forced back. At the left two cloaked men stand close together and look on, one wearing a laurel wreath, the other a red cap. Above the fight a dark figure with bat-like wings and a skull-like face hangs in the air, arms folded. Tangled bodies fill the smoky red background at right.",
+    "movement": "academic art",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/dante-et-virgile-153692"
   },
   "wikidata-Q2665840": {
     "tags": [
@@ -12933,9 +12973,13 @@
   },
   "wikidata-Q326887": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "figure",
+      "interior",
+      "military"
     ],
-    "caption": "A woman in a gleaming white satin dress holds the door handle as a soldier in black leans towards her. His outstretched arm braces against the door, and a small dog waits at their feet; the contrasting fabrics give this farewell much of its tension.",
+    "caption": "A young woman in a shining white dress, a red bow tied on her sleeve, leans against a soldier in a black uniform, her head bowed. One of her hands rests on the door handle; his arm reaches past her to the edge of the door. A small black dog with a red ribbon sits up by his boots, and a framed print hangs on the green wall behind them.",
     "movement": "Pre-Raphaelite Brotherhood"
   },
   "wikidata-Q3275305": {
@@ -13358,10 +13402,13 @@
   "wikidata-Q3402890": {
     "tags": [
       "animals",
+      "landscape",
       "religious"
     ],
-    "caption": "A goat with red cloth wound around its horns stands on a pale, salt-crusted shore. Bones lie nearby, and the still water meets a long ridge of purple mountains; the clear detail makes the animal's isolation feel especially stark.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "caption": "A long-haired goat with a red band wound round its horns stands on a whitish, cracked shore, its head lowered and turned to the left. Behind it lie shallow water with an animal skeleton half in it at right, purple mountains, and a yellow evening sky with a pale moon at upper left. An animal skull lies at the lower left edge.",
+    "movement": "Pre-Raphaelite Brotherhood",
+    "dateDisplay": "1854–55",
+    "collectionURL": "https://www.liverpoolmuseums.org.uk/artifact/scapegoat"
   },
   "wikidata-Q3412132": {
     "tags": [
@@ -17393,10 +17440,15 @@
   },
   "wikidata-Q477764": {
     "tags": [
-      "allegorical"
+      "animals",
+      "everyday-life",
+      "family",
+      "figure",
+      "landscape"
     ],
-    "caption": "Two girls rest together beside a field after rain, their hands clasped beneath a shared shawl. The younger turns towards the double rainbow behind them, while a butterfly has settled on the older girl’s shoulder: small details that reward looking beyond the central faces.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "caption": "Two girls sit together on a grassy roadside under a dark sky crossed by a double rainbow. The older girl, eyes closed, wears a brown cloak with a small butterfly on it and a notice at her neck reading 'Pity the Blind'; a concertina rests on her lap. The fair-haired younger girl leans into her, face turned away. Dark birds walk in the field behind, and animals graze beyond.",
+    "movement": "Pre-Raphaelite Brotherhood",
+    "collectionURL": "https://dams.birminghammuseums.org.uk/asset-bank/action/viewAsset?id=3114"
   },
   "wikidata-Q47818848": {
     "tags": [
@@ -18794,10 +18846,14 @@
   },
   "wikidata-Q6255949": {
     "tags": [
+      "landscape",
       "portrait"
     ],
-    "caption": "John Ruskin stands on layered rocks in front of a rushing waterfall at Glenfinlas in Scotland, one foot set on a higher ledge. He wears a long black coat and holds a brown hat and a pale walking stick in one hand, looking off to the left. White water pours down on both sides of him, with dark foliage and mossy rock above.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "caption": "John Ruskin stands on a ledge of layered, grey-brown rock beside a mountain stream, one foot raised on a higher step. White water pours over the rocks behind him on both sides, under a dark bank hung with leaves. He wears a long black coat, holds a small brown object in one hand and a brown hat with a pale stick in the other, and looks away to the left. The top of the canvas is arched.",
+    "movement": "Pre-Raphaelite Brotherhood",
+    "dateDisplay": "1853–54",
+    "year": 1853,
+    "collectionURL": "https://ashmolean.org/node/178941"
   },
   "wikidata-Q63088833": {
     "tags": [
@@ -18825,10 +18881,13 @@
   "wikidata-Q636001": {
     "tags": [
       "allegorical",
-      "historical"
+      "historical",
+      "nsfw",
+      "nude"
     ],
-    "caption": "Wreathed revellers sprawl, drink and embrace on draped couches in a hall of tall fluted columns, with a pale woman in white reclining at the centre below a marble statue of a standing nude youth. More statues look down from the sides, and at far right a man in a fluttering red cloak clambers up one of them. A boy sits apart on a plinth at the left, and at the right two bearded men in red and blue robes look on.",
-    "movement": "academic art"
+    "caption": "In a hall of tall fluted columns, wreathed revellers lounge on draped couches, drinking and embracing; several of the women are bare to the waist. At the centre a pale woman in white reclines below a marble statue of a standing nude youth. More statues stand among the columns, and at far right a man in a red cloak has climbed up to one of them, holding up a shallow cup. A youth in a dark cloak sits apart on a stone block at the left, and at the right two bearded men in red and blue-grey robes look on.",
+    "movement": "academic art",
+    "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/romains-de-la-decadence-9493"
   },
   "wikidata-Q636537": {
     "tags": [
@@ -18918,9 +18977,11 @@
   },
   "wikidata-Q6456889": {
     "tags": [
+      "historical",
       "religious"
     ],
-    "caption": "Joan of Arc stands in silver armour over a pink skirt patterned with gold roundels, a thin gold halo behind her head and her eyes raised. Her right hand grips the red staff of a white banner, and her left rests on an altar crowded with gold candlesticks, vessels and a crown. At left a tonsured monk reads a small book, a boy in green clasps his hands and an armoured man stands behind them, while a helmet lies at her feet on blue cloth strewn with yellow fleurs-de-lis. The dark hanging behind her is dotted with gold fleurs-de-lis."
+    "caption": "Joan of Arc stands at an altar in silver plate armour, a thin gold halo behind her head and her eyes turned upward. Her right hand grips the long red staff of a pale banner; her left rests flat on the altar among a gold candlestick, vessels and a jewelled crown. Below her armour hangs a pink skirt patterned with gold roundels and a blue coat of arms. At left a tonsured man in a dark habit reads a small book, a boy in green joins his hands, and a man with an armoured arm stands behind them. A helmet and gauntlets lie on blue cloth strewn with yellow fleurs-de-lis, and the dark hanging behind her is dotted with gold fleurs-de-lis.",
+    "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010065747"
   },
   "wikidata-Q646337": {
     "tags": [
@@ -19043,9 +19104,10 @@
   },
   "wikidata-Q6609268": {
     "tags": [
-      "portrait"
+      "figure",
+      "historical"
     ],
-    "caption": "The jester Stańczyk sits alone in a dark room, slumped in a high-backed chair in a red costume and red jester's hood, his hands folded and his eyes cast down. A sealed letter lies on the cloth-covered table beside him, and his jester's staff lies on the floor. Through an opening at the right, richly dressed figures crowd a red-lit room where a ball is going on, while the window at the left shows a dark tower and a comet in the night sky."
+    "caption": "A man in a red jester's costume and a pointed red hood tipped with small metal balls sits slumped alone in a high-backed chair, hands folded, eyes lowered. Beside him a cloth-draped table holds papers, one with a red seal; a short staff with a knobbed head lies on the floor. At the right, beyond a dark curtain, figures crowd a red-lit room. At the left, a window shows a dark tower and a comet-like streak of light in the night sky."
   },
   "wikidata-Q661378": {
     "tags": [
@@ -19102,7 +19164,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Looking west along Yosemite Valley, the tall tower of Sentinel Rock rises on the left and the sheer wall of El Capitan stands on the right, with the pointed spire of Middle Cathedral Rock far off in golden haze between them. The Merced River winds across the flat, tree-dotted valley floor. A grassy slope with boulders and trees fills the foreground under a sky of streaked orange and grey cloud.",
+    "caption": "A deep valley runs straight away from the viewer into a blaze of golden haze. On the left a tall, dark tower of rock rises above a line of cliffs; on the right a sheer wall stands in shadow. Still water and clumps of trees cross the flat valley floor. A grassy slope with boulders and trees fills the foreground, under streaked orange and grey cloud.",
     "movement": "Hudson River school"
   },
   "wikidata-Q669872": {
@@ -19571,7 +19633,8 @@
     "tags": [
       "landscape"
     ],
-    "caption": "On the left, three girls gather beside a slender tree at the edge of pale, still water: one in a pink-red skirt stretches up into its branches, a small one stands nearby, and another kneels in a red headscarf to gather flowers from the grass. A larger leaning tree spreads its grey-green foliage across the right and top of the canvas, and soft hills fade into a misty sky on the far shore."
+    "caption": "A woman in a pink-red skirt reaches up into a slender tree at the edge of a pale, still lake. Nearby a small child lifts an arm, and a figure in a red headscarf kneels to pick flowers from the grass. A great leaning tree on the right spreads grey-green branches across the top of the canvas, and hills fade into mist on the far shore.",
+    "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010066968"
   },
   "wikidata-Q766212": {
     "tags": [
@@ -19703,10 +19766,12 @@
   },
   "wikidata-Q7761325": {
     "tags": [
+      "everyday-life",
       "landscape"
     ],
-    "caption": "A Shoshone encampment of tipis, horses and people spreads across a green meadow in the foreground, with tall trees at left. Beyond, a waterfall pours down between cliffs into a still lake, and snow-covered peaks of the Wind River Range rise into a pale blue sky.",
-    "movement": "Hudson River school"
+    "caption": "A Shoshone camp of tepees spreads across a green meadow, with horses, dogs and people crowded at right and a small fire burning near the largest tent. Tall trees frame the left side. Beyond, a waterfall drops between cliffs into a still lake, and snowy peaks rise into a pale blue sky, the highest at the centre.",
+    "movement": "Hudson River school",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/10154"
   },
   "wikidata-Q776175": {
     "tags": [
@@ -19850,17 +19915,24 @@
   },
   "wikidata-Q822535": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "interior",
+      "literary"
     ],
-    "caption": "Lorenzo offers Isabella a plate as the diners crowd around a brilliantly patterned table setting. Across from them, her brother kicks towards the dog resting its head in her lap, interrupting the lovers’ quiet exchange with a gesture of cruelty.",
+    "caption": "Diners sit shoulder to shoulder down a long white table against a patterned gold and blue wall. In front, a bearded man in red bends over his hands, nutshells by his plate, one white-stockinged leg thrust straight out towards a greyhound. At right a young man in pink holds a plate of orange halves beside a woman in grey, who lifts one half and rests her other hand on the dog's head in her lap.",
     "movement": "Pre-Raphaelite Brotherhood"
   },
   "wikidata-Q822541": {
     "tags": [
+      "animals",
+      "family",
       "historical"
     ],
-    "caption": "A woman presents an order of release while supporting her sleeping child and her wounded husband. His face rests against her shoulder as the dog rises to greet him; the guard’s red coat and the child’s blue wrap punctuate the dark doorway.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "caption": "In a dark doorway a barefoot woman stands upright, a blue shawl over her head and round the sleeping child she carries. A man in a kilt, one arm in a white sling, rests his face on her shoulder. At left an older man in a red coat bends to read a paper held out from behind the kilted man, keys on a chain hanging from his other hand. A black-and-tan dog stretches up against the man in the kilt.",
+    "movement": "Pre-Raphaelite Brotherhood",
+    "dateDisplay": "1852–53",
+    "year": 1852,
+    "collectionURL": "https://www.tate.org.uk/art/artworks/millais-the-order-of-release-1746-n01657"
   },
   "wikidata-Q829572": {
     "tags": [
@@ -20266,10 +20338,11 @@
     "tags": [
       "religious"
     ],
-    "caption": "The young Mary, in a grey dress with long golden hair, sits at an embroidery frame covered in red cloth beside her mother, Anne, who wears a red hood and dark cloak and holds out her cupped hands. Behind them her father, Joachim, reaches up to prune a vine on a trellis, where a white dove sits inside a halo. At the left a small angel with pink wings stands beside a lily in a red vase set on a stack of books, and a bundle of palm leaves lies on the tiled floor.",
+    "caption": "A young woman in a grey dress, her long golden hair falling down her back, sits stitching at an embroidery frame covered in red cloth beside an older woman in a red hood and dark cloak. Both have thin gold haloes. Behind them a man reaches up into a vine on a trellis. Further left on the trellis, a white dove sits inside a golden halo. At the left a child angel with pink wings stands by a white lily in a red vase on a stack of books, and a bundle of long green fronds lies on the tiled floor.",
     "collection": "Tate",
     "dateDisplay": "1848–1849",
-    "year": 1848
+    "year": 1848,
+    "collectionURL": "https://www.tate.org.uk/art/artworks/rossetti-the-girlhood-of-mary-virgin-n04872"
   },
   "wikidata-Q926809": {
     "tags": [
@@ -20339,8 +20412,11 @@
       "literary",
       "supernatural"
     ],
-    "caption": "A tiny woodcutter raises his axe over a chestnut while a fairy crowd waits among daisies and tangled grasses. Stems cross in front of the figures, making the scene feel like a miniature world discovered by looking closely at the ground.",
-    "movement": null
+    "caption": "A small man in a brown coat, seen from behind, lifts an axe above his head, about to split a hazelnut on the ground. A crowd of tiny costumed figures fills the slope around and above him, and long grass stems cross the whole picture in front of them.",
+    "movement": null,
+    "dateDisplay": "1855–64",
+    "year": 1855,
+    "collectionURL": "https://www.tate.org.uk/art/artworks/dadd-the-fairy-fellers-master-stroke-t00598"
   },
   "wikidata-Q931837": {
     "tags": [
@@ -20672,10 +20748,14 @@
   "wikidata-Q958245": {
     "tags": [
       "everyday-life",
+      "family",
       "seascape"
     ],
-    "caption": "A young couple sit huddled together in an open boat as it leaves England, the bearded man in a brown greatcoat and hat, the woman wrapped in a grey shawl with a bonnet tied by a pink ribbon. Her gloved hand clasps his bare one, and a baby's tiny hand shows from under her shawl. A black umbrella shields them, while other passengers crowd the boat behind and white cliffs rise beyond a green sea.",
-    "movement": "Pre-Raphaelitism"
+    "caption": "A young couple sit pressed together in a crowded boat, he in a brown coat and broad-brimmed hat, she in a grey shawl with a pink ribbon blowing from her bonnet. Her black-gloved fingers clasp his bare hand, and a baby's small hand shows through a gap in her shawl. A dark umbrella shelters them. Behind, other passengers crowd the boat below a white lifeboat, and white cliffs stand across a green sea.",
+    "movement": "Pre-Raphaelitism",
+    "dateDisplay": "1852–55",
+    "year": 1853,
+    "collectionURL": "https://www.birminghammuseums.org.uk/explore-art/items/1891P24/the-last-of-england"
   },
   "wikidata-Q959537": {
     "tags": [
@@ -20700,12 +20780,17 @@
   },
   "wikidata-Q960157": {
     "tags": [
-      "religious"
+      "animals",
+      "family",
+      "interior",
+      "religious",
+      "work"
     ],
-    "caption": "In a carpenter's workshop strewn with wood shavings, the red-haired boy Jesus in a white smock holds up a cut palm, while his mother Mary, kneeling in blue, turns her face up to his for a kiss. Joseph, bald and in a red shirt, leans over the workbench to look at the hand, and an old woman in an orange shawl rests her hand on a pair of pincers on the bench. At right the young John the Baptist carries in a bowl of water, at left a bare-chested young man leans on the bench, and through the open door sheep crowd a fold.",
+    "caption": "In a carpenter's workshop strewn with wood shavings, the red-haired boy Jesus, in a white gown, holds up a palm marked with a red cut, and a spot of blood shows on his foot. Mary kneels beside him in blue with a white hood, her face lifted to his cheek. Joseph, bald and in a red shirt, leans across the bench to take the hand, while St Anne, in an orange shawl, rests a hand on a pair of pincers on the bench. At right the young John the Baptist brings a bowl of water; at left a bare-chested apprentice leans on the bench; and through the open side of the shop a flock of sheep is packed behind a woven fence.",
     "collection": "Tate",
     "dateDisplay": "1849–1850",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "movement": "Pre-Raphaelite Brotherhood",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/millais-christ-in-the-house-of-his-parents-the-carpenters-shop-n03584"
   },
   "wikidata-Q960447": {
     "tags": [
@@ -20838,7 +20923,7 @@
       "animals",
       "portrait"
     ],
-    "caption": "A young woman in a pale pink dressing gown holds a small posy to her face beside a grey parrot on a tall perch, a peeled orange lying on the floor at its base.",
+    "caption": "A young woman with red hair stands full length in a long pale pink dressing gown, lifting a small bunch of flowers toward her face. Beside her a grey parrot perches on a tall wooden stand, and a half-peeled orange lies on the floor near its base.",
     "title": "Young Lady in 1866",
     "artist": "Édouard Manet",
     "artistSort": "Manet, Édouard",
@@ -20921,9 +21006,10 @@
   "met-436121": {
     "tags": [
       "flowers",
-      "portrait"
+      "portrait",
+      "still-life"
     ],
-    "caption": "A huge bouquet of white, blue, red and orange flowers fills most of the canvas, while a woman in a lace cap sits at its right edge, hand to her mouth, gazing off to the right.",
+    "caption": "A huge bouquet of asters, dahlias and other garden flowers in a broad vase stands on a cloth-covered table and fills most of the canvas, with a glass jug and crumpled gloves beside it. At the right edge a woman in a white ruffled bonnet and a black scarf leans on the table, hand to her mouth, looking away to the right.",
     "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
     "artist": "Edgar Degas",
     "artistSort": "Degas, Edgar",
