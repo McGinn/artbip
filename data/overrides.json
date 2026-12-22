@@ -626,7 +626,7 @@
       "figure",
       "religious"
     ],
-    "caption": "The Hell Courtesan turns before a folding screen, her richly patterned robes spilling across the floor. Kyōsai fills the garment with figures from the Seven Gods of Good Fortune and the court of Enma, making the costume itself carry a second, intricate story."
+    "caption": "A woman with long black hair stands before a folding screen, looking down, one hand raised against its panels. Her layered robes, patterned with red branching shapes, broad green leaves and small figures, trail on the floor in a wide hem around her feet. On the screen, a full moon hangs among ink clouds above plants and rocks."
   },
   "cleveland-155783": {
     "tags": [
@@ -825,10 +825,10 @@
   },
   "met-435826": {
     "tags": [
-      "literary",
+      "figure",
       "music"
     ],
-    "caption": "A knight and Cupid flank a maiden playing a chamber organ amid a border of flowers, Burne-Jones dissolving medieval romance into a hushed, jewel-toned reverie. Cupid works the bellows while the figures remain absorbed in music and thought."
+    "caption": "On a stone ledge before a lawn and old town buildings under an evening sky, a red-haired woman in a pale silvery gown kneels at a small pipe organ, one hand on the keys. A man in dark armour sits on the ground at left, turned toward her. At right a winged youth in red kneels with closed eyes. Tulips and other flowers grow along the front."
   },
   "met-435839": {
     "tags": [
@@ -926,8 +926,11 @@
   },
   "met-436141": {
     "tags": [
-      "everyday-life"
-    ]
+      "dance",
+      "interior",
+      "music"
+    ],
+    "caption": "Dancers in white tutus fill a brown-walled practice room. One steps forward in the foreground, another holds the barre, and a group sits by a piano at left, where a white-haired man in black holds a violin and bow. A tall mirror on a stand rises in the middle of the room; a top hat, a violin case and a green watering can lie on the floor."
   },
   "met-436222": {
     "tags": [
@@ -982,9 +985,13 @@
   },
   "met-436482": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "architecture",
+      "interior",
+      "religious"
     ],
-    "movement": "academic art"
+    "movement": "academic art",
+    "caption": "Rows of men stand at prayer in a vast hall of columns under red-and-white striped arches, with lamps hanging from the beams. In front, a barefoot man in red and gold stands on a prayer rug, palms turned outward, and two men behind him raise their open hands. Pigeons fly overhead and crowd together on the stone floor."
   },
   "met-436489": {
     "tags": [
@@ -1201,8 +1208,11 @@
   },
   "met-437097": {
     "tags": [
-      "landscape"
-    ]
+      "animals",
+      "landscape",
+      "pastoral"
+    ],
+    "caption": "Three tall haystacks stand on a flat stubble field under a dark, cloud-heavy sky, with a flock of sheep grazing in front of them. A small cloaked figure with a staff stands in the shadow at the foot of the stacks, and low farm buildings sit on the horizon at right."
   },
   "met-437153": {
     "tags": [
@@ -1234,7 +1244,8 @@
   "met-437299": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "A sunlit dirt track leads from the foreground toward pale houses set among trees in a valley. Beside a low wall along the track stand two small figures, one in a white dress and broad hat, the other in dark clothes. Beyond, a hillside striped with fields rises to a ridge under large white clouds."
   },
   "met-437310": {
     "tags": [
@@ -2882,7 +2893,8 @@
     ],
     "title": "Ludovic Lepic and His Daughters",
     "collectionURL": "https://buehrle.ch/en/artworks/ludovic-lepic-and-his-daughters/",
-    "caption": "Ludovic Lepic sits between his two daughters, their white dresses and red accents set against a green shutter. Degas lets the three figures overlap and crowd the narrow bench, making this family portrait feel unusually immediate."
+    "caption": "A bearded man in a dark brown coat is set between two small girls in white, in front of a green slatted shutter. The smaller child, at left, wears a white bonnet. The taller girl, at right, has a brown fur cap and a red bow at her collar and sits on a pale ledge.",
+    "dateDisplay": "c. 1871"
   },
   "wikidata-Q102320121": {
     "tags": [
@@ -5473,9 +5485,10 @@
       "interior",
       "music"
     ],
-    "caption": "Six men occupy a spacious studio filled with paintings: three gather around an easel, two sit or stand beside the stairs, and another plays the piano. Framed canvases hang on the pale walls or lean beneath a large window, with a sofa, upholstered chair and stove arranged across the room.",
+    "caption": "Six men gather in a high studio with grey-blue walls crowded with framed paintings. At left one leans on the rail of a wooden staircase and another sits at its foot; three stand at an easel before a tall curtained window, the tallest holding a palette. At right a man plays a piano, near a pale sofa and a stove; a red armchair stands in the foreground.",
     "dateDisplay": "1870",
-    "year": 1870
+    "year": 1870,
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE003694"
   },
   "wikidata-Q15880867": {
     "tags": [
@@ -5940,7 +5953,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A seated young woman looks directly outward, her long dark hair tied with a red ribbon and falling over a white blouse. Her hands rest together on a red-and-white striped skirt, with a few green leaves near her fingers; broad patches of green foliage fill the background.",
+    "caption": "A young woman with long black hair, a red ribbon tied in it, sits facing out in a white low-necked top and a red-striped skirt. Her hands are clasped in her lap beside a small sprig of green leaves. Loosely painted foliage fills the background, and a curved wooden chair shows at the left edge.",
     "dateDisplay": "1868",
     "year": 1868,
     "collectionURL": "https://search.smb.museum/en/object/obj-960810",
@@ -6329,7 +6342,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A small cart travels away along a snow-covered road between low buildings and a wooded bank. Tracks and blue-gray shadows mark the pale foreground, while snow weighs on the roofs and bare branches. The tiny dark figures in the cart stand out beneath a broad, light winter sky.",
+    "caption": "A snow-covered road runs back into the picture between long, low buildings under heavy snow on the left and a steep white bank with dark trees on the right. A cart seen from behind heads up the road, with one dark figure in a hat sitting on it. A grey, wet-looking strip runs along the right side of the road under a pale, overcast sky.",
     "dateDisplay": "c. 1867",
     "year": 1867,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-charrette-route-sous-la-neige-honfleur-805"
@@ -6339,8 +6352,10 @@
       "landscape",
       "seascape"
     ],
-    "caption": "A pale cliff at Étretat ends in a rock arch standing in a grey-green sea edged with white surf. Below it a pale beach curves round from a grassy slope at left, where a weathered rock outcrop holds a small arched door, and three boats, two dark and one small and grey, are drawn up on the beach at right. Out at sea are a boat with reddish sails and a tiny white sail, under a pale blue sky streaked with white cloud.",
-    "movement": "Realism"
+    "caption": "A tall pale cliff runs out into the sea and ends in a rock arch, with grey-green water and white surf beyond. At left a grassy, weathered rock face holds a small door under a brick arch. On the pale beach at right lie three boats, two large and dark, one small and grey. Out at sea are a boat with reddish sails and a tiny white sail, under a pale blue sky with white cloud.",
+    "movement": "Realism",
+    "collection": "Musée d'Orsay",
+    "collectionURL": "https://www.pop.culture.gouv.fr/notice/mnr/MNR00561"
   },
   "wikidata-Q17492252": {
     "tags": [
@@ -7842,9 +7857,10 @@
   },
   "wikidata-Q19923916": {
     "tags": [
-      "architecture"
+      "architecture",
+      "landscape"
     ],
-    "caption": "Warm sunlight falls across the Parthenon's surviving columns and broken roofline beneath a clear blue-gray sky. Fallen blocks, column drums and carved fragments cover the rocky foreground. A tall damaged column rises close to the right edge, and a small figure stands among the ruins beyond it.",
+    "caption": "Warm sunlight falls on the Parthenon's columns and broken pediment against a blue-grey sky, with brown hills behind. Fallen blocks and column drums fill the foreground. Two tall columns stand close to the right edge, and a small figure in a red cap stands by a block among the ruins.",
     "title": "The Parthenon",
     "dateDisplay": "1871",
     "year": 1871,
@@ -12826,9 +12842,11 @@
   },
   "wikidata-Q3231193": {
     "tags": [
-      "portrait"
+      "allegorical",
+      "everyday-life"
     ],
-    "caption": "A boy blows through a slender straw, watching a soap bubble swell at its tip. He holds a blue-and-white bowl in his other hand; broad strokes describe his pale jacket, while a few small highlights give the bubble its fragile roundness."
+    "caption": "Against a dark background, a boy in a pale jacket stands behind a ledge and blows through a thin straw. A clear bubble has formed at its far end. In his other hand he holds a white bowl with blue decoration.",
+    "collectionURL": "https://gulbenkian.pt/museu/en/works/boy-blowing-bubbles/"
   },
   "wikidata-Q3231771": {
     "tags": [
@@ -17009,9 +17027,12 @@
   },
   "wikidata-Q43081847": {
     "tags": [
+      "interior",
       "portrait"
     ],
-    "caption": "Berthe Morisot rests on a dark red sofa, her outstretched arms opening the composition around her white dress. Above her, a turbulent Japanese print contrasts with the still pose, while broad strokes of pale paint give the fabric a lively surface."
+    "caption": "Berthe Morisot half-sits, half-reclines on a dull red sofa in a long white dress flecked with small dark marks, a black ribbon at her neck and a black belt at her waist. One arm stretches back along the rolled end of the sofa; her other hand rests on the seat. The skirt spills towards the lower left in broad, loose strokes of white and grey, with one black-tipped shoe showing beneath it. A framed print of churning blue-green water hangs on the brown wall above her.",
+    "dateDisplay": "c. 1871",
+    "collectionURL": "https://risdmuseum.org/art-design/collection/repose-le-repos-59027"
   },
   "wikidata-Q4314748": {
     "tags": [
@@ -17140,7 +17161,7 @@
     "dateDisplay": "1868–1869",
     "year": 1868,
     "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/la-pie-715",
-    "caption": "A magpie perches on a gate at the left of this snowy landscape. Blue and violet shadows cross the foreground, while sunlit snow softens the fence, roofs and bare branches.",
+    "caption": "A magpie, dark with a pale breast, sits on the top rail of a wooden gate set in a fence at the left. Snow covers the ground, and long blue-violet shadows slant across the sunlit foreground. At the right, snow-covered roofs with two red chimneys show through trees whose branches are white with snow, and a pale, hazy distance opens beyond the gate.",
     "movement": "Impressionism"
   },
   "wikidata-Q444078": {
@@ -18837,12 +18858,14 @@
   },
   "wikidata-Q61996527": {
     "tags": [
+      "figure",
       "literary"
     ],
     "dateDisplay": "1870–73",
     "year": 1870,
-    "caption": "Two lovers in deep blue robes embrace amid crumbling ruins, seated close together at the right: the young man puts one arm round the red-haired woman and rests his cheek on her head, while she reaches up to his neck and looks outward. A small stringed instrument lies across his lap. At left, thorny briars with pink wild roses climb in front of a stone doorway topped by a frieze of carved infants, and a broken block of stone lies on the ground.",
-    "movement": "Pre-Raphaelitism"
+    "caption": "Two lovers in blue robes sit huddled against a ruined stone wall at the right. The young man presses his face to the red-haired woman's head and rests a hand on her shoulder; she reaches an arm up across his chest and holds his other hand at his neck, her eyes turned outward. A small stringed instrument leans against his knee. At left, thorny briars with pink roses climb in front of a doorway topped by a frieze of carved infants, and broken stone blocks lie on the ground.",
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://www.eb-j.org/browse-artwork-detail/MjE2Ng=="
   },
   "wikidata-Q6255949": {
     "tags": [
@@ -19553,10 +19576,12 @@
   },
   "wikidata-Q734082": {
     "tags": [
-      "seascape"
+      "seascape",
+      "sport"
     ],
-    "caption": "Small white sails scatter across blue-green water as spectators watch from the beach at Sainte-Adresse. The curved shoreline carries the eye past seated figures and parasols towards the houses on the low rise beyond.",
-    "movement": "Impressionism"
+    "caption": "White racing yachts cross green-blue water on the right, while people sit and stand on a pebble beach at left. In the foreground a woman holding a white parasol sits beside a man in grey, and a blue boat lies at the water's edge with its sail hanging loose. Beyond, a villa on a green hill, a church spire and a row of houses line the shore under a sky of broken white cloud.",
+    "movement": "Impressionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/437136"
   },
   "wikidata-Q735326": {
     "tags": [
@@ -19908,10 +19933,12 @@
   },
   "wikidata-Q8187529": {
     "tags": [
+      "art",
       "group-portrait",
       "portrait"
     ],
-    "caption": "Manet sits at his easel in light grey trousers, a brush held out to the canvas and a palette in his other hand, with Zacharie Astruc seated beside him in a blue-upholstered armchair. Six men in dark coats stand watching: Otto Schölderer behind Manet, Renoir in a hat, Zola with his eyeglasses in his hand, Edmond Maître, the tall Bazille and, half-hidden at the far right, Monet. On a red-draped table at the left stand a white statuette of Minerva and a dark jar."
+    "caption": "Manet sits at his easel in light grey trousers, a brush held out to the canvas and a palette in his other hand. Zacharie Astruc sits beside him in a wooden armchair with blue upholstery, a book in his hand. Six men stand around them: from the left, Otto Schölderer, Renoir in a hat, Zola holding his eyeglasses, Edmond Maître, the tall Bazille in checked trousers and, half-hidden at the far right, Monet. A white statuette of Minerva and a dark jar stand on a red-draped table at the left.",
+    "collectionURL": "https://artsandculture.google.com/asset/a-studio-at-les-batignolles/PwGDbjLwp5UCWw"
   },
   "wikidata-Q822535": {
     "tags": [
@@ -20514,7 +20541,8 @@
     "tags": [
       "historical"
     ],
-    "caption": "Tadeusz Rejtan lies across a doorway at the lower right, pulling his shirt open on his bare chest to bar the way out of a crowded, gilded chamber hung with red velvet. Adam Poniński, the Sejm's marshal in red court dress, points off to the right, while other nobles cover their faces or turn away. A gilded armchair lies overturned among scattered papers, a portrait of Catherine of Russia hangs on the back wall, spectators look down from a gallery at upper left, and a soldier stands in the open doors."
+    "caption": "At lower right a man in a black coat lies on the marble floor beneath red velvet curtains, pulling his shirt open on his bare chest. The rest of the gilded hall is crowded with nobles: a man in red and gold court dress points off to the right, others cover their faces or turn away, and a gilded armchair lies tipped over among scattered papers. Spectators lean out of a gallery at upper left, a large portrait of a woman hangs on the back wall, and a soldier stands in the open doorway.",
+    "collectionURL": "https://kolekcja.zamek-krolewski.pl/en/obiekt-693-reytan-fall-poland"
   },
   "wikidata-Q9387720": {
     "tags": [
@@ -21035,7 +21063,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Wooded islets sit on the still water of Lake George beneath hazy mountain slopes and a vast cloud-filled sky, with mossy rocks and reeds in the right foreground.",
+    "caption": "A calm lake runs back between hazy mountains, under a cloudy sky that fills the upper half of the canvas. Wooded islands rise from the water at left, a large peak stands right of centre, and rocks, grass and a fallen trunk edge the near shore.",
     "title": "Lake George",
     "artist": "John Frederick Kensett",
     "artistSort": "Kensett, John Frederick",
