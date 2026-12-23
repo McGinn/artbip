@@ -463,9 +463,10 @@
   },
   "cleveland-102578": {
     "tags": [
+      "flowers",
       "portrait"
     ],
-    "caption": "A deep blue, fur-lined gown pools across the floor as Dora Wheeler rests against a carved chair. Chase sets her against the embroidered silk tapestry she designed, with a porcelain vase and yellow flowers beside her."
+    "caption": "Dora Wheeler sits sideways in a dark wooden armchair, her cheek on one hand, looking straight out. Her blue satin gown has grey feathery trimming. Beside her, yellow daffodils fill a round blue pottery vessel on a dark stand. Behind hangs golden silk embroidered with flowers and animals."
   },
   "cleveland-110180": {
     "tags": [
@@ -2089,9 +2090,12 @@
   },
   "nga-46572": {
     "tags": [
-      "portrait"
+      "everyday-life",
+      "figure",
+      "interior"
     ],
-    "caption": "A girl in a voluminous ice-blue chemise arranges her long braid while looking toward a mirror just outside the frame. Pink patterned wallpaper and a washbasin turn the private moment into a carefully observed interior."
+    "caption": "A girl with a long brown braid sits on a wooden chair in a loose, pale blue-white chemise. She holds the braid near its end with one hand and reaches behind her head with the other, looking off to the right. Behind her are a washstand with a glass decanter and a basin, pink patterned wallpaper and the corner of a bamboo-framed mirror.",
+    "collectionURL": "https://www.nga.gov/artworks/46572-girl-arranging-her-hair"
   },
   "nga-46624": {
     "tags": [
@@ -2567,7 +2571,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A narrow red mountain track curves through dense green scrub above the Mediterranean near Monaco. Red, green, and blue strokes shimmer in high sunlight, while a lone walker's short shadow marks the hour."
+    "caption": "A reddish track climbs between green and yellow bushes to a crest, where a lone walker stands with a short dark shadow at their feet. To the left lies a pale blue sea. Beyond, a large blue mountain slopes down to the water, with pale buildings along its foot, under a light, streaky sky."
   },
   "rijks-200108932": {
     "tags": [
@@ -5055,12 +5059,14 @@
   "wikidata-Q1451508": {
     "tags": [
       "figure",
+      "landscape",
       "portrait"
     ],
-    "caption": "Suzanne Hoschedé stands in a pale dress beneath a green parasol, facing left as a blue veil streams from her hat. Broad blue and cream strokes fill the cloudy sky, while green and reddish touches describe the grassy rise beneath her.",
+    "caption": "Suzanne Hoschedé stands on a grassy rise against a cloudy sky, facing left in a long pale dress. She holds a green parasol behind her head, and a blue veil blows out ahead of her. A small patch of red marks her waist.",
     "dateDisplay": "1886",
     "year": 1886,
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE003932"
   },
   "wikidata-Q14577860": {
     "tags": [
@@ -6161,7 +6167,7 @@
       "interior",
       "nude"
     ],
-    "caption": "A naked man stands with his back to the viewer, drawing a white towel across his upper body. A large metal bathtub occupies the right side, while clothes lie on a chair at the left, boots stand below it, and a crumpled white garment rests on the floor near his feet.",
+    "caption": "A naked man stands with his back to the viewer, drawing a white towel across his upper body. A large metal bathtub occupies the right side, while clothes lie on a chair at the left, boots stand below it, and a crumpled white cloth rests on the floor near his feet.",
     "dateDisplay": "1884",
     "year": 1884,
     "collectionURL": "https://collections.mfa.org/objects/537982/man-at-his-bath"
@@ -6352,13 +6358,14 @@
   "wikidata-Q17429571": {
     "tags": [
       "everyday-life",
-      "interior",
-      "portrait"
+      "figure",
+      "interior"
     ],
-    "caption": "A red-haired woman leans forward over a work surface, turning her profile toward the window at the left. Her loose white blouse is rendered in strokes of pale blue, green and pink against the dark interior. A piece of white cloth lies beneath her outstretched arm.",
+    "caption": "A red-haired woman in profile leans forward with one straight arm propped on a table, facing a window at the left. Her fringe hides her eyes. Her loose white blouse, painted with strokes of pale blue, green and pink, stands out against the dark room. A crumpled white cloth lies on the table.",
     "dateDisplay": "1886–1887",
     "year": 1886,
-    "collectionURL": "https://www.christies.com/en/lot/lot-4595620"
+    "collectionURL": "https://www.christies.com/en/lot/lot-4595620",
+    "collection": "Private collection"
   },
   "wikidata-Q17491812": {
     "tags": [
@@ -6735,9 +6742,11 @@
   },
   "wikidata-Q18208719": {
     "tags": [
+      "figure",
+      "literary",
       "narrative"
     ],
-    "caption": "Iphigenia sleeps beneath a tree with her arms raised above her head, pale drapery spreading across the rocky ground. Cymon stands at the right in a red cloak, looking down at her, while other figures sleep nearby. Warm orange light illuminates the folds, and a bright disk touches the distant sea horizon.",
+    "caption": "Iphigenia sleeps under a large tree, her arms raised above her head and pale drapery spreading around her. Cymon stands at the right in a red cloak, looking down at her, with a black dog near him. Other figures sleep at both sides. In the distance the rim of the rising moon shows above the sea.",
     "dateDisplay": "1884",
     "year": 1884,
     "collectionURL": "https://www.artgallery.nsw.gov.au/collection/works/210.1976/",
@@ -7282,9 +7291,11 @@
   },
   "wikidata-Q18749374": {
     "tags": [
-      "historical"
+      "historical",
+      "literary",
+      "music"
     ],
-    "caption": "Sappho rests her clasped hands on a cushion as Alcaeus plays a kithara from a wooden chair opposite her. Four women listen from the tiers of pale marble seating behind her. Greek lettering marks the stone, and branching trees frame a strip of dark blue sea beyond the terrace.",
+    "caption": "Sappho rests her clasped hands on a cushion as Alcaeus plays a kithara from a wooden chair opposite her. A woman crowned with flowers stands beside her, and three more sit on the tier of pale marble seating above. Greek lettering marks the stone, and branching trees stand before a dark blue sea.",
     "title": "Sappho and Alcaeus",
     "dateDisplay": "1881",
     "year": 1881,
@@ -9609,10 +9620,10 @@
       "everyday-life",
       "religious"
     ],
-    "caption": "A religious procession advances along a broad dusty road beneath banners. At the right, men carry a tall gilded structure decorated with flowers and ribbons. Clergy and well-dressed participants occupy the centre; at left, a man with a staff reaches across the path of a younger participant using a crutch.",
+    "caption": "A vast crowd moves along a broad, dusty road beside a hillside of tree stumps, with banners in the distance. At the right, men in long, belted coats shoulder a tall gilded lantern hung with flowers and ribbons. A man in a gold robe walks at the centre. At left, a man holds out a stick in front of a youth leaning on a crutch.",
     "dateDisplay": "1881–1883",
     "year": 1881,
-    "collectionURL": "https://museum.tretyakov.ru/publications/istoriya-odnoy-kartiny-krestnyy-khod-v-kurskoy-gubernii-ili-repina/",
+    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/21725",
     "movement": "Realism"
   },
   "wikidata-Q2354080": {
@@ -13256,9 +13267,10 @@
   },
   "wikidata-Q3348220": {
     "tags": [
-      "historical"
+      "historical",
+      "interior"
     ],
-    "caption": "Dead gladiators are dragged into a dim chamber beneath the arena, their bodies catching the strongest light. Spectators cluster at the left while a woman crouches apart at the right; Luna gives the aftermath of public spectacle a weight and scale of its own.",
+    "caption": "A dead gladiator lies on his back on a blood-streaked stone floor, one arm pulled up by the rope a bare-chested man is hauling. Another man drags a second body behind him. Onlookers crowd together at the left. At the right a woman sits apart on the floor, her back to us.",
     "movement": null
   },
   "wikidata-Q3349704": {
@@ -17463,8 +17475,9 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A woman sits in a wicker chair with a folded fan in her hands, her dark dress edged with pale lace. Beyond her, the sea and cliffs dissolve into looser strokes; Renoir probably assembled this seaside setting in his studio from coastal studies.",
-    "movement": "Impressionism"
+    "caption": "A young woman in a dark dress and a lace-trimmed hat sits in a wicker chair, holding white needlework and a thin dark needle or hook. Behind her, loosely brushed rocks and grass give way to a beach, a blue and green sea, small sails and pale cliffs.",
+    "movement": "Impressionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/437430"
   },
   "wikidata-Q474024": {
     "tags": [
@@ -19034,9 +19047,10 @@
     "tags": [
       "literary"
     ],
-    "caption": "King Cophetua, in dark armour, sits on the steps below with his ornate red-and-gold crown held in his lap, gazing up at the beggar maid. She sits above him on a cushioned ledge in a plain grey dress, barefoot, with her hands resting at her sides and her eyes turned towards us. On a gallery above, two youths lean together over a scroll, and a red-shafted spear and a shield stand at the right.",
+    "caption": "A bearded king in dark armour sits on the steps, a jewel-studded crown in his hands, gazing up at a young woman. She sits above him on a draped, cushioned ledge in a plain grey dress, barefoot, looking out towards us. One hand rests on the stems of a small bunch of pink flowers, the other on the edge of the ledge. On a gallery above, two youths lean together over a scroll. A red-shafted lance and a dark shield stand at the right.",
     "collection": "Tate",
-    "movement": "Pre-Raphaelitism"
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/burne-jones-king-cophetua-and-the-beggar-maid-n01771"
   },
   "wikidata-Q641666": {
     "tags": [
@@ -19061,9 +19075,11 @@
     "tags": [
       "family",
       "group-portrait",
+      "interior",
       "portrait"
     ],
-    "caption": "The four Boit sisters occupy separate parts of their family’s Paris apartment, from the light foreground to the shadowed doorway. Large Japanese vases stand beside them, making the children’s different heights and distances unusually noticeable."
+    "caption": "The four Boit sisters in the entrance hall of their family’s Paris apartment. One sits on the carpet with a doll, one stands at the left with her hands behind her back, and two stand in a dark doorway. One of that pair leans against a Japanese vase taller than she is; a second tall vase is cut off by the right edge.",
+    "collectionURL": "https://collections.mfa.org/objects/31782"
   },
   "wikidata-Q6456889": {
     "tags": [
@@ -19675,10 +19691,13 @@
   },
   "wikidata-Q7401211": {
     "tags": [
+      "nsfw",
       "religious"
     ],
-    "caption": "The dead Saint Eulalia lies on her back on snowy paving, arms flung wide and long auburn hair spread round her head, with a red cloth over her lower body and her bare feet pointing away from us. Beside her at the right rises the base of a tall wooden cross bound with ropes, and grey and white pigeons gather on the snow around her as flakes fall. Behind, a helmeted soldier with a spear stands by the cross, a woman in white kneels, and a crowd of onlookers, children among them, watches from in front of a colonnade while a white dove flies above.",
-    "movement": "Pre-Raphaelitism"
+    "caption": "The dead Saint Eulalia lies on her back on snowy paving, her head towards us and her arms spread. Her long reddish-brown hair fans out over the snow, and a red cloth covers her lower body. At the right stands a tall wooden cross wound with ropes, with a helmeted soldier holding a spear just beyond it. Pigeons gather on the paving. Further back, a figure in white kneels and a crowd with children watches in front of a colonnade, as snow falls and a white bird flies above.",
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/waterhouse-saint-eulalia-n01542",
+    "dateDisplay": "exhibited 1885"
   },
   "wikidata-Q7401482": {
     "tags": [
@@ -19741,8 +19760,9 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Six nude men bathe from a rocky stone pier in still water edged by woods: one reclines at the left, one sits with an arm raised, one stands with his hands on his hips, and one dives head first at the right. In the water below, a red-haired man standing waist-deep reaches up towards the pier, a reddish-brown dog paddles nearby, and at the lower right Eakins himself swims towards the dog. Dark green trees fill the background, with a sunny meadow at the upper right.",
-    "movement": "Realism"
+    "caption": "Six naked men swim and rest around a rough stone pier at the edge of dark woods. On the pier one reclines, one sits with an arm raised and one stands with his back to us, hands on hips, while another dives off the end. In the water a red-haired man reaches up to the stones, a reddish-brown dog paddles, and at the lower right Eakins himself swims towards it. A sunny meadow lies beyond.",
+    "movement": "Realism",
+    "collectionURL": "https://www.cartermuseum.org/collection/swimming-1990191"
   },
   "wikidata-Q7727514": {
     "tags": [
@@ -19812,12 +19832,15 @@
   },
   "wikidata-Q7746028": {
     "tags": [
-      "literary"
+      "figure",
+      "literary",
+      "music"
     ],
-    "caption": "King Arthur lies asleep in dark armour on a bier under a gold canopy decorated with relief panels, dark curtains hanging behind him. His head rests in the lap of Morgan le Fay, seated in white at the left end, and at the other end a crowned woman in green rests her cheek on her hand. Women in robes of rose, green, red and white sit, kneel and stand around the bier and in the pavilion, which opens onto a flowering meadow.",
+    "caption": "A man in dark armour lies on a bier beneath a large gold canopy set with relief panels, his head in the lap of a woman in white. At his feet a crowned woman in green holds her face in both hands. Women with harps sit at either side, and two more, in green and red, sit on the grass with their backs to us. Other figures stand by the wooden towers of the pavilion, one holding a long horn. Flowers fill the foreground.",
     "dateDisplay": "1881–1898",
     "year": 1881,
-    "movement": "Pre-Raphaelitism"
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://emuseum.museoarteponce.org/objects/3644/the-sleep-of-king-arthur-in-avalon"
   },
   "wikidata-Q7747960": {
     "tags": [
@@ -19834,8 +19857,10 @@
     "tags": [
       "supernatural"
     ],
-    "caption": "A woman draws a glowing circle around herself and a smoking cauldron, holding a crescent-shaped blade in her other hand. Her pale dress stands out against the earth and rock, while dark birds wait beyond the line.",
-    "movement": "Pre-Raphaelitism"
+    "caption": "A barefoot woman in a long, patterned dress draws a circle on the ground with a wand, holding a small curved blade in her other hand. Beside her, a column of smoke rises from a cauldron over a fire. Black birds stand outside the line, with cliffs behind.",
+    "movement": "Pre-Raphaelitism",
+    "collection": "Tate",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/waterhouse-the-magic-circle-n01572"
   },
   "wikidata-Q7754055": {
     "tags": [
@@ -20215,11 +20240,14 @@
   },
   "wikidata-Q8874171": {
     "tags": [
-      "allegorical"
+      "allegorical",
+      "figure",
+      "music"
     ],
-    "caption": "Hope, a barefoot woman in a pale grey-green dress with a white blindfold over her eyes, sits hunched on top of a brownish globe. She bends her head down against a small wooden lyre held up in one hand, loose broken strings dangling from its crossbar, while her other hand rests close to her face. The background is a hazy blue.",
+    "caption": "A barefoot woman in a long, pale dress sits hunched on top of a large globe, a white blindfold tied around her head. She bends her head against a wooden lyre, gripping its frame with one raised hand and holding the other hand below her face. Loose strings dangle from the crossbar. Pale, cloud-like bands cross the lower part of the globe.",
     "collection": "Tate",
-    "movement": "Symbolism"
+    "movement": "Symbolism",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/watts-hope-n01640"
   },
   "wikidata-Q8888208": {
     "tags": [
@@ -22417,7 +22445,7 @@
       "cityscape",
       "everyday-life"
     ],
-    "caption": "A young woman in a black shawl and pale skirt walks down a narrow Venetian street as two men in dark coats and hats stand against the wall at right.",
+    "caption": "A woman in a fringed black shawl and long cream skirt walks along a Venetian street with her eyes lowered. At right two men in black coats and hats stand close together, one of them against the wall. Farther back, a man and a woman sit beside the buildings.",
     "title": "Street in Venice",
     "artist": "John Singer Sargent",
     "artistSort": "Sargent, John Singer",
