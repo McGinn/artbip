@@ -5415,7 +5415,7 @@
       "artist" : "William Michael Harnett",
       "artistDeathYear" : 1892,
       "artistSort" : "Harnett, William Michael",
-      "caption" : "A violin and bow, a sheet of music, a black flute and a rusted horseshoe hang on a weathered plank door with rusty iron hinges and a padlock.",
+      "caption" : "A violin hangs in front of a torn, stained sheet of music on a plank door with rusty iron hinges. A bow hangs to its left, and a horseshoe, a slotted iron strap and a black flute to its right. A small white card is fixed near the bottom. An open padlock hangs beside the door, and the wooden frame around it all is part of the painting.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/10997",
       "dateDisplay" : "1888",
@@ -6401,7 +6401,7 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "Cézanne's wife sits rigid in a red dress against a mismatched blue wall, her face built from flat, deliberate planes that hold the whole restless composition together.",
+      "caption" : "Madame Cézanne sits in a high-backed yellow chair, wearing a dark red dress with a broad collar. A pink flower and green leaves lie between her hands. Behind her are a mottled blue wall and part of a gold-framed mirror, with fire tools at the left and a heavy patterned curtain at the right.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/435876",
       "dateDisplay" : "1888–90",
@@ -6428,6 +6428,7 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "interior",
         "portrait"
       ],
       "title" : "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
@@ -7459,7 +7460,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Van Gogh flattens Madame Ginoux against searing chrome yellow, her pensive chin-in-hand pose and stack of yellow novels rendered in bold outline and jabbing brushstrokes.",
+      "caption" : "A dark-haired woman in blue-black sits at a green table, one hand raised to the side of her face. She looks away to the left. An open book lies on top of others in front of her, with a red-orange one beside them. The background is bright yellow, in thick, short strokes.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436529",
       "dateDisplay" : "1888–89",
@@ -7497,7 +7498,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Van Gogh whips the sky into rolling, rope-thick swirls behind a flame-like cypress, wheat field and cloud rendered with the same restless, coiling energy.",
+      "caption" : "A yellow wheat field runs beneath a sky of curling white, blue and green strokes. At the right a tall, dark cypress rises almost to the top edge, with a shorter one beside it. A grey-green olive bush stands at the left, and blue hills line the horizon.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436535",
       "dateDisplay" : "1889",
@@ -9491,7 +9492,7 @@
       "artist" : "Georges Seurat",
       "artistDeathYear" : 1891,
       "artistSort" : "Seurat, Georges",
-      "caption" : "Seurat's pointillist dots resolve, at a distance, into gaslit sideshow performers frozen mid-gesture — a deliberately airless, hieratic take on popular entertainment.",
+      "caption" : "Nine flaring gas lights run across the top of a night scene painted in small dots of colour. A trombonist in a tall pointed hat stands on a platform at the centre, with musicians behind a rail to the left. On the right, a figure in a ruffled collar faces a tall man with a moustache. The dark heads of onlookers line the bottom edge.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437654",
       "dateDisplay" : "1887–88",
@@ -9520,7 +9521,9 @@
         "sitelinks" : 10
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "music",
+        "night"
       ],
       "title" : "Circus Sideshow (Parade de cirque)",
       "wikidata" : "Q3823444",
@@ -10282,7 +10285,7 @@
       "artist" : "Auguste Renoir",
       "artistDeathYear" : 1919,
       "artistSort" : "Renoir, Auguste",
-      "caption" : "The daughters of Catulle Mendès gather around a piano: one sits at the keyboard, another holds a violin and bow, and the third leans beside them. Blue and violet strokes enliven their pale dresses, linking the figures to the curtains behind.",
+      "caption" : "Three girls with long reddish-blonde hair gather at a piano. The one on the left stands holding a violin and bow. The one in the middle sits in a blue-spotted dress with a hand on the keys. The smallest stands at the right in profile, hands clasped. A dark vase of red and yellow flowers sits on top of the piano.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/438014",
       "dateDisplay" : "1888",
@@ -10313,6 +10316,8 @@
       "tags" : [
         "family",
         "group-portrait",
+        "interior",
+        "music",
         "portrait"
       ],
       "title" : "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
@@ -11740,7 +11745,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Van Gogh sets himself against a churning field of blue brushstrokes, the same restless rhythm animating both his coat and the space around him.",
+      "caption" : "Van Gogh, with orange hair and beard and a pale, greenish face, gives us a sidelong look. He wears a blue smock and holds a palette and brushes at the lower left. Long blue brushstrokes fill the background.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/106382",
       "dateDisplay" : "1889",
@@ -12252,7 +12257,7 @@
       "artist" : "Albert Bierstadt",
       "artistDeathYear" : 1902,
       "artistSort" : "Bierstadt, Albert",
-      "caption" : "A rider on a rearing white horse aims a lance at a charging buffalo amid bleached skulls and fallen bison, with herds by a river and dusty mountains stretching behind.",
+      "caption" : "A rider on a rearing white horse raises a feathered spear over a charging buffalo. Fallen buffalo lie in the foreground near pale skulls and bones, and more riders come in at the right. Behind them, herds spread along a winding river, with mountains in the distance.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/124525",
       "dateDisplay" : "1888-1889",
@@ -13708,7 +13713,7 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Gauguin paints himself haloed against blood-red and mustard grounds, apples dangling like forbidden fruit beside a coiled green serpent — a self-mythologizing icon.",
+      "caption" : "A man's head with long dark hair and a brown moustache, set against flat red above and orange-yellow below. A thin yellow halo hovers over him, and two apples hang beside his forehead. At lower right a pink hand holds a small dark snake, bent like a hook, between its fingers. Blue-green stems with yellow ends arch across the front.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/46625",
       "dateDisplay" : "1889",
@@ -13747,7 +13752,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "A young Arlésienne in a striped jacket sits against flat turquoise, van Gogh's directional brushstrokes turning fabric and skin alike into vibrating fields of color.",
+      "caption" : "A girl with dark, parted hair and red ribbons sits in a chair of dark bent wood, her face turned towards us. She wears a red and blue striped jacket with gold buttons and a blue skirt covered in orange dots. A sprig of pale oleander rests against one hand. The background is pale green.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/46626",
       "dateDisplay" : "1888",
@@ -14455,7 +14460,7 @@
       "artist" : "Paul Cezanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cezanne, Paul",
-      "caption" : "Cézanne’s son Paul poses as Harlequin, holding a white wooden sword across his red-and-black costume. The diamond pattern gives the slender figure a strong rhythm against a mottled blue wall, with a draped curtain overhead.",
+      "caption" : "A slim figure in a red-and-black diamond costume stands with legs crossed, a white wooden sword tucked under one arm. He wears a pale blue, crescent-shaped cap and a dark, ragged collar. Behind him are a mottled blue-grey wall and a yellow and blue-green curtain that hangs across the top left and centre.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/66405",
       "dateDisplay" : "1888-1890",
@@ -14483,7 +14488,8 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "everyday-life"
+        "figure",
+        "theatre"
       ],
       "title" : "Harlequin",
       "wikidata" : "Q9159850",
@@ -25964,10 +25970,10 @@
       "artist" : "Henri de Toulouse-Lautrec",
       "artistDeathYear" : 1901,
       "artistSort" : "Toulouse-Lautrec, Henri de",
-      "caption" : "Suzanne Valadon sits at a round café table with her chin on her hand beside a green bottle and a glass of red drink, all drawn in quick, hatched strokes.",
+      "caption" : "A woman in a loose, pale blouse leans on a round café table with her chin on her hand. She is seen in profile, staring to the right. In front of her stand a green bottle, about half full, and a glass with a little red drink in it. Behind her is an empty table.",
       "collection" : "Harvard Art Museums",
       "collectionURL" : "https://harvardartmuseums.org/collections/object/229060",
-      "dateDisplay" : "1889",
+      "dateDisplay" : "1887–1889",
       "id" : "wikidata-Q12899487",
       "image" : {
         "format" : "jpeg",
@@ -25991,11 +25997,13 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "portrait"
+        "everyday-life",
+        "figure",
+        "interior"
       ],
       "title" : "The Hangover (Suzanne Valadon)",
       "wikidata" : "Q12899487",
-      "year" : 1889
+      "year" : 1887
     },
     {
       "artist" : "François-Hubert Drouais",
@@ -27228,8 +27236,8 @@
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
       "caption" : "Twisted oak trees rise from stony ground beneath a sky of broad blue-green and yellow strokes. The abbey appears at far left beyond the scrub, while the distant fields glow through a gap in the trees.",
-      "collection" : "Van Gogh Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q14866847",
+      "collection" : "Private collection",
+      "collectionURL" : "https://www.burlington.org.uk/media/_file/generic/a-new-painting-by-van-gogh-september-2013.pdf",
       "dateDisplay" : "1888",
       "id" : "wikidata-Q14866847",
       "image" : {
@@ -35031,7 +35039,7 @@
       "artistSort" : "Munch, Edvard",
       "caption" : "Inger Munch sits in profile on rounded shoreline rocks, wearing a long white dress with a dark belt. Her hands rest on a straw hat against her knees. Blue-grey water fills the background, where a small boat and slender poles interrupt the broad horizontal strokes; green, pink and ochre mark the foreground stones.",
       "collection" : "Art Museums of Bergen",
-      "collectionURL" : "https://www.munch.no/en/object/PE.M.00329",
+      "collectionURL" : "https://digitaltmuseum.no/0210413402453/sommernatt-inger-pa-stranden-olje-pa-lerret",
       "dateDisplay" : "1889",
       "id" : "wikidata-Q18748731",
       "image" : {
@@ -35646,7 +35654,7 @@
       "artistSort" : "Gogh, Vincent van",
       "caption" : "Van Gogh wears a blue cap edged with black fur and a green coat marked by long vertical strokes. A white bandage covers one ear and passes beneath his chin. Behind him, a pale canvas stands on an easel at left, a Japanese print shows figures beneath a mountain, and blue panels border the yellow-green wall at right.",
       "collection" : "Courtauld Gallery",
-      "collectionURL" : "https://courtauld.ac.uk/highlights/self-portrait-with-bandaged-ear/",
+      "collectionURL" : "https://gallerycollections.courtauld.ac.uk/object-p-1948-sc-175",
       "dateDisplay" : "1889",
       "id" : "wikidata-Q19363211",
       "image" : {
@@ -36023,10 +36031,10 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "A pale house with red-orange roofs and a pointed turret stands behind dense riverside trees. Tall, narrow trees rise beside it into a light blue sky. Across the lower half, dark green water reflects the foliage and pale walls in broad vertical patches, interrupted by short horizontal strokes near the bank.",
+      "caption" : "A pale house with a dark pointed turret, red-edged roof and reddish balcony stands among dense trees on a riverbank. Tall, narrow trees rise around it against a pale, clouded sky. Dark water fills the foreground, reflecting the foliage, the sky and part of the house.",
       "collection" : "Hermitage Museum",
-      "collectionURL" : "https://media.artgallery.nsw.gov.au/downloads/files/PCOL_Masters_of_modern_art_from_the_Hermitage_2018_07_18.pdf",
-      "dateDisplay" : "1888",
+      "collectionURL" : "https://www.hermitagemuseum.org/wps/portal/hermitage/digital-collection/01.+Paintings/28719",
+      "dateDisplay" : "c. 1888",
       "id" : "wikidata-Q19682454",
       "image" : {
         "format" : "jpeg",
@@ -37074,7 +37082,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Van Gogh faces the viewer beneath a broad yellow straw hat, wearing a blue-gray coat over a white collar. Short strokes of yellow, orange, green and blue describe his face and beard. Curving marks follow the hat brim and coat, while pale blue and pink strokes spread across the background.",
+      "caption" : "Van Gogh looks out from beneath a broad yellow straw hat, his head turned partly to the left. He wears a blue-grey coat over a white collar. Short strokes of yellow, orange, red and green describe his face and beard. Curving marks follow the hat brim and coat, while pale blue and pink strokes spread across the background.",
       "collection" : "Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436532",
       "dateDisplay" : "1887",
@@ -40278,9 +40286,9 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Yellow buildings with green shutters stand beneath a deep blue sky, their reddish roofs rising above the street corner. Small figures walk past the doors and along the road at the right. Mounds of earth and a trench cross the foreground, while a distant train sends pale curls of smoke above a bridge.",
+      "caption" : "Yellow buildings with orange-red roofs stand at a street corner beneath a deep blue sky. The one on the corner has green shutters and a green door. Small figures walk along the pavement and the road, while others sit at a table outside. Heaps of sand lie across the foreground, and at the right a train trailing pale smoke crosses a bridge.",
       "collection" : "Van Gogh Museum",
-      "collectionURL" : "https://artsandculture.google.com/asset/the-yellow-house-the-street-vincent-van-gogh/4gEx_EL470OSUw?hl=en-GB",
+      "collectionURL" : "https://www.vangoghmuseum.nl/en/collection/s0032V1962",
       "dateDisplay" : "September 1888",
       "id" : "wikidata-Q2200610",
       "image" : {
@@ -41221,9 +41229,9 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "A boy in a red waistcoat leans his head against one hand, resting his elbow on a green-covered table. His other arm stretches down across his lap. Broad patches of white, blue and gray shape his shirt, while a dark curtain frames the seated figure.",
+      "caption" : "A boy in a red waistcoat props his head on one arm, his elbow on a green-covered table where a sheet of white paper lies. His other arm, in a loose white sleeve, reaches down and across his lap. A dark curtain hangs at the left, and the wall behind is blue-grey.",
       "collection" : "Foundation E.G. Bührle Collection",
-      "collectionURL" : "https://www.buehrle.ch/sammlung/artwork/detail/der-knabe-mit-der-roten-weste/",
+      "collectionURL" : "https://buehrle.ch/en/artworks/the-boy-in-the-red-waistcoat/",
       "dateDisplay" : "1888–1890",
       "id" : "wikidata-Q2270805",
       "image" : {
@@ -68343,9 +68351,9 @@
       "artist" : "Vasily Surikov",
       "artistDeathYear" : 1916,
       "artistSort" : "Surikov, Vasily",
-      "caption" : "Morozova holds two fingers aloft as her sledge passes through a snowbound crowd. A seated man at the lower right echoes the gesture; the surrounding faces range from laughter to anxious attention, giving her raised hand a different answer at every turn.",
+      "caption" : "A woman in black sits in chains on a straw-covered sledge, one arm raised with two fingers extended. A crowd lines the snowy street. Some people laugh, one young woman bows her head and another crosses her hands on her chest. At the lower right a barefoot man in rags sits in the snow and holds up two fingers too.",
       "collection" : "Tretyakov Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q4095553",
+      "collectionURL" : "https://my.tretyakov.ru/app/masterpiece/8452",
       "dateDisplay" : "1887",
       "id" : "wikidata-Q4095553",
       "image" : {
@@ -68370,9 +68378,7 @@
         "sitelinks" : 11
       },
       "tags" : [
-        "group-portrait",
         "historical",
-        "portrait",
         "religious"
       ],
       "title" : "Boyarina Morozova",
@@ -78796,10 +78802,10 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "A tall pine trunk rises at the left edge, and its long branches stretch across the top of the picture, curving with the outline of Mont Sainte-Victoire beyond. The mountain, in pale pinks and blues, stands above a broad valley of green and yellow fields with scattered houses, and a railway viaduct crosses the valley at right.",
+      "caption" : "A tall pine trunk rises near the left edge, and long branches stretch across the top of the picture. Beyond them, a broad mountain in pale pinks and blues stands over a valley of green and yellow fields. Houses are scattered among the fields, and a viaduct with a row of small arches crosses the distance at right.",
       "collection" : "Courtauld Institute of Art",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q6903108",
-      "dateDisplay" : "1887",
+      "collectionURL" : "https://gallerycollections.courtauld.ac.uk/object-p-1934-sc-55",
+      "dateDisplay" : "c. 1887",
       "id" : "wikidata-Q6903108",
       "image" : {
         "format" : "jpeg",
@@ -79489,7 +79495,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Van Gogh's mother is shown head and shoulders against a flat bright green background. She wears a high-collared dark dress with a thin white edge at the neck, and a dark headdress of large ribbon loops tinged with green. Her face, pale with green and pink strokes, is turned slightly to the right, and she looks out with a faint smile.",
+      "caption" : "Van Gogh's mother is shown head and shoulders against a plain green background. She wears a high-collared dress with a thin pale edge at the neck, and a headdress of large ribbon loops. Her head is turned slightly to the right, and she has a faint smile.",
       "collection" : "Norton Simon Museum",
       "collectionURL" : "https://www.wikidata.org/wiki/Q7232350",
       "dateDisplay" : "1888",
@@ -84654,9 +84660,9 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "A pair of worn, dark leather work boots stands side by side on a bare greyish-brown floor, their laces undone and one long lace trailing loose at the right. The top of the left boot has flopped over, and the toes are creased and scuffed. The name Vincent is signed in red at upper left.",
+      "caption" : "A pair of worn, dark leather boots stands side by side on bare, pale brownish ground, toes towards us. The top of the left boot has flopped over, while the right one stands open. The laces hang loose, and one trails down to a loop at lower right. The name Vincent is signed in red at upper left.",
       "collection" : "Van Gogh Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q956738",
+      "collectionURL" : "https://www.vangoghmuseum.nl/en/collection/s0011V1962",
       "dateDisplay" : "1886",
       "id" : "wikidata-Q956738",
       "image" : {
