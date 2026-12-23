@@ -13564,7 +13564,7 @@
       "artist" : "Mary Cassatt",
       "artistDeathYear" : 1926,
       "artistSort" : "Cassatt, Mary",
-      "caption" : "A boatman’s dark back fills the foreground opposite a woman holding a baby. The curved yellow-green hull, pale sail and high strip of distant shore turn the boat into an arrangement of bold, interlocking shapes.",
+      "caption" : "A boatman in dark blue, his back to us, rows a woman and a baby across blue water. The baby, in pink, leans back in her arms. The boat is yellow-green and white, with a pale green sail at the left. A strip of wooded shore runs along the top.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/46569",
       "dateDisplay" : "1893/1894",
@@ -13592,7 +13592,10 @@
         "sitelinks" : 9
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "family",
+        "figure",
+        "seascape"
       ],
       "title" : "The Boating Party",
       "wikidata" : "Q15876324",
@@ -14152,7 +14155,7 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "A nude woman stands amid jewel-toned green, pink, and purple while a masked kneeling figure watches from beneath a tree. A red-and-green serpent at upper right sharpens Gauguin's elusive image of temptation and evil.",
+      "caption" : "A nude woman with long black hair stands on pink ground, one hand at her chin and the other holding a white cloth over her groin. Behind her, a wide-eyed figure in blue kneels near a dark tree. At upper right floats a strange face, half red and half green.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/53130",
       "dateDisplay" : "1892",
@@ -14180,7 +14183,10 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "figure"
+        "figure",
+        "nsfw",
+        "nude",
+        "supernatural"
       ],
       "title" : "Parau na te Varua ino (Words of the Devil)",
       "wikidata" : "Q20190327",
@@ -29746,9 +29752,9 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Two bare-breasted women rest on pink ground beside patches of blue water and dark rocks. The foreground woman sits with a flower garland in her hair and one knee raised, while the other reclines behind her. Red patterned cloth and green foliage contrast with their ochre-brown skin.",
+      "caption" : "Two nude women rest on pink ground beside water. One sits in front, her face in profile under a crown of white flowers, leaning on one straight arm with the other around her raised knee. The second lies on her back behind her, head towards us and one arm bent across her body. Blue, orange and black patches cover the water at upper left, and a red cloth with a grey pattern lies in the foreground.",
       "collection" : "Pushkin Museum of Fine Arts",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1627187",
+      "collectionURL" : "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3269/index.php?lang=en",
       "dateDisplay" : "1892",
       "id" : "wikidata-Q1627187",
       "image" : {
@@ -30559,7 +30565,7 @@
       "artist" : "Edvard Munch",
       "artistDeathYear" : 1944,
       "artistSort" : "Munch, Edvard",
-      "caption" : "A red-haired woman bends over a man whose head rests against her chest, wrapping a bare arm around his shoulders. Her hair falls across both figures, while their dark clothing merges with the blue-black background.",
+      "caption" : "A woman with long red hair bends over a man and lowers her face to his neck. Her bare arms close around him, and strands of her hair fall across his head. His face is a pale profile, and his body fades into a dark blue background.",
       "collection" : "Munch Museum",
       "collectionURL" : "https://www.munch.no/en/object/MM.M.00292",
       "dateDisplay" : "1893",
@@ -32425,7 +32431,7 @@
       "artist" : "Peder Severin Krøyer",
       "artistDeathYear" : 1909,
       "artistSort" : "Krøyer, Peder Severin",
-      "caption" : "Marie Krøyer reads in a deckchair beneath a spreading bush of white roses. An empty chair stands beside her, and a dog lies curled on the ground. Sunlit blossoms and patches of bright grass contrast with the deep shade around the seated figure.",
+      "caption" : "Marie Krøyer reads a newspaper in a deckchair, in the deep shade of trees at the left. An empty deckchair stands beside her, and a brown dog lies curled up nearby. In the foreground, a large bush of white roses fills most of the picture and nearly hides a house with a red tiled roof.",
       "collection" : "Skagens Museum",
       "collectionURL" : "https://artsandculture.google.com/asset/roses/HAFVjU5mlG_tPA",
       "dateDisplay" : "1893",
@@ -32452,7 +32458,9 @@
         "sitelinks" : 9
       },
       "tags" : [
+        "animals",
         "everyday-life",
+        "flowers",
         "landscape",
         "portrait"
       ],
@@ -32705,7 +32713,7 @@
       "artist" : "Peder Severin Krøyer",
       "artistDeathYear" : 1909,
       "artistSort" : "Krøyer, Peder Severin",
-      "caption" : "Anna Ancher and Marie Krøyer walk together beside the water in pale dresses, seen from behind. Footprints cross the broad beach, and the curved shoreline leads toward distant dunes. Blue evening light brings sea and sky close in color, with yellow highlights on the sand and clothing.",
+      "caption" : "Anna Ancher and Marie Krøyer walk together beside the water in pale dresses, seen from behind. Footprints cross the broad beach, and the curved shoreline leads towards distant dunes. Blue evening light brings sea and sky close in colour, with yellow highlights on the sand and clothing.",
       "collection" : "Skagens Museum",
       "collectionURL" : "https://skagensmuseum.dk/kunstnere/p-s-kroeyer/",
       "dateDisplay" : "1893",
@@ -32735,7 +32743,6 @@
       "tags" : [
         "everyday-life",
         "group-portrait",
-        "night",
         "portrait",
         "seascape"
       ],
@@ -33133,9 +33140,9 @@
       "artist" : "Edvard Munch",
       "artistDeathYear" : 1944,
       "artistSort" : "Munch, Edvard",
-      "caption" : "Small stars punctuate a blue-green sky above the coast at Åsgårdstrand. The shoreline curves toward a dark mass of trees at the right, with a pale fence crossing the foreground diagonally. Thin streaks of light reflect in the water, while broad, uneven strokes blur the boundaries between sea, sky and land.",
+      "caption" : "Small stars dot a blue-green night sky above still water, and two of the lights cast long pale streaks on the surface. The dark shore curves round to a great domed mass of trees at the right. Below it a pale fence slants across the foreground, with a rounded blue-green shape on it.",
       "collection" : "J. Paul Getty Museum",
-      "collectionURL" : "https://artsandculture.google.com/asset/starry-night/3QFU0Vl38eLOcA",
+      "collectionURL" : "https://www.getty.edu/art/collection/object/103RGH",
       "dateDisplay" : "1893",
       "id" : "wikidata-Q18209775",
       "image" : {
@@ -33160,6 +33167,7 @@
         "sitelinks" : 11
       },
       "tags" : [
+        "landscape",
         "night",
         "seascape"
       ],
@@ -68598,9 +68606,9 @@
       "artist" : "Isaac Levitan",
       "artistDeathYear" : 1900,
       "artistSort" : "Levitan, Isaac",
-      "caption" : "A pale dirt road runs towards the horizon beneath a broad grey sky. A solitary figure stands near the roadside shrine, small against the open land; the converging tracks make the distance feel both inviting and immense.",
+      "caption" : "A pale, stony road runs almost straight to the horizon under a wide grey sky banked with cloud. Narrower paths bend and cross beside it. One small dark figure stands at the roadside, to the left of a roofed wooden post, with a line of trees beyond. Far off on the left is a tiny white building.",
       "collection" : "Tretyakov Gallery",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q4113083",
+      "collectionURL" : "https://my.tretyakov.ru/app/masterpiece/20655",
       "dateDisplay" : "1892",
       "id" : "wikidata-Q4113083",
       "image" : {
@@ -78095,9 +78103,9 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "In a Tahitian landscape, a bare-chested man in dark blue shorts stands at right with both hands raised together above his shoulder, near white smoke rising from a small fire on red ground. Two peafowl, one deep blue with a long green tail, walk across the foreground. Behind them two figures stand near a hut with a sloping roof, and a slender palm leans across hills of orange, yellow and pink.",
+      "caption" : "In a Tahitian landscape, a bare-chested man in dark blue shorts stands at right, swinging a small axe up beside his head. White smoke rises from a fire on the red ground near him. Two peafowl, one deep blue with a long green tail, walk across the foreground. Behind them two figures stand near a hut with a sloping roof, and a slender palm leans across hills of orange, yellow and pink.",
       "collection" : "Pushkin Museum of Fine Arts",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q67158983",
+      "collectionURL" : "https://collection.pushkinmuseum.art/entity/OBJECT/78108",
       "dateDisplay" : "1892",
       "id" : "wikidata-Q67158983",
       "image" : {
@@ -78122,6 +78130,8 @@
         "sitelinks" : 5
       },
       "tags" : [
+        "animals",
+        "figure",
         "landscape"
       ],
       "title" : "Matamoe (Death), Landscape with Peacocks",
@@ -82536,9 +82546,9 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Five Tahitian women in long dresses of dark green, sage green, lilac-grey, orange-red and yellow sit in a row on a green bench, several with one hand raised, their faces shown full-face or in profile. At the right edge a sixth woman in a white top and red patterned cloth stands in profile. Behind them, among blue tree trunks, two men carry fish slung from a pole, with the sea beyond.",
+      "caption" : "Five Tahitian women in long dresses of dark green, sage green, lilac-grey, orange-red and yellow sit in a row on a green bench, each with one hand raised. One faces us; the others are in profile. At the right edge a sixth woman stands in profile, in a pale blue-grey top and a red and yellow patterned cloth. Behind them, among trees with blue and purple trunks, two men carry fish slung from a pole, with the sea beyond.",
       "collection" : "Kunstmuseum Basel",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q9081326",
+      "collectionURL" : "https://sammlung.kunstmuseumbasel.ch/en/collection/item/1162/",
       "dateDisplay" : "1892",
       "id" : "wikidata-Q9081326",
       "image" : {

@@ -2103,9 +2103,12 @@
   },
   "nga-46569": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "family",
+      "figure",
+      "seascape"
     ],
-    "caption": "A boatman’s dark back fills the foreground opposite a woman holding a baby. The curved yellow-green hull, pale sail and high strip of distant shore turn the boat into an arrangement of bold, interlocking shapes."
+    "caption": "A boatman in dark blue, his back to us, rows a woman and a baby across blue water. The baby, in pink, leans back in her arms. The boat is yellow-green and white, with a pale green sail at the left. A strip of wooded shore runs along the top."
   },
   "nga-46572": {
     "tags": [
@@ -2204,9 +2207,12 @@
   },
   "nga-53130": {
     "tags": [
-      "figure"
+      "figure",
+      "nsfw",
+      "nude",
+      "supernatural"
     ],
-    "caption": "A nude woman stands amid jewel-toned green, pink, and purple while a masked kneeling figure watches from beneath a tree. A red-and-green serpent at upper right sharpens Gauguin's elusive image of temptation and evil."
+    "caption": "A nude woman with long black hair stands on pink ground, one hand at her chin and the other holding a white cloth over her groin. Behind her, a wide-eyed figure in blue kneels near a dark tree. At upper right floats a strange face, half red and half green."
   },
   "nga-54386": {
     "tags": [
@@ -5841,9 +5847,10 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Two bare-breasted women rest on pink ground beside patches of blue water and dark rocks. The foreground woman sits with a flower garland in her hair and one knee raised, while the other reclines behind her. Red patterned cloth and green foliage contrast with their ochre-brown skin.",
+    "caption": "Two nude women rest on pink ground beside water. One sits in front, her face in profile under a crown of white flowers, leaning on one straight arm with the other around her raised knee. The second lies on her back behind her, head towards us and one arm bent across her body. Blue, orange and black patches cover the water at upper left, and a red cloth with a grey pattern lies in the foreground.",
     "dateDisplay": "1892",
-    "year": 1892
+    "year": 1892,
+    "collectionURL": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3269/index.php?lang=en"
   },
   "wikidata-Q1629015": {
     "tags": [
@@ -6073,7 +6080,7 @@
     "tags": [
       "figure"
     ],
-    "caption": "A red-haired woman bends over a man whose head rests against her chest, wrapping a bare arm around his shoulders. Her hair falls across both figures, while their dark clothing merges with the blue-black background.",
+    "caption": "A woman with long red hair bends over a man and lowers her face to his neck. Her bare arms close around him, and strands of her hair fall across his head. His face is a pale profile, and his body fades into a dark blue background.",
     "dateDisplay": "1893",
     "year": 1893,
     "collectionURL": "https://www.munch.no/en/object/MM.M.00292",
@@ -6593,11 +6600,13 @@
   },
   "wikidata-Q17826909": {
     "tags": [
+      "animals",
       "everyday-life",
+      "flowers",
       "landscape",
       "portrait"
     ],
-    "caption": "Marie Krøyer reads in a deckchair beneath a spreading bush of white roses. An empty chair stands beside her, and a dog lies curled on the ground. Sunlit blossoms and patches of bright grass contrast with the deep shade around the seated figure.",
+    "caption": "Marie Krøyer reads a newspaper in a deckchair, in the deep shade of trees at the left. An empty deckchair stands beside her, and a brown dog lies curled up nearby. In the foreground, a large bush of white roses fills most of the picture and nearly hides a house with a red tiled roof.",
     "dateDisplay": "1893",
     "year": 1893,
     "collectionURL": "https://artsandculture.google.com/asset/roses/HAFVjU5mlG_tPA"
@@ -6680,11 +6689,10 @@
     "tags": [
       "everyday-life",
       "group-portrait",
-      "night",
       "portrait",
       "seascape"
     ],
-    "caption": "Anna Ancher and Marie Krøyer walk together beside the water in pale dresses, seen from behind. Footprints cross the broad beach, and the curved shoreline leads toward distant dunes. Blue evening light brings sea and sky close in color, with yellow highlights on the sand and clothing.",
+    "caption": "Anna Ancher and Marie Krøyer walk together beside the water in pale dresses, seen from behind. Footprints cross the broad beach, and the curved shoreline leads towards distant dunes. Blue evening light brings sea and sky close in colour, with yellow highlights on the sand and clothing.",
     "dateDisplay": "1893",
     "year": 1893,
     "collectionURL": "https://skagensmuseum.dk/kunstnere/p-s-kroeyer/",
@@ -6794,13 +6802,14 @@
   },
   "wikidata-Q18209775": {
     "tags": [
+      "landscape",
       "night",
       "seascape"
     ],
-    "caption": "Small stars punctuate a blue-green sky above the coast at Åsgårdstrand. The shoreline curves toward a dark mass of trees at the right, with a pale fence crossing the foreground diagonally. Thin streaks of light reflect in the water, while broad, uneven strokes blur the boundaries between sea, sky and land.",
+    "caption": "Small stars dot a blue-green night sky above still water, and two of the lights cast long pale streaks on the surface. The dark shore curves round to a great domed mass of trees at the right. Below it a pale fence slants across the foreground, with a rounded blue-green shape on it.",
     "dateDisplay": "1893",
     "year": 1893,
-    "collectionURL": "https://artsandculture.google.com/asset/starry-night/3QFU0Vl38eLOcA"
+    "collectionURL": "https://www.getty.edu/art/collection/object/103RGH"
   },
   "wikidata-Q18210290": {
     "tags": [
@@ -16964,7 +16973,8 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A pale dirt road runs towards the horizon beneath a broad grey sky. A solitary figure stands near the roadside shrine, small against the open land; the converging tracks make the distance feel both inviting and immense."
+    "caption": "A pale, stony road runs almost straight to the horizon under a wide grey sky banked with cloud. Narrower paths bend and cross beside it. One small dark figure stands at the roadside, to the left of a roofed wooden post, with a line of trees beyond. Far off on the left is a tiny white building.",
+    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/20655"
   },
   "wikidata-Q4127698": {
     "tags": [
@@ -19342,9 +19352,12 @@
   },
   "wikidata-Q67158983": {
     "tags": [
+      "animals",
+      "figure",
       "landscape"
     ],
-    "caption": "In a Tahitian landscape, a bare-chested man in dark blue shorts stands at right with both hands raised together above his shoulder, near white smoke rising from a small fire on red ground. Two peafowl, one deep blue with a long green tail, walk across the foreground. Behind them two figures stand near a hut with a sloping roof, and a slender palm leans across hills of orange, yellow and pink."
+    "caption": "In a Tahitian landscape, a bare-chested man in dark blue shorts stands at right, swinging a small axe up beside his head. White smoke rises from a fire on the red ground near him. Two peafowl, one deep blue with a long green tail, walk across the foreground. Behind them two figures stand near a hut with a sloping roof, and a slender palm leans across hills of orange, yellow and pink.",
+    "collectionURL": "https://collection.pushkinmuseum.art/entity/OBJECT/78108"
   },
   "wikidata-Q6728393": {
     "tags": [
@@ -20393,8 +20406,9 @@
     "tags": [
       "everyday-life"
     ],
-    "caption": "Five Tahitian women in long dresses of dark green, sage green, lilac-grey, orange-red and yellow sit in a row on a green bench, several with one hand raised, their faces shown full-face or in profile. At the right edge a sixth woman in a white top and red patterned cloth stands in profile. Behind them, among blue tree trunks, two men carry fish slung from a pole, with the sea beyond.",
-    "movement": "Post-Impressionism"
+    "caption": "Five Tahitian women in long dresses of dark green, sage green, lilac-grey, orange-red and yellow sit in a row on a green bench, each with one hand raised. One faces us; the others are in profile. At the right edge a sixth woman stands in profile, in a pale blue-grey top and a red and yellow patterned cloth. Behind them, among trees with blue and purple trunks, two men carry fish slung from a pole, with the sea beyond.",
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://sammlung.kunstmuseumbasel.ch/en/collection/item/1162/"
   },
   "wikidata-Q9140602": {
     "tags": [
