@@ -869,9 +869,11 @@
   },
   "met-435868": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "figure",
+      "interior"
     ],
-    "caption": "Three men concentrate on their cards while a fourth stands behind them, smoking a pipe. Cézanne built this compact gathering from studies of local farmhands, giving each hat, coat and bent arm a carefully balanced place around the table."
+    "caption": "Three men in hats sit around a small pale table, their eyes lowered to a card game. A fourth man stands behind them with his arms folded, a pipe in his mouth and a red scarf at his neck. Four more pipes hang on the blue-grey wall, and a heavy golden-brown curtain falls at the right."
   },
   "met-435876": {
     "tags": [
@@ -2273,7 +2275,8 @@
     "tags": [
       "flowers",
       "still-life"
-    ]
+    ],
+    "caption": "White roses and dark green leaves spill from a tan jug with a small looped handle. More roses lie on the green surface at the lower left and against the foot of the jug. Pale, slanting brushstrokes streak the mint-green wall behind."
   },
   "nga-79": {
     "tags": [
@@ -5987,7 +5990,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A broad blue sky streaked with dark marks fills the upper half of the canvas, with pale clouds clustered at the left. Below, yellow and green wheatfields stretch toward a low horizon, their curved bands and short strokes punctuated by small red and white marks.",
+    "caption": "Open fields spread below a wide, dark sky that takes up more than half of the canvas. A large pale cloud curls at the upper left, and smaller ones line the horizon beneath it. The land is laid out in bands and patches, with a scatter of short, light and dark dabs across the foreground. No people or buildings are in sight.",
     "dateDisplay": "July 1890",
     "year": 1890,
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0106V1962"
@@ -6435,10 +6438,10 @@
       "interior",
       "nude"
     ],
-    "caption": "Seen from behind, a naked woman sits beside a bath with a towel gathered around her head and draped over the chair. One arm bends toward her hair while the other stretches to the right. Layered pastel strokes in pink, yellow, blue and gray describe her back, the cloth and the surrounding room.",
+    "caption": "Seen from behind, a naked woman leans forward beside a grey bath. One bent arm is raised around the white towel at her head and neck, and the other reaches back to a yellow chair draped with a second towel. Her hair is red, and a yellow slipper covers the toes of one foot.",
     "dateDisplay": "c. 1890–1895",
     "year": 1890,
-    "collectionURL": "https://www.nationalgallery.org.uk/paintings/hilaire-germain-edgar-degas-after-the-bath-woman-drying-herself"
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/edgar-degas-after-the-bath-woman-drying-herself"
   },
   "wikidata-Q1751164": {
     "tags": [
@@ -7480,7 +7483,7 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Van Gogh holds a pipe between his lips, its yellow smoke curling across a background divided into orange and red. A white bandage wraps beneath his chin from the ear covered by his dark fur-edged cap. Short green and brown strokes describe his heavy coat, while yellow and orange marks model his face.",
+    "caption": "Van Gogh looks out from under a cap with a thick fur front, a lit pipe in his mouth. A bandage covers the ear on the left of the picture and passes under his chin. He wears a heavy coat fastened with a large button. Smoke coils up across a background divided into orange above and red below.",
     "title": "Self-Portrait with Bandaged Ear and Pipe",
     "collection": "Private collection",
     "dateDisplay": "1889",
@@ -7629,7 +7632,8 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A blue tiled roof stands beside thatched cottages, with garden walls cutting across the foreground. Van Gogh varies his strokes from the roofs' close-set lines to the curling movement of trees and shrubs, making the village seem full of restless energy."
+    "caption": "A pale-walled house with three shuttered upper windows stands beside a long, low cottage under a shaggy, sloping roof. Bushes, climbing plants and a leaning wooden gate crowd in front of them. A band of outlined stones rises from left to right across the foreground, with flowers in the grass below it. Tall trees stand against a cloudy sky.",
+    "collectionURL": "https://artsandculture.google.com/asset/WAFEJHrYGNV5UQ"
   },
   "wikidata-Q1984131": {
     "tags": [
@@ -7715,7 +7719,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Félix Fénéon appears in left profile, wearing an ochre coat and extending a pale flower. His other hand holds a black top hat, gloves and a cane. Behind him, wedges of curving stripes, circles, scrolls and yellow stars radiate from a point near his shoulder, built from small contrasting touches of color.",
+    "caption": "Félix Fénéon stands in left profile in an orange-yellow coat, holding out a pale flower on a thin stem. His other hand grips a black top hat, gloves and a cane. Behind him, bands of stripes, scrolls, discs and yellow stars fan out from a point above his outstretched arm. Everything is built from small touches of colour.",
     "title": "Opus 217. Against the Enamel of a Background Rhythmic with Beats and Angles, Tones, and Tints, Portrait of M. Félix Fénéon in 1890",
     "dateDisplay": "1890",
     "year": 1890,
@@ -8607,11 +8611,14 @@
   },
   "wikidata-Q21486048": {
     "tags": [
+      "flowers",
       "landscape"
     ],
-    "caption": "A small figure bends in a green meadow beneath a turbulent sky. Van Gogh sets short, bright strokes across the field against broad curling bands of cloud, with trees and red-roofed buildings marking the distant edge of the open space.",
+    "caption": "A green meadow dotted with white, yellow and orange flowers stretches under a sky of heavy grey and white clouds. Two small figures are in the grass at the left. Trees and orange-roofed buildings line the far edge of the field.",
     "dateDisplay": "April 1889",
-    "year": 1889
+    "year": 1889,
+    "collection": "Private collection",
+    "collectionURL": "https://www.sothebys.com/en/auctions/ecatalogue/2015/impressionist-modern-art-evening-sale-n09415/lot.14.html"
   },
   "wikidata-Q21520257": {
     "tags": [
@@ -8885,10 +8892,11 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Van Gogh shows himself with a clean-shaven face and swept-back reddish hair against a pale green background. Short strokes of yellow, orange, pink and green model his forehead and cheeks, while blue and violet marks follow the folds of his buttoned jacket.",
+    "caption": "Van Gogh paints himself clean-shaven, head and shoulders, turned towards the left of the picture with his eyes looking out. His hair is swept back from a high forehead. He wears a jacket with a large round button, a sliver of shirt showing at the neck, against a plain background worked in upright strokes.",
     "dateDisplay": "1889",
     "year": 1889,
-    "collectionURL": "https://vangoghletters.org/vg/letters/let806/letter.html"
+    "collectionURL": "https://vangoghletters.org/vg/letters/let806/letter.html",
+    "collection": "Private collection"
   },
   "wikidata-Q22329907": {
     "tags": [
@@ -9205,6 +9213,7 @@
       "animals",
       "everyday-life",
       "interior",
+      "music",
       "theatre"
     ],
     "caption": "A rider in yellow balances on a white horse while an acrobat turns headfirst beside her. At the right, a ringmaster holds a long whip whose line curls across the arena. Rows of spectators sit behind them, and a red-haired clown seen from the back fills the foreground.",
@@ -10346,9 +10355,12 @@
   },
   "wikidata-Q2504917": {
     "tags": [
+      "animals",
+      "landscape",
       "religious"
     ],
-    "caption": "A green sculpted group of mourners supports the dead Christ beneath a cross. In front, a Breton woman sits in blue and white clothing; beyond her, a winding path leads past small figures towards the sea. Gauguin brings the stone monument and everyday life into the same sharply coloured landscape."
+    "caption": "Three hooded women and the dead Christ, all in green, form a stone group below a tall cross. In front of them a woman in a brown headdress, blue jacket and pale apron leans to one side, with a black animal beside her. To the left, sandy slopes with two small figures open onto a dark blue sea.",
+    "collectionURL": "https://fine-arts-museum.be/fr/la-collection/paul-gauguin-le-calvaire-breton"
   },
   "wikidata-Q2513438": {
     "tags": [
@@ -17680,7 +17692,8 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Angélique Satre appears in Breton dress within a large circular outline, set beside a small seated figure. The blue floral background and sharply bounded shapes make the portrait feel assembled from separate images, rather than placed in one continuous room."
+    "caption": "A woman in a large white Breton headdress and wide pale collar sits with her hands together in her lap, a gold cross on her chest. A thin yellow circle, cut off by the picture's edges, surrounds her. Outside it, pink and white flowers float on dark blue, and a pot shaped like a person stands at left. Capital letters below read LA BELLE ANGÈLE.",
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE003843"
   },
   "wikidata-Q490312": {
     "tags": [
@@ -18988,10 +19001,12 @@
   },
   "wikidata-Q634122": {
     "tags": [
+      "animals",
       "landscape"
     ],
-    "caption": "A flock of black crows flies over a yellow wheatfield under a dark blue sky broken by two small pale clouds. A red-brown path edged with green grass curves into the wheat at the centre and ends there, while other paths run off at the left and along the lower right.",
-    "movement": "Post-Impressionism"
+    "caption": "A flock of black crows flies over a yellow wheatfield under a blue sky with two pale clouds. A red-brown path edged with green grass curves into the wheat at the centre and ends there, while other paths run off at the left and along the lower right.",
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0149V1962"
   },
   "wikidata-Q636001": {
     "tags": [
@@ -19160,9 +19175,11 @@
   },
   "wikidata-Q650526": {
     "tags": [
-      "landscape"
+      "landscape",
+      "transport"
     ],
-    "caption": "A carriage crosses the pale road between green fields, while a train trails white steam along the distant horizon. In this view of Auvers, rows of crops become bands of violet and green that lead the eye back and forth across the canvas."
+    "caption": "A horse draws a small red-wheeled carriage along a pale road between striped green fields. Red-roofed white houses stand beside the road, and a man stoops in a field at the left. Far off, a dark train trails white and lilac smoke below a line of hills.",
+    "collectionURL": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/0000_1000/zh_3374/index.php?lang=en"
   },
   "wikidata-Q65057453": {
     "tags": [
@@ -20691,7 +20708,8 @@
     "tags": [
       "landscape"
     ],
-    "caption": "A tall, dark cypress rises at the far edge of a sloping field of green wheat just turning yellow, with tall stalks and grasses bending in the foreground. To its right a small pale house with a yellow roof stands among round green bushes, and low blue hills run beneath a blue sky with white clouds."
+    "caption": "A dark green and brown cypress rises from the far edge of a yellow-green wheat field to the top of the picture. To its right a small pale house with yellow roofs stands among rounded green bushes. Long grasses and dark stalks lean across the foreground, and low blue hills lie beneath a blue sky with white and pale yellow clouds.",
+    "collectionURL": "https://artsandculture.google.com/asset/green-wheat-vincent-van-gogh/8gH071VoLsbjSA"
   },
   "wikidata-Q9392174": {
     "tags": [
