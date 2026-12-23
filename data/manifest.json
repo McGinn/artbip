@@ -7152,7 +7152,7 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Gauguin flattens a Tahitian veranda into bold planes of pink, yellow-green, and orange, the women's languid poses and patterned cloth turning an afternoon rest into a decorative, dreamlike frieze.",
+      "caption" : "Four women share a plank porch beside a bright green and yellow lawn. The largest sits with her back to us, in a pale hat, a flowered top and a dark blue patterned skirt. Beyond her, one woman sits at the edge, one irons and one lies on her front in orange. A basket stands on the boards.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436449",
       "dateDisplay" : "c. 1892–94",
@@ -7180,7 +7180,8 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "work"
       ],
       "title" : "The Siesta",
       "wikidata" : "Q3212828",
@@ -9732,7 +9733,7 @@
       "artist" : "Henri de Toulouse-Lautrec",
       "artistDeathYear" : 1901,
       "artistSort" : "Toulouse-Lautrec, Henri de",
-      "caption" : "Two women flank a top-hatted dandy under electric cabaret light — Toulouse-Lautrec flattens the scene into bold outline and caricature-sharp color.",
+      "caption" : "A man with a curled moustache, in a top hat and dark coat, leans towards two women at the left. The nearer one, red-haired, is seen in profile under a large hat. The other looks out from behind her companion's pale puffed sleeve. Much of the women's side is bare brown cardboard.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437835",
       "dateDisplay" : "1892",
@@ -9760,7 +9761,8 @@
         "sitelinks" : 5
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "The Englishman (William Tom Warrener, 1861–1934) at the Moulin Rouge",
       "wikidata" : "Q19905264",
@@ -10243,7 +10245,7 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "A seated laborer in a plain hat and coat, blocked out in Cézanne's characteristic slabs of muted color and rebuilt, faceted brushwork rather than smooth modeling.",
+      "caption" : "A bearded man in a brown hat and a large brown coat sits facing us, his legs crossed and his hands resting together in his lap. He wears a yellow waistcoat, a white shirt and a small dark bow tie. Boxes and a stick lie at the lower left, beside his yellow wooden seat.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/437990",
       "dateDisplay" : "c. 1892–96",
@@ -10277,6 +10279,7 @@
         "sitelinks" : 4
       },
       "tags" : [
+        "interior",
         "portrait"
       ],
       "title" : "Seated Peasant",
@@ -10912,7 +10915,7 @@
       "artist" : "Auguste Renoir",
       "artistDeathYear" : 1919,
       "artistSort" : "Renoir, Auguste",
-      "caption" : "Two girls study the music at a piano, one seated at the keyboard and the other leaning over her shoulder. Their inclined heads and reaching arms draw the figures together, while pink clothing, green curtains and a blue-patterned vase soften the room into colour.",
+      "caption" : "A fair-haired girl in white, with a blue sash, sits playing a piano. A dark-haired girl in pink leans over her, one hand on the chair back and the other beside the open music. Behind them hangs a green curtain, and flowers fill a blue patterned vase on the piano.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/459112",
       "dateDisplay" : "1892",
@@ -10940,6 +10943,7 @@
       },
       "tags" : [
         "everyday-life",
+        "interior",
         "music"
       ],
       "title" : "Two Young Girls at the Piano",
@@ -13677,7 +13681,7 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "One woman steps into the water while another loosens her patterned wrap, with a man holding a spear farther out. Gauguin’s dark, winding tree divides the figures from a shore painted in broad swirls of pink, purple and orange.",
+      "caption" : "Two women are seen from behind at the edge of dark green water. One leans forward with her arms raised, and the other holds a dark blue cloth with yellow patterns around her hips. Farther out stands a man with a spear. A dark, winding tree trunk separates them from pink and purple sand scattered with orange and yellow shapes.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/46624",
       "dateDisplay" : "1892",
@@ -13705,7 +13709,10 @@
         "sitelinks" : 12
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "figure",
+        "nude",
+        "seascape"
       ],
       "title" : "Fatata te Miti (By the Sea)",
       "wikidata" : "Q4354644",
@@ -21172,7 +21179,7 @@
       "artistSort" : "Gauguin, Paul",
       "caption" : "Mary stands at right in a red patterned wrap, carrying the haloed Christ child on her shoulder. Two women join their hands in devotion nearby, while a partly hidden angel and piled fruit frame Gauguin's Tahitian reimagining of a Christian subject.",
       "collection" : "Metropolitan Museum of Art",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1118465",
+      "collectionURL" : "https://www.metmuseum.org/art/collection/search/438821",
       "dateDisplay" : "1891",
       "id" : "wikidata-Q1118465",
       "image" : {
@@ -21199,7 +21206,8 @@
         "sitelinks" : 15
       },
       "tags" : [
-        "everyday-life",
+        "nsfw",
+        "nude",
         "religious"
       ],
       "title" : "Ia Orana Maria",
@@ -33432,9 +33440,9 @@
       "artist" : "Anna Ancher",
       "artistDeathYear" : 1935,
       "artistSort" : "Ancher, Anna",
-      "caption" : "Sunlight lays bright rectangles and leafy shadows across a blue wall. A girl sits near the window, her hands busy with needles, while yellow curtains and blue chair cushions turn the small room into a study of blue and gold.",
+      "caption" : "A fair-haired girl sits knitting by a window in a room with blue walls, her face almost hidden. Sunlight falls on the far wall in pale patches, crossed by the shadows of leaves. Golden-orange curtains frame the windows, potted plants stand on the sills, and a striped carpet runs across the floor between chairs with blue seats.",
       "collection" : "Skagens Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q18386367",
+      "collectionURL" : "https://artsandculture.google.com/asset/sunlight-in-the-blue-room-anna-ancher/mwE3yo7ZLwPcHA",
       "dateDisplay" : "1891",
       "id" : "wikidata-Q18386367",
       "image" : {
@@ -33459,6 +33467,7 @@
         "sitelinks" : 10
       },
       "tags" : [
+        "everyday-life",
         "interior"
       ],
       "title" : "Sunlight in the Blue Room",
@@ -34573,7 +34582,7 @@
       "artist" : "Frederic Leighton",
       "artistDeathYear" : 1896,
       "artistSort" : "Leighton, Frederic",
-      "caption" : "Andromeda twists against a coastal rock, partly covered by white drapery and encircled by a winged sea monster. An arrow protrudes from the creature's back as it raises its head beside her. High above, Perseus rides a white winged horse in a bright opening between the cliffs.",
+      "caption" : "Andromeda stands on a rock in a sea inlet, one arm drawn behind her. Her torso and one leg are bare, and white drapery falls from her hips. Her head drops to one side and her long red hair hangs loose. A winged monster arches over her, an arrow in its back and flames rising from its open jaws. High above, Perseus rides a white horse with golden wings in a glow of light. Steep cliffs rise on both sides.",
       "collection" : "Walker Art Gallery",
       "collectionURL" : "https://artsandculture.google.com/asset/perseus-and-andromeda-frederic-lord-leighton/kgGQB4KvGibQ7g?hl=en",
       "dateDisplay" : "1891",
@@ -69018,9 +69027,9 @@
       "artist" : "Jan Matejko",
       "artistDeathYear" : 1893,
       "artistSort" : "Matejko, Jan",
-      "caption" : "Stanisław Małachowski is carried above the crowd, holding the newly adopted constitution aloft. At the left, the king approaches the church steps; banners, raised arms and tightly packed figures turn the procession into a sweeping public celebration.",
+      "caption" : "Stanisław Małachowski, in pale clothes and a blue sash, is carried on men's shoulders through a packed street, holding up the text of the constitution. At the left, the king, in a fur-trimmed red cloak, steps up towards a church doorway. In the foreground a man on the ground grips a child by the arm, with playing cards scattered beside him. Banners and a clock tower rise behind.",
       "collection" : "Royal Castle in Warsaw",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q4231515",
+      "collectionURL" : "https://digitalizacja.zamek-krolewski.pl/en/obiekt-1167-constitution-3-may-1791",
       "dateDisplay" : "1891",
       "id" : "wikidata-Q4231515",
       "image" : {
@@ -83268,9 +83277,9 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Two Tahitian women sit on yellow sand in front of bands of green and dark blue sea marked with white lines of surf. The woman on the left, in a red wrap printed with white leaves and a white top, leans on one hand and looks down, a white flower tucked behind her ear. The woman on the right, in a long-sleeved pink dress, sits cross-legged with strips of fibre in her hands and glances to the side.",
+      "caption" : "Two women sit close together on yellow ground, with bands of green and dark blue behind them, the topmost streaked with white. The one on the left, in a pale sleeveless top and a red wrap with a white floral pattern, leans on one straight arm and looks down, a white flower by her ear. The one on the right, in a long-sleeved pink dress, sits cross-legged with strips of fibre in her hands and glances sideways.",
       "collection" : "Musée d'Orsay",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q930535",
+      "collectionURL" : "https://pop.culture.gouv.fr/notice/joconde/000PE003844",
       "dateDisplay" : "1891",
       "id" : "wikidata-Q930535",
       "image" : {
@@ -83297,8 +83306,7 @@
       },
       "tags" : [
         "everyday-life",
-        "figure",
-        "portrait"
+        "figure"
       ],
       "title" : "Tahitian Women on the Beach",
       "wikidata" : "Q930535",

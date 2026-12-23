@@ -992,8 +992,10 @@
   },
   "met-436449": {
     "tags": [
-      "everyday-life"
-    ]
+      "everyday-life",
+      "work"
+    ],
+    "caption": "Four women share a plank porch beside a bright green and yellow lawn. The largest sits with her back to us, in a pale hat, a flowered top and a dark blue patterned skirt. Beyond her, one woman sits at the edge, one irons and one lies on her front in orange. A basket stands on the boards."
   },
   "met-436453": {
     "tags": [
@@ -1468,8 +1470,10 @@
   },
   "met-437835": {
     "tags": [
-      "everyday-life"
-    ]
+      "everyday-life",
+      "interior"
+    ],
+    "caption": "A man with a curled moustache, in a top hat and dark coat, leans towards two women at the left. The nearer one, red-haired, is seen in profile under a large hat. The other looks out from behind her companion's pale puffed sleeve. Much of the women's side is bare brown cardboard."
   },
   "met-437854": {
     "tags": [
@@ -1562,6 +1566,7 @@
   },
   "met-437990": {
     "tags": [
+      "interior",
       "portrait"
     ],
     "image": {
@@ -1576,7 +1581,8 @@
         0.035
       ],
       "sha256": "8768f6fbcce5bc8d10594c6f75e6dd05e39e09c3b1fb02257ce2c491654a4116"
-    }
+    },
+    "caption": "A bearded man in a brown hat and a large brown coat sits facing us, his legs crossed and his hands resting together in his lap. He wears a yellow waistcoat, a white shirt and a small dark bow tie. Boxes and a stick lie at the lower left, beside his yellow wooden seat."
   },
   "met-438014": {
     "tags": [
@@ -1679,9 +1685,10 @@
   "met-459112": {
     "tags": [
       "everyday-life",
+      "interior",
       "music"
     ],
-    "caption": "Two girls study the music at a piano, one seated at the keyboard and the other leaning over her shoulder. Their inclined heads and reaching arms draw the figures together, while pink clothing, green curtains and a blue-patterned vase soften the room into colour."
+    "caption": "A fair-haired girl in white, with a blue sash, sits playing a piano. A dark-haired girl in pink leans over her, one hand on the chair back and the other beside the open music. Behind them hangs a green curtain, and flowers fill a blue patterned vase on the piano."
   },
   "met-48948": {
     "tags": [
@@ -2111,9 +2118,12 @@
   },
   "nga-46624": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "figure",
+      "nude",
+      "seascape"
     ],
-    "caption": "One woman steps into the water while another loosens her patterned wrap, with a man holding a spear farther out. Gauguin’s dark, winding tree divides the figures from a shore painted in broad swirls of pink, purple and orange."
+    "caption": "Two women are seen from behind at the edge of dark green water. One leans forward with her arms raised, and the other holds a dark blue cloth with yellow patterns around her hips. Farther out stands a man with a spear. A dark, winding tree trunk separates them from pink and purple sand scattered with orange and yellow shapes."
   },
   "nga-46625": {
     "tags": [
@@ -3451,11 +3461,13 @@
   },
   "wikidata-Q1118465": {
     "tags": [
-      "everyday-life",
+      "nsfw",
+      "nude",
       "religious"
     ],
     "caption": "Mary stands at right in a red patterned wrap, carrying the haloed Christ child on her shoulder. Two women join their hands in devotion nearby, while a partly hidden angel and piled fruit frame Gauguin's Tahitian reimagining of a Christian subject.",
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/438821"
   },
   "wikidata-Q1122842": {
     "tags": [
@@ -6863,9 +6875,11 @@
   },
   "wikidata-Q18386367": {
     "tags": [
+      "everyday-life",
       "interior"
     ],
-    "caption": "Sunlight lays bright rectangles and leafy shadows across a blue wall. A girl sits near the window, her hands busy with needles, while yellow curtains and blue chair cushions turn the small room into a study of blue and gold."
+    "caption": "A fair-haired girl sits knitting by a window in a room with blue walls, her face almost hidden. Sunlight falls on the far wall in pale patches, crossed by the shadows of leaves. Golden-orange curtains frame the windows, potted plants stand on the sills, and a striped carpet runs across the floor between chairs with blue seats.",
+    "collectionURL": "https://artsandculture.google.com/asset/sunlight-in-the-blue-room-anna-ancher/mwE3yo7ZLwPcHA"
   },
   "wikidata-Q18393790": {
     "tags": [
@@ -7167,7 +7181,7 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Andromeda twists against a coastal rock, partly covered by white drapery and encircled by a winged sea monster. An arrow protrudes from the creature's back as it raises its head beside her. High above, Perseus rides a white winged horse in a bright opening between the cliffs.",
+    "caption": "Andromeda stands on a rock in a sea inlet, one arm drawn behind her. Her torso and one leg are bare, and white drapery falls from her hips. Her head drops to one side and her long red hair hangs loose. A winged monster arches over her, an arrow in its back and flames rising from its open jaws. High above, Perseus rides a white horse with golden wings in a glow of light. Steep cliffs rise on both sides.",
     "dateDisplay": "1891",
     "year": 1891,
     "movement": "academic art",
@@ -17059,7 +17073,8 @@
     "tags": [
       "historical"
     ],
-    "caption": "Stanisław Małachowski is carried above the crowd, holding the newly adopted constitution aloft. At the left, the king approaches the church steps; banners, raised arms and tightly packed figures turn the procession into a sweeping public celebration."
+    "caption": "Stanisław Małachowski, in pale clothes and a blue sash, is carried on men's shoulders through a packed street, holding up the text of the constitution. At the left, the king, in a fur-trimmed red cloak, steps up towards a church doorway. In the foreground a man on the ground grips a child by the arm, with playing cards scattered beside him. Banners and a clock tower rise behind.",
+    "collectionURL": "https://digitalizacja.zamek-krolewski.pl/en/obiekt-1167-constitution-3-may-1791"
   },
   "wikidata-Q4233325": {
     "tags": [
@@ -20567,13 +20582,13 @@
   "wikidata-Q930535": {
     "tags": [
       "everyday-life",
-      "figure",
-      "portrait"
+      "figure"
     ],
-    "caption": "Two Tahitian women sit on yellow sand in front of bands of green and dark blue sea marked with white lines of surf. The woman on the left, in a red wrap printed with white leaves and a white top, leans on one hand and looks down, a white flower tucked behind her ear. The woman on the right, in a long-sleeved pink dress, sits cross-legged with strips of fibre in her hands and glances to the side.",
+    "caption": "Two women sit close together on yellow ground, with bands of green and dark blue behind them, the topmost streaked with white. The one on the left, in a pale sleeveless top and a red wrap with a white floral pattern, leans on one straight arm and looks down, a white flower by her ear. The one on the right, in a long-sleeved pink dress, sits cross-legged with strips of fibre in her hands and glances sideways.",
     "dateDisplay": "1891",
     "year": 1891,
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE003844"
   },
   "wikidata-Q931407": {
     "tags": [
