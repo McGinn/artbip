@@ -660,9 +660,10 @@
   "cleveland-173641": {
     "tags": [
       "everyday-life",
+      "family",
       "pastoral"
     ],
-    "caption": "A seated woman holds a young child while an older child sleeps on the grass beside her outstretched legs. Through a gap in the trees, the dome of St Peter’s places this carefully composed rest within a distant view of Rome."
+    "caption": "A dark-haired woman in a white blouse and long red skirt sits barefoot on the grass, her arms around a curly-haired toddler with a white cloth about the waist. The toddler holds a round orange fruit. In front of the woman’s outstretched legs an older child lies asleep. Through a gap in the trees, the dome of St Peter’s stands blue-grey in the distance."
   },
   "met-10159": {
     "tags": [
@@ -696,9 +697,13 @@
   "met-10810": {
     "tags": [
       "figure",
+      "music",
+      "nsfw",
+      "nude",
       "pastoral"
     ],
-    "caption": "A standing musician plays a double pipe while two companions recline on the grass. Eakins sets their unadorned bodies within a deep green woodland clearing, giving a classical pastoral subject the particularity of observed models."
+    "caption": "Three unclothed figures share a grassy clearing backed by trees. One stands in profile at right, head bent, playing a pair of long pipes. At left a woman lies on a white cloth with her back to us, and a boy stretched out beyond her holds a set of panpipes.",
+    "year": 1883
   },
   "met-10813": {
     "tags": [
@@ -809,9 +814,12 @@
   },
   "met-435621": {
     "tags": [
-      "historical"
+      "historical",
+      "religious",
+      "supernatural"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "A young woman in a grey laced bodice and long brown skirt stands in an orchard, blue eyes raised, one arm stretched out among the leaves. Behind her, a wooden stool lies tipped over beside a frame wound with yarn. Three ghostly figures, one in golden armour and two with thin gold halos, hover in front of a pale stone house."
   },
   "met-435724": {
     "tags": [
@@ -2135,7 +2143,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Dense tropical foliage opens onto a river disappearing into luminous mist. Look closely at the two red-breasted birds on a curving stem at the left: their tiny, sharply coloured forms contrast with the hazy sun and distant canoe."
+    "caption": "Dense tropical forest lines both banks of a broad, still river that fades into mist. A small pale sun shines through the haze and lays a bright streak on the water. Just left of centre, two tiny dark birds with red on their breasts perch on a long palm stem, and white birds fly low over the river at right."
   },
   "nga-50724": {
     "tags": [
@@ -2160,9 +2168,11 @@
   },
   "nga-53034": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "figure",
+      "interior"
     ],
-    "caption": "A woman alone at a café table rests her cheek on one hand beside a glass of plum brandy, gazing into the distance. Manet's pink dress, burgundy banquette, and gray-streaked marble sustain the pensive pause."
+    "caption": "A young woman in a pale pink dress sits alone at a marble café table, leaning her cheek on the back of one hand and gazing past us. Her other hand holds a cigarette beside a stemmed glass with a plum in it. Behind her are a dark red banquette and a decorative grille in a yellow frame."
   },
   "nga-53130": {
     "tags": [
@@ -2289,9 +2299,10 @@
   "nga-93045": {
     "tags": [
       "dance",
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "At the left, a seated dancer rests her head on one hand beside a cello lying on the floor. Farther into the long room, another dancer adjusts her green sash; the broad stretch of worn floor separates these quiet pauses in rehearsal."
+    "caption": "In a long rehearsal room, a dancer in a red jacket sits at the left with her head on one hand, beside a large stringed instrument lying on the floor. Near the centre, a dancer in a pink jacket sits on a wooden chair, and another stands with her back to us, adjusting a green bow. More dancers gather near a window at the far right."
   },
   "nga-95": {
     "tags": [
@@ -2955,7 +2966,7 @@
     ],
     "title": "La Japonaise (Camille Monet in Japanese Costume)",
     "collectionURL": "https://collections.mfa.org/objects/33556/la-japonaise-camille-monet-in-japanese-costume",
-    "caption": "Camille Monet turns in a red kimono whose embroidered warrior appears to move with its folds. Her blond wig stresses her Western identity, while a fan in French colours and a wall of Japanese fans make the picture a witty response to Paris's fashion for Japanese art.",
+    "caption": "Camille Monet turns her head towards us, holding up a folding fan in red, white and blue. Her long red robe is embroidered with leaves and a scowling warrior gripping a sword. Paper fans are scattered over the blue-green wall, and two more lie on the patterned floor.",
     "movement": "Impressionism"
   },
   "wikidata-Q104120179": {
@@ -3307,7 +3318,9 @@
     "tags": [
       "everyday-life"
     ],
-    "caption": "Blue umbrellas crowd a Parisian street. Renoir's changing style is visible across the canvas: the softly painted mother and children at right contrast with the firmer outlines of the woman carrying a bandbox at left."
+    "caption": "Blue umbrellas crowd a Parisian street. Renoir's changing style is visible across the canvas: the softly painted mother and children at right contrast with the firmer outlines of the woman carrying a bandbox at left.",
+    "dateDisplay": "c. 1881–86",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/pierre-auguste-renoir-the-umbrellas"
   },
   "wikidata-Q1114718": {
     "tags": [
@@ -4847,9 +4860,12 @@
   "wikidata-Q13577130": {
     "tags": [
       "everyday-life",
-      "religious"
+      "interior",
+      "religious",
+      "self-portrait"
     ],
-    "caption": "White prayer shawls and illuminated faces stand out against the synagogue’s warm browns. Men and boys gather in the foreground, with women above and behind them, their varied glances and gestures giving the crowded scene an intimate scale."
+    "caption": "Men and boys crowd together under the arches of a synagogue, several of the men in pale prayer shawls with black stripes. In front, a bearded man in a fur hat holds a Torah scroll upright. Behind him a young man in a shawl with coloured stripes leans his head on his hand. Women in caps and headscarves gather beyond a parapet, some with books.",
+    "collectionURL": "https://www.tamuseum.org.il/en/exhibition/the-square-19322022/"
   },
   "wikidata-Q136433749": {
     "tags": [
@@ -5122,7 +5138,8 @@
       "everyday-life",
       "theatre"
     ],
-    "caption": "A woman in black peers through opera glasses, her profile sharply framed by her raised arm. Across the theatre, a man looks toward her through his own glasses, making her both spectator and subject of another person’s attention."
+    "caption": "A woman in a black dress and bonnet leans an elbow on the red ledge of a theatre box and looks through opera glasses, her face in profile. Her other hand holds a closed fan. Beyond her, pale gold balconies curve past boxes of loosely painted spectators. At the upper left, a man leaning over the edge of his box seems to have his own glasses turned towards her.",
+    "collectionURL": "https://collections.mfa.org/objects/31365"
   },
   "wikidata-Q14940735": {
     "tags": [
@@ -5388,7 +5405,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Mallarmé rests against cushions, one hand in his coat and the other holding a cigar above papers at his side. Quick, open brushstrokes carry the face, white cuffs and patterned furnishings through the surrounding dark suit."
+    "caption": "Mallarmé leans back against a pale, patterned cushion and looks off to one side. One hand is tucked into his dark coat. The other rests on a sheaf of papers with a cigar between the fingers, and a wisp of blue-grey smoke rises beside it."
   },
   "wikidata-Q1555137": {
     "tags": [
@@ -5632,7 +5649,8 @@
     ],
     "caption": "A single asparagus spear lies almost horizontally across pale marble, its purplish tip at the left and light stem extending to the right edge. Loose grey strokes mark the surface, with a dark shadow beneath the vegetable and a painted initial above.",
     "dateDisplay": "1880",
-    "year": 1880
+    "year": 1880,
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/lasperge-1134"
   },
   "wikidata-Q15974339": {
     "tags": [
@@ -6824,12 +6842,12 @@
   },
   "wikidata-Q18393790": {
     "tags": [
-      "everyday-life",
       "interior",
+      "music",
       "nsfw",
       "nude"
     ],
-    "caption": "A nude young performer stands on a small rug with a large snake coiled around his body, raising its head in one hand. Seated spectators line the blue-tiled wall, while a musician plays a wind instrument at the right. Painted inscriptions and floral patterns cover the tiles above them.",
+    "caption": "A nude boy stands on a small rug with a large snake coiled around him, lifting its head with one hand. Spectators sit along a blue-tiled wall, some with weapons, while an old man plays a flute at the right. Inscriptions and floral patterns cover the tiles.",
     "dateDisplay": "c. 1879",
     "year": 1879,
     "collectionURL": "https://media.clarkart.edu/1955.51_EuroCat.pdf",
@@ -7745,9 +7763,11 @@
   },
   "wikidata-Q19897951": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "portrait"
     ],
-    "caption": "Jane Morris sits among the branches of a sycamore, a book open on her lap and honeysuckle held above its pages. Her gaze drifts to the side; the deep green folds of her dress echo the dense leaves that enclose her."
+    "caption": "Jane Morris sits among the branches of a sycamore in a loose, deep green dress. One hand grips a branch. The other lies palm up on an open book in her lap, a sprig of pink and yellow honeysuckle across it. Her face is turned to the left, and her grey-blue eyes look out of the picture.",
+    "collectionURL": "https://collections.vam.ac.uk/item/O14962/"
   },
   "wikidata-Q1990128": {
     "tags": [
@@ -9635,7 +9655,7 @@
     "tags": [
       "mythological"
     ],
-    "caption": "Astarte faces the viewer in a green gown, her hands resting on two jewelled girdles. Two attendants stand behind her holding vine-wrapped torches, their heads tilted upward and their free hands raised. A warm glow surrounds their faces beneath dark foliage.",
+    "caption": "Astarte faces us in a green gown that leaves one shoulder bare. One hand holds a chain of ornamental links below her breast, and the other gathers the loose end of a second chain at her hips. Behind her, two winged attendants with flower-twined torches look upward. A small star hangs above her dark, wavy hair.",
     "dateDisplay": "1877",
     "year": 1877,
     "collectionURL": "https://rossettiarchive.iath.virginia.edu/docs/s249.rap.html",
@@ -9686,10 +9706,12 @@
   },
   "wikidata-Q2381272": {
     "tags": [
+      "flowers",
       "portrait"
     ],
-    "caption": "Monet painted Camille after her death, her face almost submerged in violet-grey shadows and pale bedding. Short, restless strokes pass across both face and fabric, making the boundary between the still body and its surroundings difficult to hold in view.",
-    "movement": "Impressionism"
+    "caption": "A woman lies with her eyes closed, her face framed by pale fabric that merges with the bedding around her. Small dabs of paint mark flowers on her body. The whole scene is built from loose, visible brushstrokes, with a darker background at the upper right.",
+    "movement": "Impressionism",
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE003943"
   },
   "wikidata-Q2381716": {
     "tags": [
@@ -11120,9 +11142,15 @@
   },
   "wikidata-Q26689493": {
     "tags": [
-      "everyday-life"
+      "dance",
+      "everyday-life",
+      "interior",
+      "music"
     ],
-    "caption": "A waitress carries beer through a crowded café while a dancer performs on the stage behind her. Cropped figures and a foreground drinker's blue smock make this busy interior feel glimpsed at close quarters."
+    "caption": "A waitress in black, with a pale apron, holds up mugs of beer and looks away to the right. In front of her a man in a blue smock and dark cap smokes a white pipe, his elbow on a table of glasses. Behind them are musicians and, on a stage at upper left, a performer in a white skirt.",
+    "dateDisplay": "probably 1878–80",
+    "year": 1878,
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/edouard-manet-corner-of-a-cafe-concert"
   },
   "wikidata-Q26706223": {
     "tags": [
@@ -11563,7 +11591,8 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Red roofs and pale walls appear through a lattice of bare branches. Pissarro repeats the warm reds across the hillside and foreground earth, setting them against green patches and a cool sky; the village emerges gradually from the busy surface of the paint."
+    "caption": "Houses with red and brown roofs and pale walls stand at the foot of a hillside, seen through the bare trees of an orchard. Thin trunks and branches cross the buildings. Small reddish trees line the top of the slope, and tall, slender trees rise at the right.",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/les-toits-rouges-coin-de-village-effet-dhiver-379"
   },
   "wikidata-Q28442826": {
     "tags": [
@@ -17530,10 +17559,14 @@
   },
   "wikidata-Q481454": {
     "tags": [
+      "group-portrait",
       "portrait"
     ],
-    "caption": "The Guillemets sit and lean on opposite sides of a garden bench, their hands close but their gazes directed apart. Dense leaves surround the couple, while the woman’s pale yellow gloves and parasol interrupt the cool blues and greys of her dress.",
-    "movement": "Impressionism"
+    "caption": "A woman in a grey dress sits at the left end of a dark bench, a closed yellow parasol across her lap. She wears one yellow glove. Her other hand, bare, hangs over the back of the bench. Behind it a bearded man in a dark coat stands and bends toward her, a cigar in his hand. Leafy plants and pink flowers surround them.",
+    "movement": "Impressionism",
+    "dateDisplay": "1878–1879",
+    "year": 1878,
+    "collectionURL": "https://id.smb.museum/object/962626"
   },
   "wikidata-Q4822496": {
     "tags": [
@@ -18712,9 +18745,11 @@
   },
   "wikidata-Q6082483": {
     "tags": [
-      "cityscape"
+      "cityscape",
+      "transport"
     ],
-    "caption": "Clouds of white and grey steam rise beneath the dark iron trelliswork of the Pont de l'Europe, which cuts diagonally across the right side of the picture. Pale buildings of the rue de Rome stand behind, a locomotive waits at the far left, and a railwayman and a red signal disc on a post are small details among the tracks."
+    "caption": "A dark lattice-sided bridge slants down from the upper right, half hidden by billowing steam. Two pale piers stand near the centre, with tall, chimneyed buildings behind. A black locomotive and two sketchy figures are at the lower left, and a red signal disc on a post rises to their right.",
+    "collectionURL": "https://www.marmottan.fr/en/notice/4015"
   },
   "wikidata-Q609572": {
     "tags": [
@@ -18836,10 +18871,13 @@
   },
   "wikidata-Q613390": {
     "tags": [
-      "portrait"
+      "everyday-life",
+      "figure"
     ],
-    "caption": "Two young Parisian women in dark dresses and broad dark hats are shown close together. The one at left faces us, her fingers raised to her lips and a white ruff at her neck, while her companion, with a pale blue bow at her throat, turns her face towards her and rests one arm on a table. The table holds a glass and an orange, and blurred figures fill the background behind them.",
-    "movement": "Impressionism"
+    "caption": "Two young women in black, both wearing brimmed hats, are close together at a table. The one on the left faces us with her fingers at her lips and a frilled collar at her neck. Her companion, a loose bow at her throat, turns towards her and rests a hand on the table, beside an orange and a glass. Loosely painted figures fill the space behind.",
+    "movement": "Impressionism",
+    "dateDisplay": "1880–82",
+    "collectionURL": "https://collection.pushkinmuseum.art/entity/OBJECT/78255"
   },
   "wikidata-Q613928": {
     "tags": [
@@ -19760,9 +19798,10 @@
       "figure",
       "music"
     ],
-    "caption": "A long line of barefoot young women in pale silvery-grey robes, some with blue sashes and leafy wreaths in their hair, comes down a curving stone stair. They carry musical instruments, among them long trumpets, pipes, a violin and cymbals. White doves perch on a tiled roof at the top, against a patch of blue sky.",
+    "caption": "A long line of barefoot young women in pale, finely pleated dresses comes down a curving staircase. Some wear leafy wreaths, and many carry musical instruments, among them long trumpets, pipes, a violin and a pair of cymbals. At the top, doves gather around a tiled roof against a patch of blue sky.",
     "collection": "Tate",
-    "movement": "Pre-Raphaelitism"
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/burne-jones-the-golden-stairs-n04005"
   },
   "wikidata-Q7738501": {
     "tags": [
@@ -19948,9 +19987,13 @@
   },
   "wikidata-Q8058274": {
     "tags": [
-      "everyday-life"
+      "cityscape",
+      "everyday-life",
+      "interior"
     ],
-    "caption": "Caillebotte’s brother René stands bareheaded at an open window, looking across the balcony towards a sunlit Paris street. His dark suit frames the view, while a red armchair draws the eye back into the shaded room."
+    "caption": "A man in a dark suit stands at an open window with his back to us, feet apart and hands in his pockets. Beyond a stone balustrade, a woman and horse-drawn carriages appear in a partly sunlit Paris street. A red armchair fills the lower right corner of the shaded room.",
+    "collection": "J. Paul Getty Museum",
+    "collectionURL": "https://www.getty.edu/art/collection/object/10A2Y1"
   },
   "wikidata-Q8067460": {
     "tags": [
@@ -20655,9 +20698,15 @@
   },
   "wikidata-Q9397770": {
     "tags": [
-      "portrait"
+      "cityscape",
+      "everyday-life",
+      "portrait",
+      "work"
     ],
-    "caption": "An elderly Jewish woman selling oranges stands facing us in a red shawl and a patterned reddish headdress, knitting a long pale grey piece with both hands. A large wicker basket hangs at each side of her: the one at left is heaped with oranges, the one at right holds a crumpled white cloth and an orange. Behind her and an iron railing, the roofs and spires of a city fade into blue-grey haze."
+    "caption": "An elderly Jewish woman selling oranges stands facing us in a red shawl and a patterned reddish headdress, both hands busy with a long, pale piece of handwork. A large wicker basket hangs from each arm: the one at left holds a heap of oranges, the one at right a crumpled white cloth and, at its far edge, one or two more oranges. Behind her and a metal railing, the roofs and spires of a city fade into blue-grey haze.",
+    "dateDisplay": "c. 1880–81",
+    "year": 1880,
+    "collectionURL": "https://cyfrowe.mnw.art.pl/en/catalog/454885"
   },
   "wikidata-Q939962": {
     "tags": [
@@ -21500,7 +21549,8 @@
   "cleveland-141168": {
     "tags": [
       "animals",
-      "landscape"
+      "landscape",
+      "pastoral"
     ],
     "caption": "Snow-streaked peaks rise above a dark lake under billowing white clouds, while a child in a straw hat sits among black goats on a grassy, rocky slope in the foreground.",
     "title": "Panoramic View of the Alps, Les Dents du Midi",
@@ -21699,11 +21749,10 @@
   "met-698529": {
     "tags": [
       "dance",
-      "everyday-life",
       "interior",
-      "night"
+      "religious"
     ],
-    "caption": "Dancers perform on a lit earthen floor inside a subterranean roundhouse as a line of women in feathered headdresses and a seated crowd in the foreground watch beneath the log roof.",
+    "caption": "Inside a dim roundhouse, two bare-chested men lean forward as they dance on a brightly lit patch of floor. Behind them stands a row of women in long banded skirts, many in tall headdresses, holding lengths of coloured cloth between them. Seated people, many seen from behind, fill the dark foreground. Light enters through a gap in the timber roof, and a small fire burns at right.",
     "title": "Dance in a Subterranean Roundhouse at Clear Lake, California",
     "artist": "Jules Tavernier",
     "artistSort": "Tavernier, Jules",
