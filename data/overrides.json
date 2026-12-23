@@ -718,7 +718,8 @@
   "met-11113": {
     "tags": [
       "seascape"
-    ]
+    ],
+    "caption": "A white wave breaks far out on a blue-green sea beneath a hazy grey sky. Foam streaks the water closer in. Dark rocks frame the foreground, low on the left and rising in steps on the right."
   },
   "met-11145": {
     "tags": [
@@ -1271,9 +1272,12 @@
   },
   "met-437310": {
     "tags": [
-      "cityscape"
+      "architecture",
+      "cityscape",
+      "everyday-life",
+      "transport"
     ],
-    "caption": "A bird's-eye view looks down the boulevard Montmartre in Paris as it runs into a misty grey distance between rows of bare winter trees. Carriages and other horse-drawn vehicles move along the pale roadway and people walk the pavements, past a tall street lamp in the foreground and a kiosk at right. Long rows of cream-coloured buildings with grey roofs and chimneys line the right-hand side."
+    "caption": "A high view looks down the boulevard Montmartre in Paris as it runs into a misty blue-grey distance between rows of nearly bare winter trees. Carriages and other horse-drawn vehicles move along the pale roadway and people walk the pavements, past a tall street lamp in the foreground and a kiosk at right. Long grey-beige buildings with dark roofs and reddish chimney stacks line the right-hand side."
   },
   "met-437326": {
     "tags": [
@@ -1722,8 +1726,14 @@
   },
   "met-634108": {
     "tags": [
-      "allegorical"
-    ]
+      "allegorical",
+      "landscape",
+      "nsfw",
+      "nude",
+      "pastoral",
+      "supernatural"
+    ],
+    "caption": "A shepherd in a dark cap kneels among pale rocks and green patches dotted with small red flowers. One hand covers his face and the other holds a long staff. High above him, eight nude women outlined in red stand along a hilltop, against a pale sky streaked with blue."
   },
   "met-679844": {
     "tags": [
@@ -2098,7 +2108,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A doll-like boy in striped stockings sits atop jagged rocks, his square-on pose and oversized features set against a pale blue sky. Rousseau's flattened space gives the small portrait an uncanny presence.",
+    "caption": "A round-faced boy with neatly parted dark hair sits facing us among pointed brown rocks. He wears a buttoned black jacket over a white skirt-like garment with a black grid, striped stockings and black boots. Behind him are a strip of green water and a pale blue sky.",
     "movement": "naïve art"
   },
   "nga-46569": {
@@ -4970,12 +4980,14 @@
   },
   "wikidata-Q1422666": {
     "tags": [
-      "everyday-life",
+      "animals",
       "figure",
+      "mythological",
       "nsfw",
-      "portrait"
+      "nude"
     ],
-    "caption": "A bare-breasted woman sits on an ornate yellow seat against a red ground, with two figures behind her. At the lower left, a pale bird stands over a dark lizard; Gauguin joins these forms through broad areas of saturated colour."
+    "caption": "A bare-breasted woman leans on one straight arm on an ornate yellow bed, a pale cloth around her hips. At lower left a pale bird stands with one foot on a dark lizard. Two more bare-breasted women sit behind the bed at upper right.",
+    "collectionURL": "https://www.pop.culture.gouv.fr/notice/joconde/000PE003842"
   },
   "wikidata-Q1423223": {
     "tags": [
@@ -6018,12 +6030,13 @@
     "tags": [
       "allegorical",
       "flowers",
-      "supernatural"
+      "supernatural",
+      "work"
     ],
-    "caption": "Three skeletons in black robes tend rows of potted plants on wooden shelves. The nearest tips a green watering can, the central figure holds a small blue flower close to its face, and the third faces away; a path leads between trees beyond the garden.",
+    "caption": "Three skeletons in black capes stand among rows of potted plants on wooden benches. The nearest bends its head beside a tilted green watering can, the middle one clasps a sprig of blue flowers that grows from a pot, and the third faces away. A path leads between trees beyond the garden.",
     "dateDisplay": "1896",
     "year": 1896,
-    "collectionURL": "https://ateneum.fi/en/for-schools-gothic-modern/"
+    "collectionURL": "https://kokoelma.kansallisgalleria.fi/en/object/421535"
   },
   "wikidata-Q1659469": {
     "tags": [
@@ -6134,9 +6147,13 @@
   },
   "wikidata-Q16939042": {
     "tags": [
-      "allegorical"
+      "allegorical",
+      "figure",
+      "nsfw",
+      "nude"
     ],
-    "caption": "A pale-faced man fills the foreground, separated from a couple beneath a fruit tree behind him. The woman's open red garment exposes her body as she reaches upwards, while dark contours and strong colour give the scene its uneasy intensity."
+    "caption": "At the right, a pale man with red hair, a moustache and a pointed red beard stares straight out of the dark. Behind him, a man in a long dark coat stands with a woman under a fruit tree. Her red dress hangs open over her naked body as she reaches up to the fruit. A red flower grows at the far left.",
+    "collectionURL": "https://digitaltmuseum.org/0210413453484/sjalusi-olje-pa-lerret"
   },
   "wikidata-Q16944352": {
     "tags": [
@@ -6320,8 +6337,9 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Truth emerges naked from a well, mouth open and one leg reaching over its rim. She grips a whip whose loose lashes trail towards the ground, giving Gérôme's allegory a confrontational presence.",
-    "movement": "academic art"
+    "caption": "A naked woman with long dark hair climbs out of a round stone well, her mouth wide open. One leg hangs over the rim towards a stone step. One hand is spread on the rim, and the other holds a whip whose lashes trail on the ground. Behind her are large leaves, a pulley with a rope, a bucket and a stone wall.",
+    "movement": "academic art",
+    "collectionURL": "https://musees.allier.fr/1798-collections-musee-anne-de-beaujeu-moulins-allier.htm"
   },
   "wikidata-Q17275824": {
     "tags": [
@@ -6773,10 +6791,12 @@
   },
   "wikidata-Q18208623": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "landscape"
     ],
-    "caption": "Pale, mask-like faces crowd towards the viewer beneath a sky of red and yellow waves. A railing cuts sharply across the fjord view, setting the figures' rigid stares against Munch's restless bands of colour.",
-    "movement": "Expressionism"
+    "caption": "A crowd in dark clothes faces the viewer. In front are a bearded man, a man in a tall top hat and a woman in a pale, rounded bonnet, all with staring eyes. Smaller pale faces, some almost blank, line the left edge. Behind them, two boats lie on a winding fjord under a sky of wavy red and yellow bands. A red railing slants down at lower right.",
+    "movement": "Expressionism",
+    "collectionURL": "https://www.munch.no/en/object/MM.M.00515"
   },
   "wikidata-Q18208719": {
     "tags": [
@@ -7796,10 +7816,13 @@
   },
   "wikidata-Q19894296": {
     "tags": [
+      "mythological",
+      "nude",
       "portrait"
     ],
-    "caption": "Tehamana faces us in a high-collared dress striped in blue and white, with white flowers in her dark hair and a red flower at one ear, holding a pale pink fan across her body. Behind her, gold glyph-like signs run across the upper wall, and at left stands a female deity figure above the painted words of the title. Two ripe red and orange fruits lie at lower left.",
-    "movement": "Post-Impressionism"
+    "caption": "Tehamana faces us in a high-collared dress striped in blue and white, with white flowers in her dark hair and a red ribbon at one ear. She holds a pale pink fan across her body. Behind her, two rows of gold signs run across the upper wall, and at left a goddess stands above the painted words of the title. Two red and orange mangoes lie at lower left.",
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://www.artic.edu/artworks/60812"
   },
   "wikidata-Q19895041": {
     "tags": [
@@ -8509,11 +8532,12 @@
     "tags": [
       "literary"
     ],
-    "caption": "Ophelia sits sideways on a sloping tree trunk above dark water covered with lily pads and white flowers. She raises both hands toward her long reddish hair, where red and white flowers are tucked. Her pale dress has jewelled cuffs and a gold belt; small flowers lie across her lap amid reeds and overhanging branches.",
+    "caption": "Ophelia sits sideways on a sloping tree trunk above dark water covered with lily pads and white flowers. She raises both hands toward her long reddish hair, where red and white flowers are tucked. Her pale dress has jewelled cuffs and a gold belt. Small flowers lie in her lap. Reeds rise in front of her skirt, and leafy branches grow upward at the left.",
     "dateDisplay": "1894",
     "year": 1894,
     "collectionURL": "https://www.christies.com/en/lot/lot-3008561",
-    "movement": "Pre-Raphaelite movement"
+    "movement": "Pre-Raphaelite movement",
+    "collection": "Private collection"
   },
   "wikidata-Q21260816": {
     "tags": [
@@ -9645,7 +9669,7 @@
     "tags": [
       "still-life"
     ],
-    "caption": "Red, green and yellow fruit rests on a rumpled white cloth across a wooden table, with more fruit piled on a white dish at right. A round-bodied handled pitcher stands at left beside a dark blue patterned curtain. Blue-green outlines and shadows define the cloth’s angular folds.",
+    "caption": "Red, orange, yellow and green fruit lies on and around a rumpled white cloth on a wooden table, with more piled on a white dish at right. A round-bodied grey jug with a handle stands at left beside a dark blue patterned curtain. A drawer knob shows below the cloth.",
     "dateDisplay": "1893–1894",
     "year": 1893,
     "collectionURL": "https://www.cezannecatalogue.com/catalogue/entry.php?id=717",
@@ -15218,9 +15242,13 @@
   "wikidata-Q3824633": {
     "tags": [
       "everyday-life",
-      "nude"
+      "figure",
+      "interior"
     ],
-    "caption": "A red-haired woman sits with her back towards us beside a bathing tub. Quick strokes follow her spine, the folds of the cloth beneath her and the wicker furniture, letting the bare cardboard show through parts of the lightly painted scene."
+    "caption": "A red-haired woman sits on the floor with her bare back to us, her hair tied low at the neck. Pale cloth is wrapped around her hips and spread beneath her. A bare thigh shows above a dark stocking. Beyond her are a round tub and wicker chairs, one of them heaped with cloth.",
+    "dateDisplay": "1889",
+    "year": 1889,
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/000PE004177"
   },
   "wikidata-Q3825684": {
     "tags": [
@@ -19019,10 +19047,15 @@
   "wikidata-Q6314660": {
     "tags": [
       "allegorical",
-      "mythological"
+      "mythological",
+      "nsfw",
+      "nude"
     ],
-    "caption": "A beardless Jupiter, crowned with a fan of red-gold rays, sits enthroned at the centre of a towering, densely ornamented palace under a deep blue sky, holding a lyre at his side. The pale, naked Semele lies struck down against his knee, one arm flung out. Below the throne a dark eagle spreads its wings beside the goat-footed Pan, and at the bottom Hecate, winged and with a crescent moon above her head, appears among a crowd of shadowy figures.",
-    "movement": "Symbolism"
+    "caption": "A beardless god with long dark hair sits facing us on a tall, ornate throne, red rays fanning out behind his head and one arm resting on a lyre. A much smaller, pale woman, bare to the hips, falls back across his thigh with one arm flung out and blood on her side. Below the steps a dark eagle raises its wings behind a bearded, horned man. Columns wrapped in flowers frame a blue sky, and dim figures crowd the bottom, one with a crescent moon above her head.",
+    "movement": "Symbolism",
+    "dateDisplay": "1895",
+    "year": 1895,
+    "collectionURL": "https://musee-moreau.fr/fr/collection/objet/jupiter-et-semele"
   },
   "wikidata-Q634122": {
     "tags": [
@@ -19346,9 +19379,13 @@
   },
   "wikidata-Q67158982": {
     "tags": [
-      "figure"
+      "animals",
+      "everyday-life",
+      "figure",
+      "interior"
     ],
-    "caption": "Two figures sit close together in a shaded interior, with a pale cat curled in front of them. The nearer figure holds a cigarette; beyond the open doorway, a dark dog and distant people occupy a much brighter space."
+    "caption": "Two figures sit close together on the floor of a shaded interior, with a pale cat curled in front of them. The nearer one, bare-chested with a white cloth around the hips, holds a lit cigarette. Through a wide opening behind them, a dark dog sits in bright light, and a single figure in a pale hat stands farther off.",
+    "collectionURL": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3267/index.php?lang=en"
   },
   "wikidata-Q67158983": {
     "tags": [
@@ -19707,10 +19744,14 @@
   },
   "wikidata-Q732011": {
     "tags": [
-      "historical"
+      "architecture",
+      "flowers",
+      "historical",
+      "music"
     ],
-    "caption": "A festival procession of barefoot young women and children in flower crowns comes down marble steps between pale stone buildings, carrying baskets and branches of blossom; a girl at the front right plays a pipe. Onlookers lean over the rooftops and balconies above, waving and dangling garlands of purple flowers. Under the central arch, figures watch from a box, with a gold standard on tall blue poles hung with purple garlands in front of them.",
-    "movement": "Neo-Greek"
+    "caption": "A crowd in flower crowns comes forward between pale marble buildings. In front, barefoot girls carry baskets of red, pink and purple flowers beside women with blossoming branches, and a girl at the lower right plays a flute. Behind them, a gold panel hangs between two tall blue poles. Onlookers lean from rooftops and balconies, some waving, some dropping purple flowers. Others watch from under a central arch.",
+    "movement": "Neo-Greek",
+    "collectionURL": "https://www.getty.edu/art/collection/object/103RC9"
   },
   "wikidata-Q732821": {
     "tags": [
@@ -19869,10 +19910,12 @@
   },
   "wikidata-Q7735099": {
     "tags": [
-      "animals"
+      "animals",
+      "landscape"
     ],
-    "caption": "A red fox, seen from behind, flounders through deep snow, one dark foreleg stretched out ahead of it. Above, two large black crows swoop down with wings spread, and more crows fly in low at right. Beyond the snowy rise lie dark rocks, a reddish-brown thicket and a green sea under a grey sky, with a sprig of red berries poking through the snow at left.",
-    "movement": "Impressionism"
+    "caption": "A red fox, seen from behind, struggles through deep snow, one dark foreleg stretched out to the left. Above it, two large black crows spread their wings, and more crows fly in at the right edge. Beyond the snow lie dark rocks, breaking waves, a green sea and a reddish-brown thicket under a dark grey sky. Twigs with red berries stand in the snow at the left.",
+    "movement": "Impressionism",
+    "collectionURL": "https://www.pafa.org/museum/collection/item/fox-hunt"
   },
   "wikidata-Q7737113": {
     "tags": [
@@ -20931,8 +20974,10 @@
       "figure",
       "portrait"
     ],
-    "caption": "The sitter’s hands rest separately on her blue skirt beside a white cup and a tall metal coffeepot. Cézanne gives her dress broad, solid folds that echo the wooden door panels behind her, with a strip of floral wallpaper at the edge.",
-    "movement": "Post-Impressionism"
+    "caption": "A woman in a blue dress sits with her brown hair parted in the middle and her hands resting apart on her skirt. On the table at right, covered with a brown cloth, are a white cup and saucer, a spoon upright in the cup, and a tall metal coffeepot. Behind her are panelled doors, with pink and white flowers down the left side.",
+    "movement": "Post-Impressionism",
+    "dateDisplay": "c. 1895",
+    "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/la-femme-la-cafetiere-1485"
   },
   "wikidata-Q956541": {
     "tags": [
