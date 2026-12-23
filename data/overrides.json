@@ -619,7 +619,8 @@
     "tags": [
       "everyday-life",
       "sport"
-    ]
+    ],
+    "caption": "Two oarsmen in blue headscarves and sleeveless shirts sit one behind the other in a long, narrow boat, each gripping a single oar. A blue flag hangs from a stake in the right foreground. Farther out, two rowers in red caps pass in another long boat. Spectators line the wooded far bank, and a paddle steamer sits at the right edge."
   },
   "cleveland-152440": {
     "tags": [
@@ -701,8 +702,12 @@
   },
   "met-10813": {
     "tags": [
-      "everyday-life"
-    ]
+      "animals",
+      "everyday-life",
+      "group-portrait",
+      "interior"
+    ],
+    "caption": "Two older men in dark suits sit facing each other across a chessboard in a dim, wood-panelled room. A third man stands between them, looking down at the game. Wine glasses, a bottle and a decanter stand on a small round table at the left, and a grey cat sits on the red carpet at the lower right."
   },
   "met-11113": {
     "tags": [
@@ -1739,7 +1744,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Two lines of slender trees with thin, light foliage stand on a grassy bank beside the Seine, under a blue sky full of white clouds. A woman stands and a child sits on the grass in the middle distance, and a sandy path leads left towards buildings with a red roof. At right the river opens out, with a boat and its tall mast in the distance and a bank of trees on the far side.",
+    "caption": "Two lines of slender trees, some with only thin foliage, stand on a grassy bank beside the Seine, under a blue sky full of white clouds. A woman in a white cap and a seated child in a yellow hat are on the grass in the middle distance, and a sandy path leads left towards buildings, one with a red roof. The river opens out at right, with trees on the far bank. A boat with a tall mast lies in the distance near the middle.",
     "movement": "Impressionism"
   },
   "nga-102": {
@@ -1891,7 +1896,8 @@
     "tags": [
       "everyday-life",
       "seascape"
-    ]
+    ],
+    "caption": "A small sailboat with GLOUCESTER on its stern tips to the left on choppy green water, its sail running off the edge of the picture. Three boys and a man in a red shirt are aboard, all in hats, with fish in the bottom of the boat. An anchor shows behind the mast. At far right a two-masted schooner sails under a cloudy sky."
   },
   "nga-32696": {
     "tags": [
@@ -2106,9 +2112,10 @@
   },
   "nga-46681": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "flowers"
     ],
-    "caption": "The girl holds a green watering can upright and a few daisies at her side. Small strokes of pale colour pick out the lace on her dark blue dress and scatter across the path, echoing the flowers that surround her."
+    "caption": "A small girl with blonde curls and a red bow stands on a garden path, looking off to the right. She wears a dark blue dress with broad lace trim and dark blue buttoned boots. One hand holds a green watering can, the other two daisies. Behind her are a lawn and pink and red flowers, and a bush with pink blooms fills the lower left corner."
   },
   "nga-47": {
     "tags": [
@@ -2145,9 +2152,11 @@
   },
   "nga-52202": {
     "tags": [
-      "cityscape"
+      "cityscape",
+      "everyday-life"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "People on foot and horse-drawn carriages cross a wide, pale bridge in bright sun. Tall buildings topped with chimneys stand beyond it at the left, and lampposts line the bridge into the distance. At the right, a blue, white and red flag hangs near the deep blue river. White clouds dot the sky."
   },
   "nga-53034": {
     "tags": [
@@ -2194,8 +2203,11 @@
   },
   "nga-61246": {
     "tags": [
-      "everyday-life"
-    ]
+      "everyday-life",
+      "interior",
+      "theatre"
+    ],
+    "caption": "Men in black evening dress and top hats crowd a lobby with a red floor. Among them are a few women, several in black masks. Left of centre, a woman in blue shorts and a red sash looks up at a man who holds her arm. A figure in red, green and gold stands at the left edge. Above, a leg in a red boot hangs over a balcony cut off by the top of the picture."
   },
   "nga-61368": {
     "tags": [
@@ -2858,9 +2870,11 @@
   },
   "rijks-2004259": {
     "tags": [
+      "family",
+      "interior",
       "religious"
     ],
-    "caption": "Pharaoh and his wife mourn over the body of their firstborn son in a shadowed Egyptian temple. Moses and Aaron appear at the upper right, having returned after the final plague to secure the Israelites' release."
+    "caption": "In a dark Egyptian temple, Pharaoh sits upright in a gold-patterned headcloth with his dead son across his lap. His wife bends over the boy, whose arm hangs towards red flowers on the floor. A man in a close-fitting cap sits at left with folded arms. Musicians and mourners fill the lamplit background, and Moses and Aaron stand in shadow at upper right."
   },
   "rijks-200639587": {
     "tags": [
@@ -5243,10 +5257,11 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Böcklin holds a brush and paint-covered palette, his head turned slightly as a skeleton plays a fiddle behind his shoulder. The skull and reddish instrument emerge from the dark background beside the painter’s illuminated face and white collar.",
+    "caption": "Böcklin faces us in a dark jacket and white collar, a green-tipped brush in one hand and a palette on the other. Close behind his shoulder, a skeleton with bared teeth plays a red fiddle. The background is almost black.",
     "dateDisplay": "1872",
     "year": 1872,
-    "movement": "Symbolism"
+    "movement": "Symbolism",
+    "collectionURL": "https://smb.museum-digital.de/object/143549"
   },
   "wikidata-Q152509": {
     "tags": [
@@ -6360,10 +6375,9 @@
   "wikidata-Q17492252": {
     "tags": [
       "allegorical",
-      "mythological",
-      "nude"
+      "mythological"
     ],
-    "caption": "Fortune stands beside an enormous wheel in a deeply folded gray robe. Three nearly naked men occupy its right edge: a chained slave above a crowned king holding a sceptre, and a laurel-crowned poet below. Their overlapping bodies and the wheel fill almost the entire narrow canvas.",
+    "caption": "A towering woman in a heavily folded grey robe and head covering stands barefoot at left, eyes lowered, one hand on the rim of a huge wheel. Three nearly naked men are stacked down its right side: one with chains at his feet, one wearing a spiked crown and holding a sceptre, and, cut off by the bottom edge, one in a laurel wreath.",
     "dateDisplay": "1875–1883",
     "year": 1875,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-roue-de-la-fortune-783",
@@ -6513,9 +6527,10 @@
   "wikidata-Q1766454": {
     "tags": [
       "everyday-life",
-      "interior"
+      "interior",
+      "work"
     ],
-    "caption": "Three bare-chested workers kneel over wooden floorboards, scraping their surfaces amid scattered curls of wood. Light from the tall window spreads across the floor, whose long lines lead toward the paneled wall. A bottle and glass stand at the right, with tools lying between the men.",
+    "caption": "Three bare-chested men kneel on the wooden floor of an unfurnished room. Two work at the boards with tools held in both hands, while the third, at the left, leans forward with one hand closed around the handle of a thin-bladed tool. Curls of shaved wood lie around them. Light comes through a window with an ornate iron balcony, and a wine bottle and glass stand at the right.",
     "dateDisplay": "1875",
     "year": 1875,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/raboteurs-de-parquet-105",
@@ -7006,12 +7021,13 @@
   "wikidata-Q18683026": {
     "tags": [
       "everyday-life",
-      "interior"
+      "interior",
+      "work"
     ],
-    "caption": "Workers use long tongs to guide a glowing iron billet into the rollers of a crowded mill. Wheels, beams and hanging chains fill the smoky hall above them. At the edges of the production scene, men wash on the left and eat a meal behind a metal screen on the right.",
+    "caption": "Workers with long tongs guide a block of glowing iron from a cart into the rollers of a crowded mill. Beams, hanging chains and a large flywheel fill the smoky hall behind them. At the far left men wash, some stripped to the waist. At the lower right others eat and drink behind a torn metal screen, beside a girl bending over a basket.",
     "dateDisplay": "1872–1875",
     "year": 1872,
-    "collectionURL": "https://visit.smb.museum/object/obj-958605"
+    "collectionURL": "https://id.smb.museum/object/958605"
   },
   "wikidata-Q18683039": {
     "tags": [
@@ -7037,9 +7053,11 @@
   },
   "wikidata-Q18683364": {
     "tags": [
-      "cityscape"
+      "cityscape",
+      "everyday-life",
+      "transport"
     ],
-    "caption": "Pedestrians and horse-drawn carriages fill a tree-lined Paris boulevard beneath pale buildings with rows of windows and balconies. In the foreground, adults and children pass beside a streetlamp and advertising column. Short strokes of green, yellow, blue and violet break up the foliage, pavement and figures.",
+    "caption": "A white horse pulls an open carriage along a sunlit Paris boulevard lined with trees. Near the centre a woman in a red hat walks with children, and two men in top hats stand in the shade. A street lamp and a tall kiosk stand at the left, and a large pale building rises at the right. The distant crowd is painted in small dabs.",
     "dateDisplay": "1875",
     "year": 1875,
     "collectionURL": "https://www.philamuseum.org/objects/82739",
@@ -7049,7 +7067,11 @@
     "tags": [
       "everyday-life"
     ],
-    "caption": "A young woman in a blue jacket accompanies two little girls along a park path. One girl holds a doll, the other a muff; their pale fur trim and soft blue-green clothes emerge from Renoir's loose, flickering brushwork."
+    "caption": "A young woman in a dark blue, fur-trimmed jacket and a flowered hat walks two little girls along a park path. The girls wear matching blue-green outfits edged in white. One has a white muff, the other a doll. Behind them at right, more people crowd the path.",
+    "title": "La Promenade",
+    "dateDisplay": "1874–1876",
+    "year": 1874,
+    "collectionURL": "https://artsandculture.google.com/asset/la-promenade-pierre-auguste-renoir/mwG4p8dggCS1cA"
   },
   "wikidata-Q18683417": {
     "tags": [
@@ -7710,11 +7732,12 @@
   },
   "wikidata-Q19895041": {
     "tags": [
-      "everyday-life",
+      "figure",
+      "interior",
       "nsfw",
       "nude"
     ],
-    "caption": "A blonde woman sits with crossed legs on layered rugs, wearing a sheer wrap and gold jewelry. A bare-breasted woman kneels beside her with a chain in her hands, while a dark-haired woman in pale sleeves sits at the right. A fourth figure faces away beside a decorated chest in the dim background.",
+    "caption": "A blonde woman in a thin, see-through garment sits among patterned rugs, wearing gold earrings and anklets. At the left a bare-breasted woman crouches, holding a thin stick and a chain. A woman with long dark hair sits at the right, and in the shadows behind her a fourth sits on a painted chest with her back turned.",
     "title": "Parisiennes in Algerian Costume or Harem",
     "dateDisplay": "1872",
     "year": 1872,
@@ -9577,7 +9600,7 @@
       "landscape",
       "religious"
     ],
-    "caption": "Christ sits alone on a rock, leaning forward with his hands tightly clasped and his gaze lowered. A dark blue mantle covers his red robe, leaving his bare feet visible. Angular grey stones fill the foreground beneath a pale sky streaked with pink near the horizon.",
+    "caption": "Christ sits alone on a rock, leaning forward with his hands tightly clasped and his gaze lowered. A dark blue mantle hangs over his red robe, and his feet are bare. Angular grey stones lie all around him, beneath a pale sky that is brightest behind him.",
     "dateDisplay": "1872",
     "year": 1872,
     "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8448"
@@ -14878,9 +14901,13 @@
   },
   "wikidata-Q3794660": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "group-portrait",
+      "interior",
+      "work"
     ],
-    "caption": "Men examine cotton samples, read a newspaper and work at a desk in a busy trading office. The white cotton spread across the long table leads the eye into the room, linking the separate figures within Degas’s sharply angled view."
+    "caption": "Fourteen men, most in dark suits, fill a long office with green walls and a glazed partition. White cotton is heaped on a table that runs back into the room. In the foreground an old man in a top hat and spectacles pulls at a tuft of it. Behind him a seated man reads a newspaper, and at right a man in shirtsleeves bends over a desk piled with books and papers.",
+    "collectionURL": "https://musee.pau.fr/fr/notice/878-1-2-un-bureau-de-coton-a-la-nouvelle-orleans-a34ae3d8-633e-455e-a682-078068a34fa4"
   },
   "wikidata-Q3795194": {
     "tags": [
@@ -18938,10 +18965,12 @@
   },
   "wikidata-Q6382435": {
     "tags": [
+      "architecture",
       "landscape"
     ],
-    "caption": "A suspension bridge on a massive stone pier crosses the Seine from the left towards a sunlit riverside village, its dark iron cables and railings set against blue sky and white clouds. On the far bank, cream houses with grey roofs and shutters stand above a green slope, with small boats drawn up at the water's edge. Near the pier, a man in black stands in a green rowing boat with two seated passengers in straw hats.",
-    "movement": "Impressionism"
+    "caption": "A suspension bridge on a tall stone pier runs from the left edge across a river to a village on the far bank. Pale houses stand above a grassy slope, with small boats along the water's edge. Near the pier, a figure in black stands in a green boat with two seated passengers in hats.",
+    "movement": "Impressionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/437680"
   },
   "wikidata-Q63871952": {
     "tags": [
@@ -19121,9 +19150,11 @@
   },
   "wikidata-Q6609114": {
     "tags": [
-      "historical"
+      "historical",
+      "night"
     ],
-    "caption": "Copernicus, in a fur-trimmed dark green robe, half-kneels on a wooden tower roof at night and gazes up at the stars, his right hand raised and a pair of dividers in his left. Beside him a board bears a chart of concentric orbits, with books, papers and a lantern on the boards nearby. The brick towers of Frombork cathedral rise beyond the balustrade at the left, and a long wooden instrument angles up into the sky at the right."
+    "caption": "Copernicus, in a fur-trimmed dark green robe, half-kneels on a wooden platform at night and gazes upward, his right hand raised and a pair of dividers in his left. Beside him a board bears a chart of concentric orbits, with a lantern, books and papers around him. The brick gable and spires of Frombork cathedral rise beyond the balustrade at the left, and the long wooden arms of an instrument cross against the starry sky at the right.",
+    "collectionURL": "https://maius.uj.edu.pl/en-GB/muzeum/media/-/journal_content/com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_icufjOMThWs0/757592/62577141"
   },
   "wikidata-Q6609268": {
     "tags": [
@@ -19497,16 +19528,20 @@
   "wikidata-Q7200240": {
     "tags": [
       "cityscape",
+      "family",
       "portrait"
     ],
-    "caption": "Ludovic-Napoléon Lepic, bearded, in a top hat and grey coat with a cigar in his mouth and an umbrella under his arm, strides across the Place de la Concorde with his two small daughters in grey coats and black hats and a lean grey dog. At the far left a man in a top hat, perhaps the playwright Ludovic Halévy, is cut off by the edge of the canvas, while behind them a carriage and a rider cross the wide, empty square in front of a long stone wall."
+    "caption": "Ludovic-Napoléon Lepic, bearded, in a top hat and long grey coat, crosses a wide, almost empty square with a cigar in his mouth and an umbrella under his arm. He faces right. His two young daughters, in grey coats and black hats, and a lean dog all face left. At the far left a man in a top hat, holding a cane, is cut off by the edge of the canvas. Behind them are a carriage, a rider and a long pale wall.",
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/29681"
   },
   "wikidata-Q720602": {
     "tags": [
-      "landscape"
+      "landscape",
+      "night"
     ],
-    "caption": "Painted almost entirely in pale and deep blues, the view looks across the Thames to the dark band of the Chelsea shore, where small pale lights glint and the tower of Chelsea Old Church rises at the right. A low, dark barge lies on the water at left, and in the foreground a lone fisherman in a hat stands at the water's edge, a long thin rod angled towards the barge. A small dark panel at the bottom centre holds a butterfly mark.",
-    "movement": "Tonalism"
+    "caption": "A wide river in bands of pale and deep blue, with a dark, low shoreline beyond. Small lights dot the far bank and streak the water, and a square tower at the right casts a long reflection. A dark barge lies low in the water at left. On the near shore stands a thin, faint figure in a brimmed hat, holding a slender pole, with a strip of cloth or net trailing behind. A small dark panel at the bottom edge bears a butterfly mark.",
+    "movement": "Tonalism",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/whistler-nocturne-blue-and-silver-chelsea-t01571"
   },
   "wikidata-Q7232280": {
     "tags": [
@@ -19919,9 +19954,11 @@
   },
   "wikidata-Q8067460": {
     "tags": [
-      "historical"
+      "historical",
+      "work"
     ],
-    "caption": "On the left the royal family, headed by King Sigismund, gathers with richly dressed courtiers beneath a red canopy, a white dog at their feet. A bishop in a white mitre stands near the centre. On the right, workmen in rough clothes haul on ropes and heave on wooden handles beside a great bronze bell, while others climb the timber frame above, under the direction of the bell-founder Hans Behem; castle towers and roofs rise in the background."
+    "caption": "On the left King Sigismund stands under a dark red canopy, with Queen Bona seated beside him among children and courtiers. A jester in orange and gold sprawls on the red-carpeted steps. Near the centre are clergy, one in a tall gold mitre. On the right, workmen strain at ropes and wooden handles around a huge bronze bell beneath a timber frame. Towers and long roofs rise behind.",
+    "collectionURL": "https://cyfrowe.mnw.art.pl/pl/zbiory/446822"
   },
   "wikidata-Q80869": {
     "tags": [
@@ -20896,8 +20933,9 @@
     "tags": [
       "mythological"
     ],
-    "caption": "Proserpine, with masses of wavy dark auburn hair and a long blue-green silk robe, turns her head to one side and holds up a pomegranate, broken open to show its red seeds; her other hand grips her wrist. Behind her a square of pale light falls on the dark wall, a sprig of ivy curls in at the left, and a small gold incense burner gives off a wisp of smoke at the lower left. A panel of verse is set in the top right corner, and a scroll with the painter's name lies along the lower left.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "caption": "A woman with thick, wavy dark auburn hair, in a loose blue-green robe, bows her head a little and gazes off to the left. She holds a pomegranate, split to show its red seeds, and her other hand grips her wrist. Behind her a patch of pale light falls on a dark wall crossed by ivy. A gold incense burner smokes faintly at the lower left, above a small scroll with the painter's name. A sheet of verse is at the top right.",
+    "movement": "Pre-Raphaelite Brotherhood",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/rossetti-proserpine-n05064"
   },
   "wikidata-Q98113753": {
     "tags": [
@@ -21135,7 +21173,7 @@
       "everyday-life",
       "seascape"
     ],
-    "caption": "Four children wade in the shallows of a calm beach, an older child carrying a baby on its back, beside a small toy sailboat floating in front of them.",
+    "caption": "Four bare-legged children stand in shallow water at the edge of the sea, looking down. A boy in a dark cap leans forward with a small child in a white cap on his back. A child at right holds a long, twiggy branch, and another stands at left with both hands together in front of the body. A toy sailing boat floats between them, and small waves break behind.",
     "title": "Children of the Sea",
     "artist": "Jozef Israëls",
     "artistSort": "Israëls, Jozef",
@@ -21830,7 +21868,7 @@
       "figure",
       "literary"
     ],
-    "caption": "A young woman in profile stands against a dark grey ground, one hand at her cheek, a yellow-brown shawl over her head and a long grey-blue skirt falling to the floor.",
+    "caption": "A red-haired young woman stands in profile, facing right, against a dark grey ground. A yellow-brown shawl covers her head and shoulders, and she raises one hand to the side of her face. Her long grey-blue skirt falls to a brown floor.",
     "title": "‘Arrangement in Yellow and Gray’: Effie Deans",
     "artist": "James McNeill Whistler",
     "artistSort": "Whistler, James McNeill",
