@@ -5441,7 +5441,7 @@
       "everyday-life",
       "narrative"
     ],
-    "caption": "A young woman with red-gold hair, in a violet dress and a sheer striped scarf with fringed ends, stands under a dark, ivy-hung arch with a sunlit garden beyond. One hand is raised to the scarf at her chest and she looks down to one side. Behind her at the right a dark-haired man bends his head low, his face hidden. Pink petals lie scattered on the stone floor.",
+    "caption": "A young woman with red-gold hair, in a violet dress and a sheer striped scarf with fringed ends, stands in a dark, ivy-hung arbour with a sunlit garden beyond. One hand is raised to the scarf at her chest and she looks down to one side. Behind her at the right a dark-haired man bends his head low, his face in deep shadow. Pink petals lie scattered on the stone floor.",
     "dateDisplay": "1855–56",
     "year": 1855,
     "movement": "Pre-Raphaelitism",
@@ -7891,10 +7891,11 @@
   },
   "wikidata-Q1986597": {
     "tags": [
+      "interior",
       "religious"
     ],
     "movement": null,
-    "caption": "Mary, in a red dress with an olive-gold sleeve and a blue cloth over her knees, sits looking down at the Child on her lap. He leans into her, one hand at her neckline, and looks out at the viewer. She holds his back with one hand and his foot with the other. Behind her, jars and a bottle stand on a shelf in a dark room.",
+    "caption": "Mary, in a red dress with an olive-gold sleeve and a blue cloth over her knees, sits looking down at the naked Child on her lap. He leans into her, one hand at her neckline, and looks out at the viewer. She holds his back with one hand and his foot with the other. Behind her, jars and a bottle stand on a shelf in a dark room.",
     "title": "Madonna d'Orleans",
     "dateDisplay": "c. 1506–1507",
     "year": 1506,
@@ -10709,14 +10710,13 @@
   },
   "wikidata-Q2535486": {
     "tags": [
-      "family",
       "religious"
     ],
     "dateDisplay": "c. 1507",
     "year": 1507,
     "collection": "Alte Pinakothek, Bavarian State Painting Collections",
     "collectionURL": "https://www.sammlung.pinakothek.de/de/artwork/k2xnB69xPd",
-    "caption": "Mary, in a blue mantle over a pink dress, holds the naked Christ Child against her, her cheek pressed to his. Her eyes are lowered, while the child's gaze goes out of the picture. Behind them, low on each side, lie water, hills and pale buildings under a clear blue sky.",
+    "caption": "Mary, in a dark mantle over a pink dress, holds the naked Christ Child against her, her nose and lips touching his cheek. Her eyes are lowered, while the Child's gaze goes out of the picture. Behind them, low on each side, lie water, hills and pale buildings under a clear sky.",
     "movement": "High Renaissance"
   },
   "wikidata-Q2535563": {
@@ -13302,13 +13302,15 @@
   "wikidata-Q326887": {
     "tags": [
       "animals",
-      "everyday-life",
       "figure",
+      "historical",
       "interior",
-      "military"
+      "military",
+      "narrative"
     ],
     "caption": "A young woman in a shining white dress, a red bow tied on her sleeve, leans against a soldier in a black uniform, her head bowed. One of her hands rests on the door handle; his arm reaches past her to the edge of the door. A small black dog with a red ribbon sits up by his boots, and a framed print hangs on the green wall behind them.",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "movement": "Pre-Raphaelite Brotherhood",
+    "collectionURL": "https://www.liverpoolmuseums.org.uk/artifact/black-brunswickers"
   },
   "wikidata-Q3275305": {
     "tags": [
@@ -15504,7 +15506,7 @@
     "dateDisplay": "c. 1539–1540",
     "year": 1539,
     "collectionURL": "https://capodimonte.cultura.gov.it/correggio-parmigianino-capodimonte/",
-    "caption": "Lucretia, seen in profile against a black background, tips her head back and looks upward with her lips parted. Her golden hair is braided and strung with pearls. One breast is bare, and silvery drapery with a broad gold band crosses her body to a round clasp at her shoulder. Her hand grips a dagger with an ornate gold hilt."
+    "caption": "Lucretia, seen in profile against a black background, tips her head back and looks upward with her lips parted. Her golden hair is braided and strung with pearls. One breast is bare, and silvery drapery with a broad gold band crosses her body to an oval clasp at her shoulder. Her hand grips a dagger with an ornate gold hilt."
   },
   "wikidata-Q3842290": {
     "tags": [
@@ -16767,7 +16769,7 @@
       "cityscape"
     ],
     "collectionURL": "https://museum.wales/collections/online/object/8a1e055e-3ab2-38ba-9f30-bb61ac94c5cc",
-    "caption": "The church and tower of San Giorgio Maggiore stand in dark silhouette against a blazing orange and yellow sunset, their reflection broken across the water.",
+    "caption": "The tower and dome of San Giorgio Maggiore stand at left in dark silhouette against an orange and yellow sunset that turns blue at the top. The tower's reflection breaks into dark strokes across the orange water, and faint domed shapes show through the haze at right.",
     "movement": "Impressionism"
   },
   "wikidata-Q3947292": {
@@ -16981,7 +16983,7 @@
     ],
     "collection": "Atkinson Art Gallery",
     "collectionURL": "https://artuk.org/discover/artworks/lilith-65854",
-    "caption": "A nude woman with long red-gold hair stands in a dark forest, a great snake coiled around her body and legs, its head on her shoulder as she lowers her face towards it."
+    "caption": "A nude woman with very long red-gold hair stands on grass in a dark forest, a great snake coiled around her hips and legs. Its head lies on her shoulder, and she lowers her face towards it with downcast eyes. One raised hand holds a loop of the snake tangled in her hair."
   },
   "wikidata-Q3993020": {
     "tags": [
@@ -17127,8 +17129,8 @@
       "animals",
       "military"
     ],
-    "collectionURL": "https://artsandculture.google.com/asset/RAHHXrpeZGsYyw",
-    "caption": "A great pyramid of bleached human skulls rises from a parched desert plain, crows perching on it and wheeling overhead, with dead trees and a ruined town in the distance."
+    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8391",
+    "caption": "A great pyramid of bleached human skulls rises from a parched plain, black birds perching on it and wheeling overhead, with bare trees around it and a ruined town in the distance at right."
   },
   "wikidata-Q4095553": {
     "tags": [
@@ -17266,14 +17268,14 @@
     "year": 1873,
     "movement": "Pre-Raphaelite",
     "collectionURL": "https://liverpoolmuseums.org.uk/artifact/beguiling-of-merlin",
-    "caption": "Under flowering hawthorn, Nimue in a clinging blue-grey robe, snakes in her hair and a book held open in her hands, looks back at the enchanted Merlin, who slumps helplessly against a tree."
+    "caption": "Under flowering hawthorn, Nimue stands barefoot in a clinging blue-grey robe, snakes in her hair and an open book raised in her hands. She turns her head to look down at Merlin, who lies slumped among the branches in dark robes, his hands hanging limp."
   },
   "wikidata-Q4193277": {
     "tags": [
       "landscape"
     ],
     "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8416/",
-    "caption": "Slender birches blaze yellow and orange on a sunny slope at left, and a dark, still stream winds through brown meadows towards distant fields and a few farm buildings under a blue sky with white cloud."
+    "caption": "Slender birches blaze yellow and orange on a sunny slope at left, and a still stream, dark in front and pale blue farther off, winds through brown meadows towards distant fields and a few farm buildings under a blue sky with white cloud."
   },
   "wikidata-Q4195595": {
     "tags": [
@@ -17293,7 +17295,7 @@
     ],
     "movement": "Pre-Raphaelite",
     "collectionURL": "https://artuk.org/discover/artworks/isabella-and-the-pot-of-basil-36528",
-    "caption": "A dark-haired woman in a sheer white gown leans her head and arms around a large patterned pot of basil on an inlaid stand draped with embroidered cloth, a small skull worked into the pot's side."
+    "caption": "A barefoot, dark-haired woman in a sheer white gown rests her head against a large patterned pot of basil, one arm around it and her hair spilling over its side. A skull sits under the pot's handle. The pot stands on an embroidered cloth over an inlaid wooden stand."
   },
   "wikidata-Q4231515": {
     "tags": [
@@ -17308,7 +17310,7 @@
     ],
     "dateDisplay": "July 1890",
     "collectionURL": "https://vangoghmuseum.nl/en/collection/s0195V1962",
-    "caption": "Twisting blue tree trunks and roots crowd a long canvas of ochre earth, with green leaves and dashes of red, yellow and white.",
+    "caption": "Twisting blue tree trunks and roots crowd a long canvas of ochre earth, with clumps of green leaves and dashes of rust red and pale yellow.",
     "movement": "Post-Impressionism"
   },
   "wikidata-Q427390": {
@@ -17444,12 +17446,11 @@
   },
   "wikidata-Q4375073": {
     "tags": [
-      "mythological",
-      "nude"
+      "mythological"
     ],
     "collection": "Private collection (USA)",
     "collectionURL": "https://www.wikidata.org/wiki/Q4375073",
-    "caption": "A winged young man carries a woman in his arms up into a pale sky above rocky peaks; her eyes are closed, her arms crossed over her chest and her head resting against his neck, while violet drapery swirls around them.",
+    "caption": "A winged young man holds a woman in his arms in mid-air, in front of rocky peaks. Her eyes are closed, her arms are crossed over her chest and her head rests against his neck. Small butterfly wings with dark eye-spots show at her back, and violet drapery swirls around them both.",
     "movement": "academic art"
   },
   "wikidata-Q4385510": {
@@ -17459,7 +17460,7 @@
     "dateDisplay": "September 1889",
     "collection": "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0168V1962",
-    "caption": "Under a streaked yellow and blue sky, the Virgin in a blue hood and cloak spreads her arms wide behind the slumped body of the dead Christ, whose red-haired head lolls against her; a dark rock rises at the right."
+    "caption": "Under a streaked yellow and blue sky, the Virgin in a blue hood and cloak leans from behind over the slumped body of the dead Christ, her arms spread wide. His head, with red hair and beard, lolls against her, and a dark rock rises at the right."
   },
   "wikidata-Q4396378": {
     "tags": [
@@ -17484,7 +17485,7 @@
       "theatre"
     ],
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/lola-de-valence-710",
-    "caption": "A dancer stands on bare boards in a white lace mantilla and shawl, a full black skirt patterned with red and yellow flowers and edged with red pompoms, a half-open fan in her hand and pink slippers on her feet; behind her are the backs of stage flats, and through a gap at right, tiers of theatre boxes."
+    "caption": "A dancer stands on bare boards in a white lace mantilla and shawl, a full black skirt patterned with red and yellow flowers and edged with red pompoms, a half-open fan in her hand and laced slippers on her feet; behind her are the backs of stage flats, and through a gap at right, tiers of theatre boxes."
   },
   "wikidata-Q4429116": {
     "tags": [
@@ -17539,7 +17540,7 @@
     "dateDisplay": "c. 1744",
     "collection": "Gemäldegalerie Alte Meister, Staatliche Kunstsammlungen Dresden",
     "collectionURL": "https://skd-online-collection.skd.museum/Details/Index/451033",
-    "caption": "A young maid in a pink cap, a golden-brown bodice, a grey skirt and a long white apron walks to the right in profile, carefully carrying a black tray with a glass of water and a porcelain cup of chocolate on a saucer."
+    "caption": "A young woman in a lace-trimmed pink cap, golden-brown bodice, grey skirt and long white apron is seen full length in profile, facing right. She holds a dark tray with a glass of water and a patterned porcelain cup of chocolate in a silver holder."
   },
   "wikidata-Q4458429": {
     "tags": [
@@ -17596,8 +17597,8 @@
       "supernatural"
     ],
     "collection": "State Tretyakov Gallery, Moscow",
-    "collectionURL": "https://www.tretyakovgallery.ru/en/collection/tsarevna-lebed/",
-    "caption": "A pale young woman in a towering jewelled headdress and a gauzy veil looks back over her shoulder as her body dissolves into great white swan's wings on dark water; behind her, at upper left, a dusky island with a glowing castle."
+    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8395",
+    "caption": "A pale young woman in a towering jewelled headdress and a gauzy, lace-edged veil turns her head to look out with large eyes, one ringed hand raised to the veil. Great white swan's wings spread around her over dark water. At upper left, a dark rocky island is topped with glowing orange-red shapes."
   },
   "wikidata-Q45130": {
     "tags": [
@@ -17608,7 +17609,7 @@
     "year": 1669,
     "collection": "Städel Museum, Frankfurt am Main",
     "collectionURL": "https://sammlung.staedelmuseum.de/en/work/the-geographer",
-    "caption": "A long-haired young man in a blue robe leans over a table spread with a map and a heavy patterned rug, a pair of dividers in his hand, and looks out of a leaded window; a globe stands on the cupboard behind him and a framed map hangs on the wall.",
+    "caption": "A long-haired man in a blue robe edged with orange-red leans over a table, a pair of dividers in his hand, and looks towards a leaded window. A large pale sheet and a heavy patterned rug cover the table. A globe stands on the cupboard behind him and a framed map hangs on the wall.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q4531523": {
@@ -17735,7 +17736,7 @@
     ],
     "collection": "Finnish National Gallery / Ateneum Art Museum",
     "collectionURL": "https://kokoelma.kansallisgalleria.fi/en/object/396251",
-    "caption": "Two boys carry a fair-haired angel in white on a wooden stretcher along a dirt path by the water; the angel sits hunched with a bandage over her eyes and a few white flowers in her hand, a red mark on one wing, while the boy behind stares out at us.",
+    "caption": "Two boys carry a fair-haired angel in white on a wooden stretcher along a dirt path near water. The angel sits hunched, barefoot, with a bandage over her eyes, a few white flowers in one hand and a red mark on one wing. The boy behind looks out at us.",
     "movement": "Symbolism"
   },
   "wikidata-Q472037": {
@@ -18267,7 +18268,7 @@
     "title": "Slave Market in Ancient Rome",
     "dateDisplay": "c. 1884",
     "collectionURL": "https://www.hermitagemuseum.org/digital-collection/37946?lng=en",
-    "caption": "On a wooden platform before a red brick wall, a balding dealer in a yellow toga stretches a hand toward a crowd raising their arms below, beside a naked young woman in a leaf wreath who lifts an arm to her brow; another naked woman sits at right hugging her knees, near a figure in black holding a child.",
+    "caption": "On a wooden platform before a red brick wall, a balding man in a yellow toga holds out an open hand beside a naked young woman in a leaf wreath, who lifts a forearm across her brow. At right another naked woman sits hugging her knees, near a figure in black holding a child. Below, a crowd stretches up its arms.",
     "movement": "academic art"
   },
   "wikidata-Q538243": {
@@ -18353,11 +18354,12 @@
       "animals",
       "landscape",
       "music",
+      "night",
       "nsfw",
       "nude"
     ],
     "collectionURL": "https://www.moma.org/collection/works/79277",
-    "caption": "A nude woman with long dark hair reclines on a red-brown sofa in the middle of a dense jungle, one arm stretched out. Around her, two big cats peer from the leaves, an elephant is half-hidden behind flowers, a dark figure in a striped skirt plays a pipe, and a full moon shines above orange fruit, birds and large pale blossoms.",
+    "caption": "A nude woman with long dark hair reclines on a sofa at the left of a dense jungle, one arm stretched out. Two lions stare out from the leaves, an elephant is half hidden behind flowers, and a musician in a striped skirt plays a pipe. A full moon shines above orange fruit, birds and large blossoms.",
     "movement": "naïve art"
   },
   "wikidata-Q552040": {
@@ -18430,7 +18432,7 @@
       "landscape"
     ],
     "collectionURL": "https://www.kunstmuseum.nl/nl/collectie/de-grijze-boom",
-    "caption": "A tree's long, dark, curving branches spread across the whole canvas, and short, blocky strokes of pale grey and white fill the sky between them and the ground below."
+    "caption": "A tree's long, dark, curving branches reach from one side of the canvas to the other, and blocky strokes of pale grey and white fill many of the gaps between them and much of the ground below."
   },
   "wikidata-Q560057": {
     "tags": [
@@ -19969,10 +19971,11 @@
   },
   "wikidata-Q734082": {
     "tags": [
+      "everyday-life",
       "seascape",
       "sport"
     ],
-    "caption": "White racing yachts cross green-blue water on the right, while people sit and stand on a pebble beach at left. In the foreground a woman holding a white parasol sits beside a man in grey, and a blue boat lies at the water's edge with its sail hanging loose. Beyond, a villa on a green hill, a church spire and a row of houses line the shore under a sky of broken white cloud.",
+    "caption": "White-sailed racing yachts cross green-blue water on the right, while people sit and stand on a pebble beach at left. In the foreground a woman with a white parasol sits beside a man in grey, and a blue boat lies at the water's edge with its sail hanging loose. Beyond, a villa on a green hill, a church spire and a row of houses line the shore under a sky of broken white cloud.",
     "movement": "Impressionism",
     "collectionURL": "https://www.metmuseum.org/art/collection/search/437136"
   },
