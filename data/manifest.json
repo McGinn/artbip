@@ -6,7 +6,7 @@
       "artist" : "Jean Léon Gérôme",
       "artistDeathYear" : 1904,
       "artistSort" : "Gérôme, Jean Léon",
-      "caption" : "Gérôme stages the Circus Maximus at full gallop, chariots blurred with dust while the crowded stands and Egyptian obelisk anchor the vast architectural sweep.",
+      "caption" : "Teams of horses gallop from the left through clouds of dust, their chariot drivers leaning forward or raising whips. The leader, in green, passes three tall columns with rounded gold tops. An obelisk stands behind them. Packed stands and arcaded buildings rise at left.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/100350",
       "dateDisplay" : "1876",
@@ -41,7 +41,10 @@
         "sitelinks" : 3
       },
       "tags" : [
-        "everyday-life"
+        "animals",
+        "architecture",
+        "historical",
+        "sport"
       ],
       "title" : "Chariot Race",
       "wikidata" : "Q20275999",
@@ -51,7 +54,7 @@
       "artist" : "Martin Johnson Heade",
       "artistDeathYear" : 1904,
       "artistSort" : "Heade, Martin Johnson",
-      "caption" : "White magnolia blossoms and glossy leaves rest on folds of blue-green velvet. Heade gives the petals a smooth, almost waxy finish, setting their pale curves against the darker cloth and plain brown background.",
+      "caption" : "Four white magnolias, one wide open and the others still partly or fully closed, lie among glossy green leaves on dark blue-green velvet. The cloth hangs in folds at left, two cut branches point to the right, and the background is plain brown.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/100829",
       "dateDisplay" : "1885–95",
@@ -225,7 +228,7 @@
       "artist" : "Frédéric Bazille",
       "artistDeathYear" : 1870,
       "artistSort" : "Bazille, Frédéric",
-      "caption" : "A young painter turns to meet the viewer's gaze, his loaded palette catching the only bright color in an otherwise somber, deeply shadowed composition.",
+      "caption" : "A bearded young man in a dark waistcoat and white shirt stands side-on against a dark background, his eyes turned to the viewer. He holds a large palette dabbed with red, yellow, white, blue and green, and a bunch of brushes. His nearer hand grips one more thin handle.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/110661",
       "dateDisplay" : "1865–66",
@@ -539,7 +542,7 @@
       "artist" : "Berthe Morisot",
       "artistDeathYear" : 1895,
       "artistSort" : "Morisot, Berthe",
-      "caption" : "A woman glimpsed from behind at her dressing table dissolves into feathery, near-abstract strokes of silvery white and blue, intimacy rendered as pure brushwork.",
+      "caption" : "A woman in a white off-the-shoulder dress and a black neck ribbon, seen from behind, lifts one arm to her pinned-up blonde hair. A tall mirror slants at the left, beside a table with flowers and a glass jar. Loose, feathery strokes of grey, white, blue and pink fill the background.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/11723",
       "dateDisplay" : "1875–80",
@@ -574,11 +577,13 @@
         "sitelinks" : 3
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "figure",
+        "interior"
       ],
       "title" : "Woman at Her Toilette",
       "wikidata" : "Q20268114",
-      "year" : 1870
+      "year" : 1875
     },
     {
       "artist" : "Tosa Mitsuoki",
@@ -672,7 +677,7 @@
       "artist" : "Hilaire Germain Edgar Degas",
       "artistDeathYear" : 1917,
       "artistSort" : "Degas, Hilaire Germain Edgar",
-      "caption" : "A milliner studies an orange-brown hat in her hands, surrounded by displays of pink, cream, green and blue headwear. Loose strokes build the shop around her sober olive dress.",
+      "caption" : "A red-haired woman in an olive-green dress and a long tan glove sits at a table and holds up an orange hat. Five more hats are displayed beside her, among them a pale pink one with an ochre bow, a tan one with long green ribbons and a pale blue one in front.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/14572",
       "dateDisplay" : "1879-86",
@@ -707,7 +712,8 @@
         "sitelinks" : 11
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior"
       ],
       "title" : "The Millinery Shop",
       "wikidata" : "Q3874376",
@@ -717,7 +723,7 @@
       "artist" : "Edgar Degas",
       "artistDeathYear" : 1917,
       "artistSort" : "Degas, Edgar",
-      "caption" : "An elderly man in black sits with a newspaper across his lap and one hand raised to his chin, while a girl in a black dress stands behind his chair, her hand on its back.",
+      "caption" : "An elderly man in black sits sideways in a chair, a newspaper spread in one hand. His other hand, raised below his chin, holds what looks like a cigarette or cigar. A girl in a black dress and cape with a white collar stands behind him, her hands on the chair back. Both look out, across a round table scattered with papers.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/14574",
       "dateDisplay" : "1875–76",
@@ -753,6 +759,7 @@
       "tags" : [
         "family",
         "group-portrait",
+        "interior",
         "portrait"
       ],
       "title" : "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
@@ -762,7 +769,7 @@
       "artist" : "Édouard Manet",
       "artistDeathYear" : 1883,
       "artistSort" : "Manet, Édouard",
-      "caption" : "A woman absorbed in a magazine sits before dappled greenery, her black hat and coat cut in broad, confident strokes against the sketchy garden behind her.",
+      "caption" : "A young woman in a black hat, dark coat and pale ruffled collar holds up a magazine on a wooden bar with both gloved hands. A glass of beer stands on a pale tabletop at the left. Behind her are dabs of green foliage and red flowers.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/14591",
       "dateDisplay" : "1880–82",
@@ -796,8 +803,7 @@
         "museumHighlight" : true
       },
       "tags" : [
-        "everyday-life",
-        "interior"
+        "everyday-life"
       ],
       "title" : "Woman Reading",
       "year" : 1880
@@ -806,7 +812,7 @@
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "Fishing boats beached on shingle anchor a wide grey-and-turquoise seascape, the clouded sky given as much weight as the water below it.",
+      "caption" : "Three men stand by dark boats at the left of a pale, stony beach. Beyond them a couple sit close to the water, the man raising a telescope, and a bright blue boat lies further right. Brown-sailed boats float on a turquoise bay under a wide, cloudy grey sky.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/14598",
       "dateDisplay" : "1867",
@@ -841,6 +847,7 @@
         "sitelinks" : 8
       },
       "tags" : [
+        "everyday-life",
         "seascape"
       ],
       "title" : "The Beach at Sainte-Adresse",
@@ -851,7 +858,7 @@
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "Two young women walk along the flowered cliff at Pourville, one beneath a red parasol. The headland cuts into a blue-green sea dotted with small sailboats.",
+      "caption" : "Two women stand on a flowery clifftop, one beneath a red parasol, with a blue-green sea and small sailboats beyond them. White clouds drift across a blue sky, and a dark rock face rises at the right edge.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/14620",
       "dateDisplay" : "1882",
@@ -886,6 +893,7 @@
         "sitelinks" : 7
       },
       "tags" : [
+        "landscape",
         "seascape"
       ],
       "title" : "Cliff Walk at Pourville",
@@ -1207,7 +1215,7 @@
       "artist" : "Paul Cezanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cezanne, Paul",
-      "caption" : "Terracotta rooftops and a factory's plume of smoke give way to a broad band of cobalt bay and hazy mountains, built from Cezanne's characteristic parallel strokes.",
+      "caption" : "Orange-red roofs and tall chimneys stand among green trees, one chimney trailing white smoke. Beyond them a wide blue bay stretches to a range of grey-blue and violet hills under a streaky blue-green sky.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/16487",
       "dateDisplay" : "c. 1885",
@@ -1245,13 +1253,13 @@
         "seascape"
       ],
       "title" : "The Bay of Marseille, Seen from L'Estaque",
-      "year" : 1880
+      "year" : 1885
     },
     {
       "artist" : "Édouard Manet",
       "artistDeathYear" : 1883,
       "artistSort" : "Manet, Édouard",
-      "caption" : "Soldiers jeer at a seated, thorn-crowned Christ against near-total blackness, the composition's flattened, almost collaged figures scandalizing Manet's own contemporaries.",
+      "caption" : "Christ sits facing us with bound wrists, a white cloth over his lap and blood on his brow beneath a crown of thorns. Three men surround him against a black background. One kneels with a reed, a bearded man in a helmet looks down, and a third, in an orange headscarf and animal skin, holds up a dusky pink-brown robe.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/16499",
       "dateDisplay" : "1865",
@@ -1286,6 +1294,7 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "narrative",
         "religious"
       ],
       "title" : "Jesus Mocked by the Soldiers",
@@ -1340,7 +1349,7 @@
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "Steam and smoke billow beneath the iron-and-glass train shed as a locomotive idles at the platform, the whole scene rendered in a haze of blue-grey vapor.",
+      "caption" : "A dark locomotive faces us under an iron-and-glass station roof, behind a low wooden barrier. Blue-grey steam pours from its chimney and spreads across the right side of the roof. People crowd the platform beside it. At left a man stands by the tracks, with dark wagons and white steam beyond.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/16571",
       "dateDisplay" : "1877",
@@ -1744,7 +1753,7 @@
       "artist" : "William Holman Hunt",
       "artistDeathYear" : 1910,
       "artistSort" : "Hunt, William Holman",
-      "caption" : "Christ stretches in his carpenter's workshop at day's end, his shadow falling across the tool rack as a cross, the painting's obsessive Pre-Raphaelite detail turning a genre scene into prophecy.",
+      "caption" : "Christ, bare-chested with a white cloth wrapped round his hips, stretches his arms wide in a carpenter's shop strewn with wood shavings. His shadow falls across tools hanging on the wall and suggests a cross. Mary kneels at an open chest with her back to us, looking up at the shadow.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/260424",
       "dateDisplay" : "1873-74",
@@ -1779,7 +1788,10 @@
         "sitelinks" : 13
       },
       "tags" : [
-        "religious"
+        "interior",
+        "narrative",
+        "religious",
+        "work"
       ],
       "title" : "The Shadow of Death",
       "wikidata" : "Q949567",
@@ -2143,7 +2155,7 @@
       "artist" : "Winslow Homer",
       "artistDeathYear" : 1910,
       "artistSort" : "Homer, Winslow",
-      "caption" : "Vivid blue and red hoop skirts pop against a dark screen of trees as a foursome pauses mid-game, Homer's crisp figure drawing carrying the whole composition.",
+      "caption" : "Three women in long, full skirts stand on a croquet lawn in front of dark foliage, one in blue, one in red over white, one in brown. Between them a man in a straw hat kneels and reaches towards a yellow ball. The woman in blue holds a mallet and raises her other hand to her hat.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/44018",
       "dateDisplay" : "1866",
@@ -2493,7 +2505,7 @@
       "artist" : "James McNeill Whistler",
       "artistDeathYear" : 1903,
       "artistSort" : "Whistler, James McNeill",
-      "caption" : "A hazy gold moon hovers over a nearly monochrome blue-grey harbor, Whistler reducing boats and shoreline to whispered silhouettes in a meditation on tonal harmony.",
+      "caption" : "A low orange moon, crossed by a grey stroke, hangs over a dim grey-green stretch of water. Small dark boats blur into the water at left. Along the far shores are shadowy shapes and tiny points of yellow and orange light.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/56905",
       "dateDisplay" : "1872",
@@ -3201,7 +3213,7 @@
       "artist" : "Eugène Delacroix",
       "artistDeathYear" : 1863,
       "artistSort" : "Delacroix, Eugène",
-      "caption" : "Delacroix whips riders, rearing horses, and snarling lions into a single writhing mass of struggle beneath a churning, storm-lit sky.",
+      "caption" : "Men with spears and swords fight two lions on open ground below dark green hills and a cloudy sky. On the left, one lion claws the back of a fallen pale horse. On the right, a maned lion crouches over a man in dark red and roars at two hunters on foot. Behind them, a rider in a red cloak sits on a brown horse with one foreleg raised.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/81505",
       "dateDisplay" : "1860–61",
@@ -3236,7 +3248,8 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "everyday-life"
+        "animals",
+        "hunting"
       ],
       "title" : "Lion Hunt",
       "wikidata" : "Q17318501",
@@ -3246,7 +3259,7 @@
       "artist" : "Édouard Manet",
       "artistDeathYear" : 1883,
       "artistSort" : "Manet, Édouard",
-      "caption" : "Manet blurs the racehorses into onrushing streaks of paint, flattening the crowd along the rail into a dark frieze that heightens the sense of speed.",
+      "caption" : "Six jockeys in coloured caps gallop straight towards us down a green track, with dust around the horses' legs. A dense crowd is packed behind the fence on the left, and more spectators line the right. A pole topped by a ring stands on the left, against green hills and a cloudy sky.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/81533",
       "dateDisplay" : "1866",
@@ -3281,7 +3294,9 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "everyday-life"
+        "animals",
+        "everyday-life",
+        "sport"
       ],
       "title" : "The Races at Longchamp",
       "wikidata" : "Q942276",
@@ -3291,7 +3306,7 @@
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "A solitary woman under a tree gazes across the Seine, its still surface doubling the riverside village in soft, mirrored color.",
+      "caption" : "A dark-haired woman in a blue-and-white striped bodice sits on a shady, grassy bank, looking across a river. A straw hat with a blue ribbon lies beside her, and a green rowing boat rests at the water's edge. Houses and a hillside on the far side are mirrored in the water.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/81539",
       "dateDisplay" : "1868",
@@ -3326,6 +3341,8 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "everyday-life",
+        "figure",
         "landscape"
       ],
       "title" : "On the Bank of the Seine, Bennecourt",
@@ -3336,7 +3353,7 @@
       "artist" : "Pierre-Auguste Renoir",
       "artistDeathYear" : 1919,
       "artistSort" : "Renoir, Pierre-Auguste",
-      "caption" : "Two young acrobats in white-and-gold costumes stand in the circus ring, one clutching an armful of oranges as more lie scattered on the ochre floor before the spectators' barrier.",
+      "caption" : "Two girls in white costumes trimmed with yellow, with yellow boots and hair ribbons, stand in a circus ring. One is in profile with her hands raised; the other hugs an armful of oranges. More oranges lie on the ochre floor, and spectators in dark clothes line the top edge behind a low barrier.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/81558",
       "dateDisplay" : "1879",
@@ -3370,6 +3387,8 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "family",
+        "group-portrait",
         "portrait",
         "theatre"
       ],

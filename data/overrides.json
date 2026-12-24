@@ -13,16 +13,20 @@
   },
   "artic-100350": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "architecture",
+      "historical",
+      "sport"
     ],
-    "movement": "academic art"
+    "movement": "academic art",
+    "caption": "Teams of horses gallop from the left through clouds of dust, their chariot drivers leaning forward or raising whips. The leader, in green, passes three tall columns with rounded gold tops. An obelisk stands behind them. Packed stands and arcaded buildings rise at left."
   },
   "artic-100829": {
     "tags": [
       "flowers",
       "still-life"
     ],
-    "caption": "White magnolia blossoms and glossy leaves rest on folds of blue-green velvet. Heade gives the petals a smooth, almost waxy finish, setting their pale curves against the darker cloth and plain brown background."
+    "caption": "Four white magnolias, one wide open and the others still partly or fully closed, lie among glossy green leaves on dark blue-green velvet. The cloth hangs in folds at left, two cut branches point to the right, and the background is plain brown."
   },
   "artic-109819": {
     "tags": [
@@ -35,7 +39,8 @@
       "portrait",
       "self-portrait"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A bearded young man in a dark waistcoat and white shirt stands side-on against a dark background, his eyes turned to the viewer. He holds a large palette dabbed with red, yellow, white, blue and green, and a bunch of brushes. His nearer hand grips one more thin handle."
   },
   "artic-110663": {
     "tags": [
@@ -84,9 +89,13 @@
   },
   "artic-11723": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "figure",
+      "interior"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A woman in a white off-the-shoulder dress and a black neck ribbon, seen from behind, lifts one arm to her pinned-up blonde hair. A tall mirror slants at the left, beside a table with flowers and a glass jar. Loose, feathery strokes of grey, white, blue and pink fill the background.",
+    "year": 1875
   },
   "artic-127644": {
     "tags": [
@@ -98,29 +107,33 @@
   },
   "artic-14572": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "A milliner studies an orange-brown hat in her hands, surrounded by displays of pink, cream, green and blue headwear. Loose strokes build the shop around her sober olive dress.",
+    "caption": "A red-haired woman in an olive-green dress and a long tan glove sits at a table and holds up an orange hat. Five more hats are displayed beside her, among them a pale pink one with an ochre bow, a tan one with long green ribbons and a pale blue one in front.",
     "movement": "Impressionism"
   },
   "artic-14591": {
     "tags": [
-      "everyday-life",
-      "interior"
+      "everyday-life"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A young woman in a black hat, dark coat and pale ruffled collar holds up a magazine on a wooden bar with both gloved hands. A glass of beer stands on a pale tabletop at the left. Behind her are dabs of green foliage and red flowers."
   },
   "artic-14598": {
     "tags": [
+      "everyday-life",
       "seascape"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "Three men stand by dark boats at the left of a pale, stony beach. Beyond them a couple sit close to the water, the man raising a telescope, and a bright blue boat lies further right. Brown-sailed boats float on a turquoise bay under a wide, cloudy grey sky."
   },
   "artic-14620": {
     "tags": [
+      "landscape",
       "seascape"
     ],
-    "caption": "Two young women walk along the flowered cliff at Pourville, one beneath a red parasol. The headland cuts into a blue-green sea dotted with small sailboats.",
+    "caption": "Two women stand on a flowery clifftop, one beneath a red parasol, with a blue-green sea and small sailboats beyond them. White clouds drift across a blue sky, and a dark rock face rises at the right edge.",
     "movement": "Impressionism"
   },
   "artic-14655": {
@@ -170,13 +183,17 @@
       "landscape",
       "seascape"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "Orange-red roofs and tall chimneys stand among green trees, one chimney trailing white smoke. Beyond them a wide blue bay stretches to a range of grey-blue and violet hills under a streaky blue-green sky.",
+    "year": 1885
   },
   "artic-16499": {
     "tags": [
+      "narrative",
       "religious"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "Christ sits facing us with bound wrists, a white cloth over his lap and blood on his brow beneath a crown of thorns. Three men surround him against a black background. One kneels with a reed, a bearded man in a helmet looks down, and a third, in an orange headscarf and animal skin, holds up a dusky pink-brown robe."
   },
   "artic-16568": {
     "tags": [
@@ -191,7 +208,8 @@
       "cityscape",
       "transport"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A dark locomotive faces us under an iron-and-glass station roof, behind a low wooden barrier. Blue-grey steam pours from its chimney and spreads across the right side of the roof. People crowd the platform beside it. At left a man stands by the tracks, with dark wagons and white steam beyond."
   },
   "artic-20684": {
     "tags": [
@@ -223,9 +241,13 @@
   },
   "artic-260424": {
     "tags": [
-      "religious"
+      "interior",
+      "narrative",
+      "religious",
+      "work"
     ],
-    "movement": "Pre-Raphaelite Brotherhood"
+    "movement": "Pre-Raphaelite Brotherhood",
+    "caption": "Christ, bare-chested with a white cloth wrapped round his hips, stretches his arms wide in a carpenter's shop strewn with wood shavings. His shadow falls across tools hanging on the wall and suggests a cross. Mary kneels at an open chest with her back to us, looking up at the shadow."
   },
   "artic-27310": {
     "tags": [
@@ -291,7 +313,8 @@
       "everyday-life",
       "sport"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "Three women in long, full skirts stand on a croquet lawn in front of dark foliage, one in blue, one in red over white, one in brown. Between them a man in a straw hat kneels and reaches towards a yellow ball. The woman in blue holds a mallet and raises her other hand to her hat."
   },
   "artic-4758": {
     "tags": [
@@ -317,7 +340,8 @@
       "night",
       "seascape"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A low orange moon, crossed by a grey stroke, hangs over a dim grey-green stretch of water. Small dark boats blur into the water at left. Along the far shores are shadowy shapes and tiny points of yellow and orange light."
   },
   "artic-5848": {
     "tags": [
@@ -407,21 +431,29 @@
   },
   "artic-81505": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "hunting"
     ],
-    "movement": "Romanticism"
+    "movement": "Romanticism",
+    "caption": "Men with spears and swords fight two lions on open ground below dark green hills and a cloudy sky. On the left, one lion claws the back of a fallen pale horse. On the right, a maned lion crouches over a man in dark red and roars at two hunters on foot. Behind them, a rider in a red cloak sits on a brown horse with one foreleg raised."
   },
   "artic-81533": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "sport"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "Six jockeys in coloured caps gallop straight towards us down a green track, with dust around the horses' legs. A dense crowd is packed behind the fence on the left, and more spectators line the right. A pole topped by a ring stands on the left, against green hills and a cloudy sky."
   },
   "artic-81539": {
     "tags": [
+      "everyday-life",
+      "figure",
       "landscape"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A dark-haired woman in a blue-and-white striped bodice sits on a shady, grassy bank, looking across a river. A straw hat with a blue ribbon lies beside her, and a green rowing boat rests at the water's edge. Houses and a hillside on the far side are mirrored in the water."
   },
   "artic-84709": {
     "tags": [
@@ -21548,9 +21580,10 @@
     "tags": [
       "family",
       "group-portrait",
+      "interior",
       "portrait"
     ],
-    "caption": "An elderly man in black sits with a newspaper across his lap and one hand raised to his chin, while a girl in a black dress stands behind his chair, her hand on its back.",
+    "caption": "An elderly man in black sits sideways in a chair, a newspaper spread in one hand. His other hand, raised below his chin, holds what looks like a cigarette or cigar. A girl in a black dress and cape with a white collar stands behind him, her hands on the chair back. Both look out, across a round table scattered with papers.",
     "title": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
     "artist": "Edgar Degas",
     "artistSort": "Degas, Edgar",
@@ -21736,10 +21769,12 @@
   },
   "artic-81558": {
     "tags": [
+      "family",
+      "group-portrait",
       "portrait",
       "theatre"
     ],
-    "caption": "Two young acrobats in white-and-gold costumes stand in the circus ring, one clutching an armful of oranges as more lie scattered on the ochre floor before the spectators' barrier.",
+    "caption": "Two girls in white costumes trimmed with yellow, with yellow boots and hair ribbons, stand in a circus ring. One is in profile with her hands raised; the other hugs an armful of oranges. More oranges lie on the ochre floor, and spectators in dark clothes line the top edge behind a low barrier.",
     "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
     "artist": "Pierre-Auguste Renoir",
     "artistSort": "Renoir, Pierre-Auguste",
