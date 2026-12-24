@@ -20192,6 +20192,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q10908882",
         "status" : "PD"
       },
+      "movement" : "Impressionism",
       "significance" : {
         "canonLists" : [
 
@@ -21842,7 +21843,7 @@
         "military",
         "mythological"
       ],
-      "title" : "Mars Resting",
+      "title" : "Mars",
       "wikidata" : "Q1133875",
       "year" : 1638
     },
@@ -23397,14 +23398,14 @@
       "id" : "wikidata-Q1192090",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "b222174bfe82dd9600a4d6b47cc5efe4fae07e419756a4b914a2a820edd7365f",
-        "sourceMaxHeight" : 2726,
-        "sourceMaxWidth" : 1576,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Manet%20-%20The%20Absinthe%20Drinker%2C%201859.jpg?width=1576",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Manet%20-%20The%20Absinthe%20Drinker%2C%201859.jpg?width={w}"
+        "sha256" : "cd0d226da66f3ea151aa096634ee39e5605ce1057ac3bf0d8396015800a6fe36",
+        "sourceMaxHeight" : 5689,
+        "sourceMaxWidth" : 3329,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20The%20Absinthe%20Drinker%20-%20Google%20Art%20Project.jpg?width=3329",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20The%20Absinthe%20Drinker%20-%20Google%20Art%20Project.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
+        "evidence" : "commons:PD-Art+PD-old-100-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q1192090",
         "status" : "PD"
       },
@@ -24731,7 +24732,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q1215604",
         "status" : "PD"
       },
-      "movement" : "Classicism",
+      "movement" : "Neoclassicism",
       "significance" : {
         "canonLists" : [
 
@@ -25146,6 +25147,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q1231009",
         "status" : "PD"
       },
+      "movement" : "Neoclassicism",
       "significance" : {
         "canonLists" : [
           "vital-articles-arts"
@@ -34011,6 +34013,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q18578012",
         "status" : "PD"
       },
+      "movement" : "Realism",
       "significance" : {
         "canonLists" : [
 
@@ -39908,7 +39911,7 @@
       "year" : 1432
     },
     {
-      "artist" : "Gerard David",
+      "artist" : "Workshop of Gerard David",
       "artistDeathYear" : 1523,
       "artistSort" : "David, Gerard",
       "caption" : "Mary offers her breast to the Child on her lap, her slate-blue cloak spreading from her dark blue dress over the pale, rocky ground. A lidded basket and an orange gourd stand on the ledge beside her; behind them Joseph lies with his head on his hand under a straw hat. Tall trees rise at the right. At the left a donkey lowers its head, with a pale town and distant hills beyond.",
@@ -51044,7 +51047,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q2899286",
         "status" : "PD"
       },
-      "movement" : "Impressionism",
+      "movement" : null,
       "significance" : {
         "canonLists" : [
 
@@ -51354,7 +51357,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q2909916",
         "status" : "PD"
       },
-      "movement" : "Orientalism",
+      "movement" : "Romanticism",
       "significance" : {
         "canonLists" : [
 
@@ -52711,7 +52714,7 @@
         "portrait",
         "theatre"
       ],
-      "title" : "Mardi Gras",
+      "title" : "Pierrot and Harlequin",
       "wikidata" : "Q3138984",
       "year" : 1888
     },
@@ -53322,6 +53325,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3208973",
         "status" : "PD"
       },
+      "movement" : "Symbolism",
       "significance" : {
         "canonLists" : [
 
@@ -55537,14 +55541,14 @@
       "id" : "wikidata-Q334360",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "2f69cf727176e89366526dc858780fffc002acfa173538752c6b21d359300f51",
-        "sourceMaxHeight" : 2563,
+        "sha256" : "64f2dc4a223396010f82c6b83c0ae021bbdeff86fcb6b7dbf462f3bf2ae8998b",
+        "sourceMaxHeight" : 2578,
         "sourceMaxWidth" : 4000,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Abtei%20im%20Eichwald%20-%20Google%20Art%20Project.jpg?width=3840",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Abtei%20im%20Eichwald%20-%20Google%20Art%20Project.jpg?width={w}"
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%2C%20Caspar%20David%20-%20Abtei%20im%20Eichwald%20SMB-968249.jpg?width=3840",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%2C%20Caspar%20David%20-%20Abtei%20im%20Eichwald%20SMB-968249.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art+PD-old-100-expired+PD-old-X-expired",
+        "evidence" : "commons:PD-Art+PD-old-100-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q334360",
         "status" : "PD"
       },
@@ -58580,21 +58584,21 @@
       "artist" : "Pierre-Auguste Renoir",
       "artistDeathYear" : 1919,
       "artistSort" : "Renoir, Pierre-Auguste",
-      "caption" : "A formally dressed couple turns in a ballroom, her pale blue-white gown and long gloves standing out against his dark evening coat.",
+      "caption" : "A formally dressed couple turns in a ballroom, her white gown and long gloves standing out against his dark evening coat.",
       "collection" : "Musée d'Orsay",
       "collectionURL" : "https://www.musee-orsay.fr/en/artworks/danse-la-ville-1160",
       "dateDisplay" : "1883",
       "id" : "wikidata-Q3633456",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "053316def5e1d7cb2f1c4eb9ba8ecfffad1b55d45882c82dbb3ab3d043875673",
-        "sourceMaxHeight" : 2589,
-        "sourceMaxWidth" : 1256,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%20019.jpg?width=1256",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%20019.jpg?width={w}"
+        "sha256" : "22ddfc2e026ec3d7f0668538fbbf79e7047109baae072ad79288c8346fe75031",
+        "sourceMaxHeight" : 3863,
+        "sourceMaxWidth" : 1890,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Danse%20%C3%A0%20la%20ville%20%28Pierre-Auguste%20Renoir%29-WUS07474%20%28cropped%29.jpg?width=1890",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Danse%20%C3%A0%20la%20ville%20%28Pierre-Auguste%20Renoir%29-WUS07474%20%28cropped%29.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art+PD-Art-YorckProject+PD-old-X-expired+PD-old-auto-expired",
+        "evidence" : "commons:Cc-zero",
         "sourceURL" : "https://www.wikidata.org/wiki/Q3633456",
         "status" : "PD"
       },
@@ -59937,14 +59941,14 @@
       "id" : "wikidata-Q3716086",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "a2040fb60c61a8a33aafc24b55ce2ce2afa33eb42f2a3ad47a62e9caa3ba0ecc",
-        "sourceMaxHeight" : 3051,
-        "sourceMaxWidth" : 2765,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20de%20Ribera%20026.jpg?width=2765",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20de%20Ribera%20026.jpg?width={w}"
+        "sha256" : "e3a310ec1048266e9a0ea2255d8f6980e1aedfa7e6824ffedd50280fa4b98295",
+        "sourceMaxHeight" : 1920,
+        "sourceMaxWidth" : 1733,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Ribera%20-%20Combate%20de%20mujeres%2C%20P001124.jpg?width=1733",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Ribera%20-%20Combate%20de%20mujeres%2C%20P001124.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art-YorckProject+PD-old-100",
+        "evidence" : "commons:PD-Art+PD-old",
         "sourceURL" : "https://www.wikidata.org/wiki/Q3716086",
         "status" : "PD"
       },
@@ -60016,14 +60020,14 @@
       "id" : "wikidata-Q3739396",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "d9adaac343541fee859c8f3729a289b413728be54d6fcc9f8a48884b2e7dbacb",
-        "sourceMaxHeight" : 3260,
-        "sourceMaxWidth" : 2854,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer%20Lady%20Maidservant%20Holding%20Letter.jpg?width=2854",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer%20Lady%20Maidservant%20Holding%20Letter.jpg?width={w}"
+        "sha256" : "1ee667fbdf73a569c74f8f49c9d44327faf5a67b90eab7c888e6ebc959da7bd8",
+        "sourceMaxHeight" : 7486,
+        "sourceMaxWidth" : 6502,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Mistress%20and%20Maid%20-%20Google%20Arts%20Project.jpg?width=3840",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Mistress%20and%20Maid%20-%20Google%20Arts%20Project.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art+PD-Art-two-auto+PD-old-X-expired+PD-old-auto-expired",
+        "evidence" : "commons:PD-US-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q3739396",
         "status" : "PD"
       },
@@ -69808,7 +69812,7 @@
       "tags" : [
         "religious"
       ],
-      "title" : "Pietà (after Delacroix), The",
+      "title" : "Pietà (after Delacroix)",
       "wikidata" : "Q4385510",
       "year" : 1889
     },
@@ -80123,7 +80127,7 @@
         "portrait",
         "self-portrait"
       ],
-      "title" : "Self Portrait",
+      "title" : "Large Self-Portrait",
       "wikidata" : "Q7448288",
       "year" : 1652
     },

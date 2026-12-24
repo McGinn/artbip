@@ -3318,7 +3318,8 @@
       "landscape"
     ],
     "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/19486/",
-    "caption": "A dense crowd in dark suits and pale summer dresses gathers in the shade of a tree on a little river island. On its right side stands a woman in white with a blue sash. White sails rise at the far left, beyond a group of swimmers. An empty brown rowing boat points towards the islet from the lower left, and green boats are cut off by the bottom edge."
+    "caption": "A dense crowd in dark suits and pale summer dresses gathers in the shade of a tree on a little river island. On its right side stands a woman in white with a blue sash. White sails rise at the far left, beyond a group of swimmers. An empty brown rowing boat points towards the islet from the lower left, and green boats are cut off by the bottom edge.",
+    "movement": "Impressionism"
   },
   "wikidata-Q1091086": {
     "tags": [
@@ -3756,7 +3757,8 @@
     "caption": "A man with a large moustache sits on the edge of a bed, bare except for a dark helmet with gold ornament and a blue cloth around his waist. He leans his cheek on one hand, elbow on his raised knee. His other hand holds a wooden staff among folds of pink cloth. A shield, a sword and pieces of armour lie on the floor in front of him.",
     "dateDisplay": "c. 1638",
     "year": 1638,
-    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/mars/ec55aa06-b32e-481e-8ea6-22deaf2e9a25"
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/mars/ec55aa06-b32e-481e-8ea6-22deaf2e9a25",
+    "title": "Mars"
   },
   "wikidata-Q1133881": {
     "tags": [
@@ -4161,7 +4163,20 @@
     ],
     "caption": "A man in a tall black hat and a brown cloak leans against a plain wall. A glass of pale green drink stands on the ledge beside him, and a dark bottle lies on the ground near his feet.",
     "dateDisplay": "1859",
-    "year": 1859
+    "year": 1859,
+    "image": {
+      "format": "jpeg",
+      "sha256": "cd0d226da66f3ea151aa096634ee39e5605ce1057ac3bf0d8396015800a6fe36",
+      "sourceMaxHeight": 5689,
+      "sourceMaxWidth": 3329,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20The%20Absinthe%20Drinker%20-%20Google%20Art%20Project.jpg?width=3329",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20The%20Absinthe%20Drinker%20-%20Google%20Art%20Project.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-100-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q1192090",
+      "status": "PD"
+    }
   },
   "wikidata-Q1192570": {
     "tags": [
@@ -4545,7 +4560,7 @@
     "artistDeathYear": 1867,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-source-525",
     "caption": "A nude woman stands against a dark rock wall, one arm raised over her head to steady a clay jar on her shoulder. Water spills from the jar over her other hand and falls into the pool at her feet. Leaves hang above her, and a yellow iris grows at lower left.",
-    "movement": "Classicism"
+    "movement": "Neoclassicism"
   },
   "wikidata-Q12162390": {
     "tags": [
@@ -4679,7 +4694,8 @@
     "caption": "Napoleon, in a gold laurel wreath and red mantle, holds up a crown before the kneeling Josephine, whose long train is carried by two women. The pope sits behind him with one hand raised. Clergy, officers and guests fill a church interior with tall marble piers, curtained galleries and an altar lined with giant candles.",
     "dateDisplay": "1806–1807",
     "year": 1807,
-    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010065720"
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010065720",
+    "movement": "Neoclassicism"
   },
   "wikidata-Q1232131": {
     "tags": [
@@ -7177,7 +7193,8 @@
       "sport"
     ],
     "caption": "Two barefoot wrestlers grapple on grass and bare earth at a Paris racecourse. The paler man, in dark trunks, bows his head against his bearded opponent, grips the bearded man's head with one hand and stretches his free arm out wide. The bearded man, in red trunks, wraps a forearm over the paler man's neck. Behind them a crowd lines the field and fills a roofed stand at right, with trees, a pale stone building and a blue sky beyond.",
-    "collectionURL": "https://en.mng.hu/artworks/114/"
+    "collectionURL": "https://en.mng.hu/artworks/114/",
+    "movement": "Realism"
   },
   "wikidata-Q18578019": {
     "tags": [
@@ -8879,7 +8896,8 @@
     "collectionURL": "https://kmska.be/en/masterpiece/the-rest-on-the-flight-into-egypt",
     "movement": "Early Netherlandish painting",
     "dateDisplay": "c. 1515",
-    "year": 1515
+    "year": 1515,
+    "artist": "Workshop of Gerard David"
   },
   "wikidata-Q21614706": {
     "tags": [
@@ -12118,7 +12136,7 @@
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/berthe-morisot-au-bouquet-de-violettes-100102",
     "caption": "Berthe Morisot faces the viewer in a black hat and dark clothing, her face lit from the side and a small bouquet of violets at her chest.",
-    "movement": "Impressionism"
+    "movement": null
   },
   "wikidata-Q2900098": {
     "tags": [
@@ -12214,7 +12232,7 @@
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062570",
     "caption": "Bonaparte reaches towards a standing patient’s bare torso in a mosque courtyard used as a hospital, while other patients lie across the foreground.",
-    "movement": "Orientalism"
+    "movement": "Romanticism"
   },
   "wikidata-Q291189": {
     "tags": [
@@ -12613,7 +12631,8 @@
     "collection": "Pushkin State Museum of Fine Arts, Moscow",
     "collectionURL": "https://collection.pushkinmuseum.art/entity/OBJECT/78270",
     "caption": "Two young men in costume are shown in a room with patterned curtains. At left Pierrot, in a loose white suit, ruff and wide-brimmed conical hat, stoops and reaches one arm behind his companion. Harlequin, in a close-fitting suit of red and dark diamonds, strides forward with a white baton under his arm.",
-    "year": 1888
+    "year": 1888,
+    "title": "Pierrot and Harlequin"
   },
   "wikidata-Q3139782": {
     "tags": [
@@ -12799,7 +12818,8 @@
     "title": "Arii Matamoe (The Royal End)",
     "collection": "J. Paul Getty Museum, Los Angeles",
     "collectionURL": "https://www.getty.edu/art/collection/object/109CGS",
-    "caption": "A severed head with dark, swept-back hair rests in profile on a white cushion, face tipped upward, on a low purple table with red and yellow flowers at one end. Behind it a nude woman crouches with her head in her hands. At right, bamboo poles, a pink carpet and a purple carved figure lead to a bright opening where one person stands with a raised arm and two sit close together."
+    "caption": "A severed head with dark, swept-back hair rests in profile on a white cushion, face tipped upward, on a low purple table with red and yellow flowers at one end. Behind it a nude woman crouches with her head in her hands. At right, bamboo poles, a pink carpet and a purple carved figure lead to a bright opening where one person stands with a raised arm and two sit close together.",
+    "movement": "Symbolism"
   },
   "wikidata-Q3210257": {
     "tags": [
@@ -13517,7 +13537,20 @@
     "dateDisplay": "1809–1810",
     "year": 1809,
     "collectionURL": "https://search.smb.museum/en/object/obj-968249?involved=David&objectType=Bild",
-    "caption": "Bare oaks stand around the ruined wall of a Gothic church, the pale evening sky showing through its tall pointed window. Below, small dark figures move through a graveyard towards the doorway. A thin crescent moon hangs in the sky to the right."
+    "caption": "Bare oaks stand around the ruined wall of a Gothic church, the pale evening sky showing through its tall pointed window. Below, small dark figures move through a graveyard towards the doorway. A thin crescent moon hangs in the sky to the right.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "64f2dc4a223396010f82c6b83c0ae021bbdeff86fcb6b7dbf462f3bf2ae8998b",
+      "sourceMaxHeight": 2578,
+      "sourceMaxWidth": 4000,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%2C%20Caspar%20David%20-%20Abtei%20im%20Eichwald%20SMB-968249.jpg?width=3840",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%2C%20Caspar%20David%20-%20Abtei%20im%20Eichwald%20SMB-968249.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-100-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q334360",
+      "status": "PD"
+    }
   },
   "wikidata-Q334604": {
     "tags": [
@@ -14438,7 +14471,20 @@
     "year": 1883,
     "artistDeathYear": 1919,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/danse-la-ville-1160",
-    "caption": "A formally dressed couple turns in a ballroom, her pale blue-white gown and long gloves standing out against his dark evening coat."
+    "caption": "A formally dressed couple turns in a ballroom, her white gown and long gloves standing out against his dark evening coat.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "22ddfc2e026ec3d7f0668538fbbf79e7047109baae072ad79288c8346fe75031",
+      "sourceMaxHeight": 3863,
+      "sourceMaxWidth": 1890,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danse%20%C3%A0%20la%20ville%20%28Pierre-Auguste%20Renoir%29-WUS07474%20%28cropped%29.jpg?width=1890",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Danse%20%C3%A0%20la%20ville%20%28Pierre-Auguste%20Renoir%29-WUS07474%20%28cropped%29.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:Cc-zero",
+      "sourceURL": "https://www.wikidata.org/wiki/Q3633456",
+      "status": "PD"
+    }
   },
   "wikidata-Q3636299": {
     "tags": [
@@ -14867,7 +14913,20 @@
     "collection": "Museo Nacional del Prado",
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/combate-de-mujeres/ee076233-5858-4a35-a5c0-9ce631cd5382",
     "caption": "A woman in orange and mauve drapery leans forward, her sword raised and a dark shield held in front of her. At the lower left a fair-haired woman has fallen and looks up at her, lifting a red shield. Helmeted men and other onlookers watch from behind a barrier.",
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "image": {
+      "format": "jpeg",
+      "sha256": "e3a310ec1048266e9a0ea2255d8f6980e1aedfa7e6824ffedd50280fa4b98295",
+      "sourceMaxHeight": 1920,
+      "sourceMaxWidth": 1733,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ribera%20-%20Combate%20de%20mujeres%2C%20P001124.jpg?width=1733",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Ribera%20-%20Combate%20de%20mujeres%2C%20P001124.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old",
+      "sourceURL": "https://www.wikidata.org/wiki/Q3716086",
+      "status": "PD"
+    }
   },
   "wikidata-Q3731227": {
     "tags": [
@@ -14889,7 +14948,20 @@
     "year": 1664,
     "collectionURL": "https://www.frick.org/blogs/curatorial/mapping_provenance_vermeers_mistress_maid",
     "caption": "A maid holds out a folded letter to a woman seated at a writing table. The seated woman turns toward her with fingers against her chin, her yellow jacket and spotted white trim brightly lit against a dark background.",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "image": {
+      "format": "jpeg",
+      "sha256": "1ee667fbdf73a569c74f8f49c9d44327faf5a67b90eab7c888e6ebc959da7bd8",
+      "sourceMaxHeight": 7486,
+      "sourceMaxWidth": 6502,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Mistress%20and%20Maid%20-%20Google%20Arts%20Project.jpg?width=3840",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Mistress%20and%20Maid%20-%20Google%20Arts%20Project.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-US-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q3739396",
+      "status": "PD"
+    }
   },
   "wikidata-Q3743879": {
     "tags": [
@@ -17479,7 +17551,8 @@
     "dateDisplay": "September 1889",
     "collection": "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0168V1962",
-    "caption": "Under a streaked yellow and blue sky, the Virgin in a blue hood and cloak leans from behind over the slumped body of the dead Christ, her arms spread wide. His head, with red hair and beard, lolls against her, and a dark rock rises at the right."
+    "caption": "Under a streaked yellow and blue sky, the Virgin in a blue hood and cloak leans from behind over the slumped body of the dead Christ, her arms spread wide. His head, with red hair and beard, lolls against her, and a dark rock rises at the right.",
+    "title": "Pietà (after Delacroix)"
   },
   "wikidata-Q4396378": {
     "tags": [
@@ -20047,7 +20120,8 @@
     ],
     "caption": "Rembrandt faces us with his hands on his hips, in a black beret and a loose brown smock belted at the waist. A dark collar stands open around his neck, with a sliver of white shirt at the throat. Light falls on one side of his lined face, against a plain dark background.",
     "movement": "Dutch Golden Age painting",
-    "collectionURL": "https://www.khm.at/en/artworks/large-self-portrait-1516"
+    "collectionURL": "https://www.khm.at/en/artworks/large-self-portrait-1516",
+    "title": "Large Self-Portrait"
   },
   "wikidata-Q745098": {
     "tags": [
