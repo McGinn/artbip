@@ -32,7 +32,8 @@
     "tags": [
       "abstract"
     ],
-    "movement": "Modernism"
+    "movement": "Modernism",
+    "caption": "A square canvas stands on one corner to make a diamond. Black horizontal and vertical lines divide a mostly white surface, with primary-colour shapes in yellow, blue and red against the slanted edges and a black rectangle left of centre."
   },
   "artic-110661": {
     "tags": [
@@ -269,22 +270,31 @@
   },
   "artic-27943": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "landscape",
+      "nsfw",
+      "nude",
+      "religious"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "A woman sits with her feet in brightly coloured water, holding her long dark hair, a red cloth over her hip. A nude figure lies on the pink sand on either side of her. Behind them a large blue-green statue with a green face stands on rocks. Two women at left carry a long tray on their heads, and two at right wear red."
   },
   "artic-27984": {
     "tags": [
+      "animals",
       "figure",
-      "interior"
-    ]
+      "interior",
+      "still-life"
+    ],
+    "caption": "A woman with bobbed brown hair rests her chin on her crossed arms at a table, her eyes turned towards a bowl of goldfish. Pine cones, green branches and a sheet of white paper lie in front of her. Behind her hangs a cloth patterned with blue circles and crosses."
   },
   "artic-27987": {
     "tags": [
       "group-portrait",
       "portrait"
     ],
-    "movement": "School of Paris"
+    "movement": "School of Paris",
+    "caption": "The sculptor Jacques Lipchitz, in a dark red-brown suit and blue-grey roll-neck, stands behind his wife, Berthe. She has flushed cheeks, a dark dress and a scalloped white collar. Her head tilts to one side, and his hand rests at her shoulder. The name LIPCHITZ is lettered across the grey-blue wall at the top."
   },
   "artic-28560": {
     "tags": [
@@ -296,7 +306,8 @@
     "tags": [
       "portrait"
     ],
-    "movement": "Realism"
+    "movement": "Realism",
+    "caption": "A woman with dark, pinned-up hair turns her head to the viewer's right, her brow lined and the far side of her face in shadow. She wears a high white collar and a black pleated dress against a dark brown background."
   },
   "artic-4081": {
     "tags": [
@@ -385,27 +396,33 @@
     "tags": [
       "portrait"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "A woman with dark, centre-parted hair sits in a yellow chair patterned with curling leaf shapes. She wears a dark-red dress tied at the waist, her hands loosely joined in front of her. Her eyes look past us to the right. Behind the chair, a dark band crosses a blue-green wall above pale moulding.",
+    "year": 1888
   },
   "artic-64818": {
     "tags": [
       "landscape"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "Two stacks of wheat stand in a field, a small one at left and a much larger one at right. Both are mauve, pink and brown, edged with orange down the right side, and they cast long blue-grey shadows. Behind them are trees, a few houses and a low line of purple and green hills under a pale sky."
   },
   "artic-65916": {
     "tags": [
       "abstract"
     ],
-    "caption": "Bold black outlines bind red, orange, blue and white forms around several circular shapes. Hartley’s thick paint and compressed rhythm evoke the energy of modern Berlin and music without resolving into a single scene.",
+    "caption": "A large red circle sits below the centre, with a tall black triangle holding three white ovals rising behind it. Around them are an orange disc, white zigzag lines, a curving ochre band of white V-shaped marks and patches of red, blue, yellow and green, most of them edged in black.",
     "movement": "Modernism"
   },
   "artic-69780": {
     "tags": [
-      "architecture",
-      "landscape"
+      "art",
+      "group-portrait",
+      "landscape",
+      "portrait"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "A woman in white, with a pale veil over her hat, sits on a stone pedestal and paints at an easel. Beside her a man with a dark moustache leans back, eyes half shut, his face towards the canvas. Behind them are a tall jet of water, a balustrade and dark green trees."
   },
   "artic-76571": {
     "tags": [
@@ -433,7 +450,8 @@
       "portrait",
       "self-portrait"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "A man with swept-back hair and a red beard turns his head to the left and looks out with green eyes. He wears a dark, reddish-brown coat with blue-edged lapels over a pale collar. Short dabs of green, blue and orange-red fill the background."
   },
   "artic-81505": {
     "tags": [
@@ -480,9 +498,11 @@
   },
   "artic-87045": {
     "tags": [
+      "art",
       "flowers",
       "still-life"
-    ]
+    ],
+    "caption": "A potted geranium with pink flowers stands on a green and brown tabletop against a pale blue wall. Around it are a patterned jug, four red vegetables, a red dish and a small red bottle. Two pale sculpted figures flank the pot, one bent over at the left, the other stretched out at the right, propped on its arms."
   },
   "artic-87479": {
     "tags": [
@@ -496,13 +516,14 @@
     "tags": [
       "religious"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "Two men stand close together in the dark. The bearded one, in dark red, looks down with a hand held to his chest. Beside him a clean-shaven man in a dark cloak looks to the left with his head raised, his face and neck lit yellow. A patch of blue-grey sky shows at upper right."
   },
   "artic-8991": {
     "tags": [
       "abstract"
     ],
-    "caption": "Broad planes of blue, red and gold surge around two black cannon barrels at lower right. Kandinsky frees colour and line from ordinary description, leaving the martial forms suspended at the edge of abstraction.",
+    "caption": "Patches of blue, red, yellow, green and pink fill a nearly square canvas, crossed by black and reddish-brown lines. Two brown cannon barrels with curving black strokes over them jut in at lower right. Tall, leaning, building-like outlines stand above them, and a deep blue shape lies near the centre.",
     "movement": "Modernism"
   },
   "artic-90048": {
@@ -521,9 +542,11 @@
   },
   "artic-97910": {
     "tags": [
+      "battle",
+      "landscape",
       "military"
     ],
-    "caption": "A wounded cavalry scout slumps over his horse while the troops behind him flee an unseen ambush. Remington's crisp desert light and taut, muscular horses charge the scene with narrative tension."
+    "caption": "A cavalryman sits slumped on a brown horse, his head bowed and one gloved hand hanging. His rifle lies on the stony ground. Behind him, a second rider gallops away between pale, rocky slopes, holding a rifle in the air, with more riders in the distance under a blue sky."
   },
   "cleveland-102578": {
     "tags": [
@@ -16219,11 +16242,15 @@
   },
   "wikidata-Q3937419": {
     "tags": [
+      "animals",
+      "family",
       "group-portrait",
       "portrait"
     ],
-    "caption": "Prince Charles stands at the centre in a shiny rose-red suit with a broad lace collar, resting his left hand on the head of a huge mastiff. To the left stand Princess Mary and Prince James, the taller of the two in a shiny white dress and pearls and the smaller in a lace cap; on the right Princess Elizabeth holds the infant Princess Anne, who sits on a chair draped in pinkish cloth, and a small brown and white spaniel lies at bottom right. A gilt jug and a basket of fruit stand on a red-covered table at upper right, and a green curtain hangs behind the children at upper left, with trees and sky beyond.",
-    "movement": "Baroque"
+    "caption": "Prince Charles, in rose-red with a broad lace collar, rests a hand on the head of a huge seated mastiff. To the left stand Princess Mary, in shiny white, and the smaller Prince James, in a lace cap. On the right Princess Elizabeth holds the baby Princess Anne, with a small spaniel below. Behind are a green curtain and a red-covered table with a jug and fruit.",
+    "movement": "Baroque",
+    "collection": "Royal Collection, Windsor Castle",
+    "collectionURL": "https://www.rct.uk/collection/404405/the-five-eldest-children-of-charles-i"
   },
   "wikidata-Q3937421": {
     "tags": [
@@ -20897,10 +20924,16 @@
   },
   "wikidata-Q9372002": {
     "tags": [
+      "animals",
+      "hunting",
       "mythological",
+      "nsfw",
       "nude"
     ],
-    "caption": "Venus, nude and golden-haired, clings to Adonis with both arms as he holds a spear high in his raised hand, a red cloak slung over his shoulder. A small winged child hugs his leg from behind, while a white hound leaps up beside him and a brown dog prowls at lower right. Two white swans and a golden chariot wait at the left, in a wooded landscape opening onto fields."
+    "caption": "Venus, golden-haired and nude but for a strip of white cloth, clings to Adonis, who bends his face to hers while one raised arm holds a spear upright. A red cloak hangs from his shoulder, and a small winged boy clutches at him from the right. Two white swans and a golden chariot are at the left, three dogs at the right, with woods and open fields behind.",
+    "dateDisplay": "1610–1611",
+    "year": 1610,
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/48132?lng=en"
   },
   "wikidata-Q9372007": {
     "tags": [
@@ -21543,7 +21576,7 @@
       "landscape",
       "sport"
     ],
-    "caption": "Skaters crowd a frozen pond below dark, wooded blue hills, while onlookers in red coats and an olive-yellow dress stand on the snowy bank in the foreground.",
+    "caption": "A woman in a yellow coat and skirt stands in the snow, holding the hand of a child in red. Behind them, a crowd of skaters leans and glides across the ice. Other onlookers stand at the left and right, and dark blue-green hills rise beyond.",
     "title": "Love of Winter",
     "artist": "George Bellows",
     "artistSort": "Bellows, George",
@@ -21554,10 +21587,9 @@
   },
   "artic-109926": {
     "tags": [
-      "interior",
       "landscape"
     ],
-    "caption": "Seen over a tiled roof, a patchwork of ochre, olive, and moss-green fields, poplars, and a white church spire spreads beside a gabled house where a figure sits at a shuttered window.",
+    "caption": "Beyond a tiled roof, ochre fields and a pale blue-green band stretch towards a church spire, a row of tall, thin conifers and dark hills. At left, a woman is seen through the open shutters of a gabled house. A flowered border runs along the top and sides.",
     "title": "Landscape: Window Overlooking the Woods",
     "artist": "Édouard Vuillard",
     "artistSort": "Vuillard, Édouard",
@@ -21602,9 +21634,10 @@
   "artic-15401": {
     "tags": [
       "everyday-life",
+      "group-portrait",
       "interior"
     ],
-    "caption": "A woman in a pale blue gown and black feathered hat sits at a white-clothed table beside a mustached man in a red bow tie, glass in hand, with a pink rose and bottles before them.",
+    "caption": "A woman in a blue dress and a large black hat sits at a white-clothed table, her eyes turned away from the moustached man beside her. He wears a dark jacket and a red bow tie and holds up a small glass. Bottles and a pink rose stand on the table, and a mirror behind the pair reflects other people.",
     "title": "At Mouquin's",
     "artist": "William Glackens",
     "artistSort": "Glackens, William",
@@ -21619,7 +21652,7 @@
       "interior",
       "night"
     ],
-    "caption": "A girl in a long white dress leans her head against a curtained window, her face hidden, as cold blue light from outside falls in a pale patch across the brushy brown floor.",
+    "caption": "A dark-haired girl in a long, pale nightgown stands at a window at night, holding the edge of a curtain, her face hidden. Blue light from outside falls in two pale patches on the brown floor. A large rounded shape fills the dark lower right corner.",
     "title": "The Girl by the Window",
     "artist": "Edvard Munch",
     "artistSort": "Munch, Edvard",
@@ -21648,7 +21681,7 @@
       "everyday-life",
       "landscape"
     ],
-    "caption": "Two women in dark shawls huddle behind a green bush beside a red picket fence as two more walk the path behind them, and two tall ochre cones rise in the park beyond.",
+    "caption": "Two women in dark shawls stand close together behind a large green bush. One has pulled the blue cloth up over her mouth; the other's near-black shawl hides hers, with a bare hand raised in front. Two more women come side by side behind them. On the right, two tall orange-yellow cones stand on a lawn beside a pond, behind a red picket fence.",
     "title": "Arlésiennes (Mistral)",
     "artist": "Paul Gauguin",
     "artistSort": "Gauguin, Paul",
@@ -21763,7 +21796,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "An icy creek winds between deep snowbanks in chalky whites and cool blue-greens, with flecks of orange leaves clinging to the slender trees above.",
+    "caption": "A pool of dark blue-green water lies between snow-covered banks, with rounded mounds of snow at its edges and grey rocks showing through behind. Slender trees with scattered orange leaves stand on both sides, against a pale blue and white hillside.",
     "title": "Icebound",
     "artist": "John Henry Twachtman",
     "artistSort": "Twachtman, John Henry",
@@ -21794,7 +21827,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A man in a long caped overcoat stands full-length against a muted brown ground, a dark hat in one hand and a rolled paper in the other, only his pale face and hands standing out.",
+    "caption": "A man in a long, dark caped overcoat and grey suit stands full-length, looking straight out. One bare hand holds a black hat and brown gloves, and a roll of white paper sticks out from the other side of his coat. His face, collar, hand and the paper are the lightest parts of a dark brown picture.",
     "title": "Arrangement in Flesh Color and Brown: Portrait of Arthur Jerome Eddy",
     "artist": "James McNeill Whistler",
     "artistSort": "Whistler, James McNeill",

@@ -97,7 +97,7 @@
       "artist" : "George Bellows",
       "artistDeathYear" : 1925,
       "artistSort" : "Bellows, George",
-      "caption" : "Skaters crowd a frozen pond below dark, wooded blue hills, while onlookers in red coats and an olive-yellow dress stand on the snowy bank in the foreground.",
+      "caption" : "A woman in a yellow coat and skirt stands in the snow, holding the hand of a child in red. Behind them, a crowd of skaters leans and glides across the ice. Other onlookers stand at the left and right, and dark blue-green hills rise beyond.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/109780",
       "dateDisplay" : "1914",
@@ -141,7 +141,7 @@
       "artist" : "Piet Mondrian",
       "artistDeathYear" : 1944,
       "artistSort" : "Mondrian, Piet",
-      "caption" : "Mondrian tilts his grid onto a diamond, the primary-color blocks balanced against a field of white with quiet, exacting tension.",
+      "caption" : "A square canvas stands on one corner to make a diamond. Black horizontal and vertical lines divide a mostly white surface, with primary-colour shapes in yellow, blue and red against the slanted edges and a black rectangle left of centre.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/109819",
       "dateDisplay" : "1921",
@@ -184,7 +184,7 @@
       "artist" : "Édouard Vuillard",
       "artistDeathYear" : 1940,
       "artistSort" : "Vuillard, Édouard",
-      "caption" : "Seen over a tiled roof, a patchwork of ochre, olive, and moss-green fields, poplars, and a white church spire spreads beside a gabled house where a figure sits at a shuttered window.",
+      "caption" : "Beyond a tiled roof, ochre fields and a pale blue-green band stretch towards a church spire, a row of tall, thin conifers and dark hills. At left, a woman is seen through the open shutters of a gabled house. A flowered border runs along the top and sides.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/109926",
       "dateDisplay" : "1899",
@@ -218,7 +218,6 @@
         "museumHighlight" : true
       },
       "tags" : [
-        "interior",
         "landscape"
       ],
       "title" : "Landscape: Window Overlooking the Woods",
@@ -950,7 +949,7 @@
       "artist" : "William Glackens",
       "artistDeathYear" : 1938,
       "artistSort" : "Glackens, William",
-      "caption" : "A woman in a pale blue gown and black feathered hat sits at a white-clothed table beside a mustached man in a red bow tie, glass in hand, with a pink rose and bottles before them.",
+      "caption" : "A woman in a blue dress and a large black hat sits at a white-clothed table, her eyes turned away from the moustached man beside her. He wears a dark jacket and a red bow tie and holds up a small glass. Bottles and a pink rose stand on the table, and a mirror behind the pair reflects other people.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/15401",
       "dateDisplay" : "1905",
@@ -984,6 +983,7 @@
       },
       "tags" : [
         "everyday-life",
+        "group-portrait",
         "interior"
       ],
       "title" : "At Mouquin's",
@@ -993,7 +993,7 @@
       "artist" : "Edvard Munch",
       "artistDeathYear" : 1944,
       "artistSort" : "Munch, Edvard",
-      "caption" : "A girl in a long white dress leans her head against a curtained window, her face hidden, as cold blue light from outside falls in a pale patch across the brushy brown floor.",
+      "caption" : "A dark-haired girl in a long, pale nightgown stands at a window at night, holding the edge of a curtain, her face hidden. Blue light from outside falls in two pale patches on the brown floor. A large rounded shape fills the dark lower right corner.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/154235",
       "dateDisplay" : "1893",
@@ -1441,7 +1441,7 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Two women in dark shawls huddle behind a green bush beside a red picket fence as two more walk the path behind them, and two tall ochre cones rise in the park beyond.",
+      "caption" : "Two women in dark shawls stand close together behind a large green bush. One has pulled the blue cloth up over her mouth; the other's near-black shawl hides hers, with a bare hand raised in front. Two more women come side by side behind them. On the right, two tall orange-yellow cones stand on a lawn beside a pond, behind a red picket fence.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/19339",
       "dateDisplay" : "1888",
@@ -1851,7 +1851,7 @@
       "artist" : "Paul Gauguin",
       "artistDeathYear" : 1903,
       "artistSort" : "Gauguin, Paul",
-      "caption" : "Bathers recline on a saturated pink shore before a towering green idol, Gauguin flattening the Tahitian beach into bold, unmodulated fields of color.",
+      "caption" : "A woman sits with her feet in brightly coloured water, holding her long dark hair, a red cloth over her hip. A nude figure lies on the pink sand on either side of her. Behind them a large blue-green statue with a green face stands on rocks. Two women at left carry a long tray on their heads, and two at right wear red.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/27943",
       "dateDisplay" : "1894",
@@ -1886,7 +1886,11 @@
         "sitelinks" : 6
       },
       "tags" : [
-        "everyday-life"
+        "figure",
+        "landscape",
+        "nsfw",
+        "nude",
+        "religious"
       ],
       "title" : "Mahana no atua (Day of the God)",
       "wikidata" : "Q3765980",
@@ -1896,7 +1900,7 @@
       "artist" : "Henri Matisse",
       "artistDeathYear" : 1954,
       "artistSort" : "Matisse, Henri",
-      "caption" : "A woman rests her head on crossed arms beside a goldfish bowl, the decorative wrought-iron pattern behind her locking the whole canvas into a taut, patterned grid.",
+      "caption" : "A woman with bobbed brown hair rests her chin on her crossed arms at a table, her eyes turned towards a bowl of goldfish. Pine cones, green branches and a sheet of white paper lie in front of her. Behind her hangs a cloth patterned with blue circles and crosses.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/27984",
       "dateDisplay" : "1921–23",
@@ -1929,8 +1933,10 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "animals",
         "figure",
-        "interior"
+        "interior",
+        "still-life"
       ],
       "title" : "Woman before an Aquarium",
       "year" : 1921
@@ -1939,7 +1945,7 @@
       "artist" : "Amedeo Modigliani",
       "artistDeathYear" : 1920,
       "artistSort" : "Modigliani, Amedeo",
-      "caption" : "Two elongated, mask-like faces float above swaths of near-abstract color — Lipchitz's tall grey collar and Berthe's white lace framing the picture's warmest passage.",
+      "caption" : "The sculptor Jacques Lipchitz, in a dark red-brown suit and blue-grey roll-neck, stands behind his wife, Berthe. She has flushed cheeks, a dark dress and a scalloped white collar. Her head tilts to one side, and his hand rests at her shoulder. The name LIPCHITZ is lettered across the grey-blue wall at the top.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/27987",
       "dateDisplay" : "1916",
@@ -2028,7 +2034,7 @@
       "artist" : "Thomas Eakins",
       "artistDeathYear" : 1916,
       "artistSort" : "Eakins, Thomas",
-      "caption" : "Eakins' unflinching realism picks out every crease of a weathered face against near-total darkness, the white collar the sole bright anchor.",
+      "caption" : "A woman with dark, pinned-up hair turns her head to the viewer's right, her brow lined and the far side of her face in shadow. She wears a high white collar and a black pleated dress against a dark brown background.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/31285",
       "dateDisplay" : "1899",
@@ -2819,7 +2825,7 @@
       "artist" : "Paul Cezanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cezanne, Paul",
-      "caption" : "Cezanne builds his wife's form from flat planes of maroon and ochre against cool grey-blue, the yellow chair's pattern the only decorative flourish in an otherwise architectural portrait.",
+      "caption" : "A woman with dark, centre-parted hair sits in a yellow chair patterned with curling leaf shapes. She wears a dark-red dress tied at the waist, her hands loosely joined in front of her. Her eyes look past us to the right. Behind the chair, a dark band crosses a blue-green wall above pale moulding.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/62371",
       "dateDisplay" : "1888–90",
@@ -2858,13 +2864,13 @@
       ],
       "title" : "Madame Cezanne in a Yellow Chair",
       "wikidata" : "Q2962671",
-      "year" : 1893
+      "year" : 1888
     },
     {
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "Two wheat stacks glow pink and mauve against a lavender hillside, Monet capturing a fleeting moment of late-day light in loose, vibrating touches of color.",
+      "caption" : "Two stacks of wheat stand in a field, a small one at left and a much larger one at right. Both are mauve, pink and brown, edged with orange down the right side, and they cast long blue-grey shadows. Behind them are trees, a few houses and a low line of purple and green hills under a pale sky.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/64818",
       "dateDisplay" : "1890–91",
@@ -2907,7 +2913,7 @@
       "artist" : "Marsden Hartley",
       "artistDeathYear" : 1943,
       "artistSort" : "Hartley, Marsden",
-      "caption" : "Bold black outlines bind red, orange, blue and white forms around several circular shapes. Hartley’s thick paint and compressed rhythm evoke the energy of modern Berlin and music without resolving into a single scene.",
+      "caption" : "A large red circle sits below the centre, with a tall black triangle holding three white ovals rising behind it. Around them are an orange disc, white zigzag lines, a curving ochre band of white V-shaped marks and patches of red, blue, yellow and green, most of them edged in black.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/65916",
       "dateDisplay" : "1913",
@@ -2950,7 +2956,7 @@
       "artist" : "John Singer Sargent",
       "artistDeathYear" : 1925,
       "artistSort" : "Sargent, John Singer",
-      "caption" : "Sargent's loose, sun-dappled brushwork turns the marble fountain and the painter's white-clad companions into a shimmering study of light and shadow.",
+      "caption" : "A woman in white, with a pale veil over her hat, sits on a stone pedestal and paints at an easel. Beside her a man with a dark moustache leans back, eyes half shut, his face towards the canvas. Behind them are a tall jet of water, a balustrade and dark green trees.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/69780",
       "dateDisplay" : "1907",
@@ -2984,8 +2990,10 @@
         "museumHighlight" : true
       },
       "tags" : [
-        "architecture",
-        "landscape"
+        "art",
+        "group-portrait",
+        "landscape",
+        "portrait"
       ],
       "title" : "The Fountain, Villa Torlonia, Frascati, Italy",
       "year" : 1907
@@ -2994,7 +3002,7 @@
       "artist" : "John Henry Twachtman",
       "artistDeathYear" : 1902,
       "artistSort" : "Twachtman, John Henry",
-      "caption" : "An icy creek winds between deep snowbanks in chalky whites and cool blue-greens, with flecks of orange leaves clinging to the slender trees above.",
+      "caption" : "A pool of dark blue-green water lies between snow-covered banks, with rounded mounds of snow at its edges and grey rocks showing through behind. Slender trees with scattered orange leaves stand on both sides, against a pale blue and white hillside.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/72801",
       "dateDisplay" : "c. 1889",
@@ -3170,7 +3178,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Van Gogh's pointillist-inflected brushstrokes vibrate across the coat and background while his steady, appraising gaze anchors the composition.",
+      "caption" : "A man with swept-back hair and a red beard turns his head to the left and looks out with green eyes. He wears a dark, reddish-brown coat with blue-edged lapels over a pale collar. Short dabs of green, blue and orange-red fill the background.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/80607",
       "dateDisplay" : "1887",
@@ -3490,7 +3498,7 @@
       "artist" : "Henri Matisse",
       "artistDeathYear" : 1954,
       "artistSort" : "Matisse, Henri",
-      "caption" : "A potted geranium's loose green fronds spill over a cluttered tabletop of statuettes and pitchers, Matisse's Fauvist blues and pinks flattening the whole still life into pattern.",
+      "caption" : "A potted geranium with pink flowers stands on a green and brown tabletop against a pale blue wall. Around it are a patterned jug, four red vegetables, a red dish and a small red bottle. Two pale sculpted figures flank the pot, one bent over at the left, the other stretched out at the right, propped on its arms.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/87045",
       "dateDisplay" : "1906",
@@ -3523,6 +3531,7 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "art",
         "flowers",
         "still-life"
       ],
@@ -3578,7 +3587,7 @@
       "artist" : "Henry Ossawa Tanner",
       "artistDeathYear" : 1937,
       "artistSort" : "Tanner, Henry Ossawa",
-      "caption" : "Two disciples' faces catch a warm inner glow against near-black shadow, Tanner's spiritual chiaroscuro turning a gospel scene into an intimate study of quiet urgency.",
+      "caption" : "Two men stand close together in the dark. The bearded one, in dark red, looks down with a hand held to his chest. Beside him a clean-shaven man in a dark cloak looks to the left with his head raised, his face and neck lit yellow. A patch of blue-grey sky shows at upper right.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/87643",
       "dateDisplay" : "c. 1906",
@@ -3621,7 +3630,7 @@
       "artist" : "James McNeill Whistler",
       "artistDeathYear" : 1903,
       "artistSort" : "Whistler, James McNeill",
-      "caption" : "A man in a long caped overcoat stands full-length against a muted brown ground, a dark hat in one hand and a rolled paper in the other, only his pale face and hands standing out.",
+      "caption" : "A man in a long, dark caped overcoat and grey suit stands full-length, looking straight out. One bare hand holds a black hat and brown gloves, and a roll of white paper sticks out from the other side of his coat. His face, collar, hand and the paper are the lightest parts of a dark brown picture.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/8958",
       "dateDisplay" : "1894",
@@ -3662,7 +3671,7 @@
     {
       "artist" : "Vasily Kandinsky",
       "artistSort" : "Kandinsky, Vasily",
-      "caption" : "Broad planes of blue, red and gold surge around two black cannon barrels at lower right. Kandinsky frees colour and line from ordinary description, leaving the martial forms suspended at the edge of abstraction.",
+      "caption" : "Patches of blue, red, yellow, green and pink fill a nearly square canvas, crossed by black and reddish-brown lines. Two brown cannon barrels with curving black strokes over them jut in at lower right. Tall, leaning, building-like outlines stand above them, and a deep blue shape lies near the centre.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/8991",
       "dateDisplay" : "1913",
@@ -3835,7 +3844,7 @@
       "artist" : "Frederic Remington",
       "artistDeathYear" : 1909,
       "artistSort" : "Remington, Frederic",
-      "caption" : "A wounded cavalry scout slumps over his horse while the troops behind him flee an unseen ambush. Remington's crisp desert light and taut, muscular horses charge the scene with narrative tension.",
+      "caption" : "A cavalryman sits slumped on a brown horse, his head bowed and one gloved hand hanging. His rifle lies on the stony ground. Behind him, a second rider gallops away between pale, rocky slopes, holding a rifle in the air, with more riders in the distance under a blue sky.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/97910",
       "dateDisplay" : "1890",
@@ -3868,6 +3877,8 @@
         "museumHighlight" : true
       },
       "tags" : [
+        "battle",
+        "landscape",
         "military"
       ],
       "title" : "The Advance-Guard, or The Military Sacrifice (The Ambush)",
@@ -65243,9 +65254,9 @@
       "artist" : "Anthony van Dyck",
       "artistDeathYear" : 1641,
       "artistSort" : "Dyck, Anthony van",
-      "caption" : "Prince Charles stands at the centre in a shiny rose-red suit with a broad lace collar, resting his left hand on the head of a huge mastiff. To the left stand Princess Mary and Prince James, the taller of the two in a shiny white dress and pearls and the smaller in a lace cap; on the right Princess Elizabeth holds the infant Princess Anne, who sits on a chair draped in pinkish cloth, and a small brown and white spaniel lies at bottom right. A gilt jug and a basket of fruit stand on a red-covered table at upper right, and a green curtain hangs behind the children at upper left, with trees and sky beyond.",
-      "collection" : "Windsor Castle",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q3937419",
+      "caption" : "Prince Charles, in rose-red with a broad lace collar, rests a hand on the head of a huge seated mastiff. To the left stand Princess Mary, in shiny white, and the smaller Prince James, in a lace cap. On the right Princess Elizabeth holds the baby Princess Anne, with a small spaniel below. Behind are a green curtain and a red-covered table with a jug and fruit.",
+      "collection" : "Royal Collection, Windsor Castle",
+      "collectionURL" : "https://www.rct.uk/collection/404405/the-five-eldest-children-of-charles-i",
       "dateDisplay" : "1637",
       "id" : "wikidata-Q3937419",
       "image" : {
@@ -65271,6 +65282,8 @@
         "sitelinks" : 5
       },
       "tags" : [
+        "animals",
+        "family",
         "group-portrait",
         "portrait"
       ],
@@ -83686,10 +83699,10 @@
       "artist" : "Peter Paul Rubens",
       "artistDeathYear" : 1640,
       "artistSort" : "Rubens, Peter Paul",
-      "caption" : "Venus, nude and golden-haired, clings to Adonis with both arms as he holds a spear high in his raised hand, a red cloak slung over his shoulder. A small winged child hugs his leg from behind, while a white hound leaps up beside him and a brown dog prowls at lower right. Two white swans and a golden chariot wait at the left, in a wooded landscape opening onto fields.",
+      "caption" : "Venus, golden-haired and nude but for a strip of white cloth, clings to Adonis, who bends his face to hers while one raised arm holds a spear upright. A red cloak hangs from his shoulder, and a small winged boy clutches at him from the right. Two white swans and a golden chariot are at the left, three dogs at the right, with woods and open fields behind.",
       "collection" : "Hermitage Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q9372002",
-      "dateDisplay" : "1610s",
+      "collectionURL" : "https://www.hermitagemuseum.org/digital-collection/48132?lng=en",
+      "dateDisplay" : "1610–1611",
       "id" : "wikidata-Q9372002",
       "image" : {
         "format" : "jpeg",
@@ -83713,7 +83726,10 @@
         "sitelinks" : 7
       },
       "tags" : [
+        "animals",
+        "hunting",
         "mythological",
+        "nsfw",
         "nude"
       ],
       "title" : "Venus and Adonis (Rubens, 1614)",
