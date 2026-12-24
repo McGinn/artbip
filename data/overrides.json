@@ -505,7 +505,9 @@
   "cleveland-135185": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "A broad blue-grey mountain, outlined in dark blue, rises under a blue sky. Pine foliage reaches across the top from the left, and a dark, round-topped pine stands at right. Rounded green trees and patches of orange earth fill the ground below. Most of the picture is laid in short, flat strokes, with longer lines tracing the ridges and curving through the pine.",
+    "year": 1904
   },
   "cleveland-135420": {
     "tags": [
@@ -1129,7 +1131,8 @@
   "met-436820": {
     "tags": [
       "portrait"
-    ]
+    ],
+    "caption": "A dark-haired woman in a long, high-waisted white dress with sheer sleeves stands with her body turned slightly aside and looks out at us. Her arms hang at her sides and her cheeks are flushed pink. The skirt spreads to the lower left and hides her feet. The background is a hazy grey-beige."
   },
   "met-436838": {
     "tags": [
@@ -1639,10 +1642,12 @@
   },
   "met-438822": {
     "tags": [
-      "animals"
+      "animals",
+      "landscape"
     ],
-    "caption": "A lion feeds on spotted prey beneath an immense screen of leaves and flowers. The small, bloody encounter is almost engulfed by Rousseau’s carefully layered foliage, whose repeated shapes turn the imagined jungle into a dense ornamental world.",
-    "movement": "naïve art"
+    "caption": "A lion feeds on spotted prey beneath an immense screen of leaves and flowers. The small, bloody encounter is almost engulfed by Rousseau's carefully layered foliage, whose repeated shapes turn the imagined jungle into a dense ornamental world.",
+    "movement": "naïve art",
+    "year": 1907
   },
   "met-44858": {
     "tags": [
@@ -3017,9 +3022,15 @@
   },
   "wikidata-Q104120179": {
     "tags": [
+      "animals",
+      "figure",
+      "nsfw",
       "nude"
     ],
-    "caption": "A woman turns to look back over her shoulder, her pale back prominent against green water. Other nude figures, flowing hair and a large goldfish fill Klimt's shimmering underwater scene."
+    "caption": "A red-haired nude crouches with her back to us and looks round over her shoulder. The head of a large golden fish pushes in from the left edge behind her. Above, two more nude women float among long hair, winding blue strands and gold flecks.",
+    "dateDisplay": "1901–1902",
+    "year": 1901,
+    "collectionURL": "https://www.kunstmuseum-so.ch/de/sammlung/werke/27545-goldfische"
   },
   "wikidata-Q1044742": {
     "tags": [
@@ -5044,7 +5055,8 @@
     "caption": "Amélie Matisse turns her face toward the viewer beneath a large blue-brimmed hat filled with colourful forms. Green strokes mark her forehead and nose, while pink, yellow and mauve patches shape her face against a loosely brushed pastel background.",
     "dateDisplay": "1905",
     "year": 1905,
-    "movement": "Fauvism"
+    "movement": "Fauvism",
+    "collectionURL": "https://www.sfmoma.org/artwork/91.161/"
   },
   "wikidata-Q14425553": {
     "tags": [
@@ -6467,7 +6479,8 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Robert de Montesquiou sits with his head turned, holding a cane in one white-gloved hand. Boldini's sweeping strokes animate the grey-brown suit, while the elongated pose gives the writer a deliberately theatrical air."
+    "caption": "Robert de Montesquiou sits turned to the left, his face almost in profile, holding up a cane with a bright blue handle. He wears white gloves, a white collar and a broad black tie. His dark hair is swept back and his moustache turns up at the ends.",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/le-comte-robert-de-montesquiou-9250"
   },
   "wikidata-Q17510059": {
     "tags": [
@@ -6891,13 +6904,14 @@
   },
   "wikidata-Q18386245": {
     "tags": [
+      "animals",
       "group-portrait",
       "night",
       "portrait",
       "seascape",
       "self-portrait"
     ],
-    "caption": "Marie and P.S. Krøyer walk arm in arm along the beach, with a brown dog beside them. Her white dress and his pale suit stand against the blue sea. A yellow moon casts broken reflections toward the shore, while a distant sailboat appears near the left edge.",
+    "caption": "Marie and P.S. Krøyer walk arm in arm along the beach, with a brown dog beside them. Her white dress and his pale suit stand against the blue sea. A yellow moon casts broken reflections toward the shore, while two distant ships sit on the horizon near the left edge.",
     "dateDisplay": "1899",
     "year": 1899,
     "collectionURL": "https://www.hirschsprung.dk/en/collection/art/p-s-kroyer"
@@ -7412,10 +7426,12 @@
   },
   "wikidata-Q18891111": {
     "tags": [
-      "portrait"
+      "figure",
+      "interior"
     ],
-    "caption": "A couple in dark clothes stand locked in an embrace beside a window, their faces merged into one shape as they kiss. At left a blue-green curtain is drawn almost across the window, leaving only a narrow bright strip of the world outside. The rest of the room lies in deep reddish-purple shadow.",
-    "movement": "Expressionism"
+    "caption": "A couple in dark clothes stand locked in an embrace beside a window, their faces merged into one shape as they kiss. At left a blue-green curtain with a scalloped edge covers most of the window, leaving a narrow bright strip of the world outside. The room around them is dark, with purplish shadow at right and deep blue-green at lower left.",
+    "movement": "Expressionism",
+    "collectionURL": "https://www.munch.no/en/object/MM.M.00059"
   },
   "wikidata-Q18908121": {
     "tags": [
@@ -8165,9 +8181,10 @@
     "tags": [
       "family",
       "group-portrait",
+      "interior",
       "portrait"
     ],
-    "caption": "The three Wyndham sisters gather on a patterned sofa in pale gowns whose folds spread across the foreground. Two look towards the viewer, while the sister seated higher at the right turns to the left. White flowers fill the lower right, and a large gold-framed portrait hangs above them in the shadowed room.",
+    "caption": "Three sisters in white gowns gather on a pale patterned sofa, their skirts spreading across the foreground. The one in the middle looks straight out, while the one at the right sits higher and turns her head to the left. White flowers fill the lower right, and a large gold-framed portrait of a woman hangs in the shadows above.",
     "title": "The Wyndham Sisters: Lady Elcho, Mrs. Adeane, and Mrs. Tennant",
     "dateDisplay": "1899",
     "year": 1899,
@@ -8177,9 +8194,10 @@
     "tags": [
       "family",
       "figure",
-      "nsfw"
+      "nsfw",
+      "nude"
     ],
-    "caption": "A mother holds a standing, unclothed child close beside her face. The child's hand rests at her neck, while she supports the child's thigh. An oval mirror in a dark frame rises behind their heads. Broad blue and white strokes describe the mother's sleeves and the fabric gathered across her lap.",
+    "caption": "A seated woman in a cream and blue robe presses her face against the cheek of a naked, fair-haired boy who stands beside her. His arm goes around the back of her neck, and she holds it with one hand. Her other hand grips his thigh. Behind them is a large oval mirror in a dark frame.",
     "title": "Mother and Child (The Oval Mirror)",
     "dateDisplay": "c. 1899",
     "year": 1899,
@@ -13020,9 +13038,12 @@
   },
   "wikidata-Q3235403": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "nsfw",
+      "nude"
     ],
-    "caption": "One woman holds a shallow dish across her body while her companion carries pink flowers at the right. Their blue clothing and warm skin stand out against broad patches of green and yellow, with dark contours giving the figures a still, solid presence."
+    "caption": "Two dark-haired women stand close together, seen from the thighs up. The one on the left is bare to the waist and holds a shallow tray heaped with red-orange shapes. Her companion, at the right, tilts her head and raises a bunch of pink flowers. Her blue cloth is tied over one shoulder and leaves one breast bare. Behind them are patches of green, dark blue and yellow.",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/436446"
   },
   "wikidata-Q3235872": {
     "tags": [
@@ -13397,7 +13418,8 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Ambroise Vollard sits with his legs crossed and a book resting in his lap. Cézanne builds the face, brown suit and surrounding room from related patches of colour, making the figure seem both solidly present and inseparable from the painted surface."
+    "caption": "A bearded man in a brown suit, white shirt and dark bow tie sits facing us with his legs crossed and his head tilted slightly forward. One hand holds a book in his lap. A window opens at the upper left, and the wall at the upper right is patched with orange and brown.",
+    "collectionURL": "https://petitpalais.paris.fr/explorer/collections/panorama-des-collections/xixe-siecle/portrait-dambroise-vollard"
   },
   "wikidata-Q3399385": {
     "tags": [
@@ -13772,9 +13794,12 @@
   },
   "wikidata-Q3541051": {
     "tags": [
+      "family",
+      "figure",
       "mythological"
     ],
-    "caption": "Lemminkäinen's mother kneels beside his pale, motionless body, one hand resting on his chest as she looks upwards. Skulls and small flowers lie on the stony bank, while a swan floats on the black water beyond the red rocks."
+    "caption": "A woman in a pale headscarf sits on a pebbled shore beside a pale, naked man lying on a white sheet, a cloth over his eyes. She leans on one arm, rests her other hand on his torso and looks up. Skulls, bones and small flowers lie around them. Beyond a line of red-topped rocks, a swan floats on black water at upper left. Wavy gold rays come down from the top edge.",
+    "collectionURL": "https://kokoelma.kansallisgalleria.fi/en/object/398211"
   },
   "wikidata-Q3543882": {
     "tags": [
@@ -15681,7 +15706,9 @@
     "tags": [
       "still-life"
     ],
-    "caption": "Apples and oranges spill across white drapery between a shallow plate, a raised bowl and a flower-painted jug. The folds and patterned fabrics tilt and turn around the fruit, making the tabletop feel carefully constructed yet oddly unstable."
+    "caption": "Apples and oranges lie on a rumpled white cloth. Some are piled on a white plate at left and others in a white footed bowl behind it. At right, more fruit sits in front of a white jug painted with flowers. Patterned fabrics hang behind and at both sides.",
+    "dateDisplay": "c. 1899",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/pommes-et-oranges-1470"
   },
   "wikidata-Q3874247": {
     "tags": [
@@ -18366,10 +18393,12 @@
   },
   "wikidata-Q5793788": {
     "tags": [
-      "group-portrait",
-      "portrait"
+      "figure",
+      "nsfw",
+      "nude"
     ],
-    "caption": "Two seated figures occupy the foreground beneath pink blossoms, one facing us and the other turned sideways. Behind them, a red-bearded figure props his chin on his hand; the three distinct poses sit within broad, sharply bounded areas of colour."
+    "caption": "Two bare-chested figures sit close together on the ground, one facing us, the other turned to the side with long red hair and small white flowers in it. Behind them at left, a red-bearded man in a loose, long-sleeved garment holds his hand to his mouth. Blossoms hang above, and fruit lies in front.",
+    "collectionURL": "https://sammlung-online.museum-folkwang.de/de/werke/3010.html"
   },
   "wikidata-Q579455": {
     "tags": [
@@ -19477,7 +19506,9 @@
       "landscape"
     ],
     "caption": "Orange-gold cliffs of a quarry, dotted with green trees and topped with grey blocks of stone, fill the foreground. Behind them the pale blue-grey peak of Mont Sainte-Victoire rises into a blue sky, and a tall, thin tree climbs the right edge.",
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "dateDisplay": "c. 1895–1899",
+    "year": 1895
   },
   "wikidata-Q683274": {
     "tags": [
@@ -19929,10 +19960,13 @@
   },
   "wikidata-Q7738501": {
     "tags": [
+      "animals",
+      "figure",
       "seascape"
     ],
-    "caption": "A shirtless Black man in pale trousers lies propped on the deck of a small dismasted boat that tilts in heavy blue-grey waves, his face turned to the right. Sharks, some with open jaws, swim close around the boat, and jointed green and yellow stalks spill from the hold and over the side. A waterspout rises from the sea at upper right, and a distant sailing ship shows on the horizon at upper left.",
-    "movement": "Impressionism"
+    "caption": "A shirtless Black man in pale trousers lies propped on the sloping deck of a small boat with a broken mast, his head turned to the right. Stalks of sugarcane trail from the open hatch across the deck. Sharks crowd the heavy waves in front of the boat, two with open jaws. A waterspout rises at upper right, and a distant sailing ship shows on the horizon at upper left.",
+    "movement": "Impressionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/11122"
   },
   "wikidata-Q7746028": {
     "tags": [
@@ -20243,9 +20277,16 @@
   },
   "wikidata-Q84628758": {
     "tags": [
-      "mythological"
+      "figure",
+      "mythological",
+      "nsfw",
+      "nude"
     ],
-    "caption": "Two pale bodies stretch across the foreground, while two more faces emerge among the flowing hair at the right. Klimt threads the figures through bands of flowers and curling gold lines, making their outlines merge with the surrounding ornament."
+    "caption": "Two nude women lie stretched out, one above the other, among flowers, small fish and a broad spotted band. Lines edged with dots loop across the scene. One woman has her head back and her eyes closed. The other looks out from a mass of long hair. Two more faces appear beyond them.",
+    "dateDisplay": "1904–07",
+    "year": 1904,
+    "collection": "Private collection",
+    "collectionURL": "https://www.klimt-database.com/en/klimts-artworks/1904-1906/the-klimt-affair-surrounding-the-faculty-paintings/"
   },
   "wikidata-Q867403": {
     "tags": [
@@ -20269,9 +20310,12 @@
   },
   "wikidata-Q871812": {
     "tags": [
-      "mythological"
+      "mythological",
+      "nsfw",
+      "nude"
     ],
-    "caption": "The dead Icarus lies limp across a dark rock at the water's edge, his dark-skinned body still strapped into huge brown and cream feathered wings. Two sea-nymphs lean over him, the further one holding a small lyre, while a third rises from the water below with her back to us. Beyond them the sea stretches away to gold-lit cliffs."
+    "caption": "The dead Icarus lies limp on a dark rock above the water, a cloth over his hips and huge brown and cream wings still strapped to his arms. Two bare-breasted sea-nymphs lean over him, the further one holding up a small lyre. A third, nude and seen from behind, rises from the water below. Beyond them the sea runs back to cliffs lit gold.",
+    "collectionURL": "https://www.tate.org.uk/art/artworks/draper-the-lament-for-icarus-n01679"
   },
   "wikidata-Q873639": {
     "tags": [
@@ -22566,9 +22610,10 @@
   "nga-46573": {
     "tags": [
       "everyday-life",
-      "family"
+      "family",
+      "figure"
     ],
-    "caption": "A red-haired woman in a yellow and pale green gown, a large sunflower pinned at her bodice, steadies a nude toddler on her lap who holds up a gilt hand mirror.",
+    "caption": "A red-haired woman in a loose yellow and pale green gown, a large sunflower at her chest, sits in a green armchair with a nude toddler on her lap. Together they hold up a gold-rimmed hand mirror, which shows the child's face. A larger mirror on the wall reflects them both.",
     "title": "Woman with a Sunflower",
     "artist": "Mary Cassatt",
     "artistSort": "Cassatt, Mary",
