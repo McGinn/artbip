@@ -27,6 +27,7 @@ import argparse, json, os, re, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(HERE, "data/manifest.json")
+OVERRIDES = os.path.join(HERE, "data/overrides.json")
 CACHE = os.path.join(HERE, "work/enrich-cache.json")
 ENDPOINT = "https://query.wikidata.org/sparql"
 UA = "artbip/0.1 (https://github.com/McGinn/artbip)"
@@ -124,6 +125,8 @@ def main():
     with open(MANIFEST, encoding="utf-8") as fh:
         original = fh.read()
     manifest = json.loads(original)
+    with open(OVERRIDES, encoding="utf-8") as fh:
+        overrides = json.load(fh)
     works = manifest["works"]
 
     # Refuse to touch the manifest unless we can reproduce it byte for byte
@@ -180,8 +183,11 @@ def main():
         elif "artistBirthYear" in w:
             del w["artistBirthYear"]
         # Death years mostly came from the museums, which know their own
-        # objects better, so only fill the gaps.
-        if w.get("artistDeathYear") is None and rec.get("artistDeathYear") is not None:
+        # objects better, so only fill the gaps -- unless overrides.json holds
+        # an explicit null: that work's maker is anonymous, and the year on
+        # record belongs to someone else.
+        withdrawn = overrides.get(w["id"], {}).get("artistDeathYear", 0) is None
+        if not withdrawn and w.get("artistDeathYear") is None and rec.get("artistDeathYear") is not None:
             w["artistDeathYear"] = rec["artistDeathYear"]
             filled["artistDeathYear"] += 1
 
