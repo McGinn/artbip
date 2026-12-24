@@ -364,7 +364,7 @@
       "artist" : "Paul Cezanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cezanne, Paul",
-      "caption" : "Tilted perspectives and a rumpled white cloth hold a basket of apples in restless tension, Cezanne's faceted brushwork turning still life into architecture.",
+      "caption" : "A tipped basket of green, yellow and red apples sits beside a dark, leaning bottle on a brown wooden table. More apples lie on and around a crumpled white cloth with red stripes. Behind them is a plate of stacked biscuits, against a blue-green wall.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/111436",
       "dateDisplay" : "c. 1893",
@@ -403,7 +403,7 @@
       ],
       "title" : "The Basket of Apples",
       "wikidata" : "Q3956440",
-      "year" : 1887
+      "year" : 1893
     },
     {
       "artist" : "Mary Cassatt",
@@ -1083,7 +1083,7 @@
       "artist" : "Henri de Toulouse-Lautrec",
       "artistDeathYear" : 1901,
       "artistSort" : "Toulouse-Lautrec, Henri de",
-      "caption" : "A circus rider balances on a cantering white horse as she prepares to rise and leap through a paper hoop held in the foreground. Sketchy pastel and charcoal strokes keep horse, rider and ring in motion.",
+      "caption" : "A woman with orange hair and a flared green skirt rides a dappled grey horse around a circus ring. At the left a ringmaster in a tailcoat trails a long whip. At the top edge, a clown on a red stand and a large paper hoop are both cut off. A few spectators sit on red and white benches.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/16146",
       "dateDisplay" : "1887–88",
@@ -1118,7 +1118,9 @@
         "sitelinks" : 8
       },
       "tags" : [
-        "everyday-life"
+        "animals",
+        "everyday-life",
+        "theatre"
       ],
       "title" : "Equestrienne (At the Cirque Fernando)",
       "wikidata" : "Q3607561",
@@ -1707,7 +1709,7 @@
       "artist" : "Winslow Homer",
       "artistDeathYear" : 1910,
       "artistSort" : "Homer, Winslow",
-      "caption" : "Two fishermen haul a herring-laden net over the gunwale of a pitching dory, the heaving grey-green swell and lowering sky conveying real physical danger.",
+      "caption" : "Two figures in brimmed hats work from a small wooden boat on a rough green and grey sea. One bends over a net full of blue and silver fish; the other crouches at the end of the boat, back turned. A red float bobs in front, and faint sails stand on the hazy horizon.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/25865",
       "dateDisplay" : "1885",
@@ -1743,7 +1745,8 @@
       },
       "tags" : [
         "everyday-life",
-        "seascape"
+        "seascape",
+        "work"
       ],
       "title" : "The Herring Net",
       "wikidata" : "Q20273499",

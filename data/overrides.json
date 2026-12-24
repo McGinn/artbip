@@ -62,7 +62,9 @@
     "tags": [
       "still-life"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "A tipped basket of green, yellow and red apples sits beside a dark, leaning bottle on a brown wooden table. More apples lie on and around a crumpled white cloth with red stripes. Behind them is a plate of stacked biscuits, against a blue-green wall.",
+    "year": 1893
   },
   "artic-111442": {
     "tags": [
@@ -154,9 +156,11 @@
   },
   "artic-16146": {
     "tags": [
-      "everyday-life"
+      "animals",
+      "everyday-life",
+      "theatre"
     ],
-    "caption": "A circus rider balances on a cantering white horse as she prepares to rise and leap through a paper hoop held in the foreground. Sketchy pastel and charcoal strokes keep horse, rider and ring in motion.",
+    "caption": "A woman with orange hair and a flared green skirt rides a dappled grey horse around a circus ring. At the left a ringmaster in a tailcoat trails a long whip. At the top edge, a clown on a red stand and a large paper hoop are both cut off. A few spectators sit on red and white benches.",
     "movement": "Post-Impressionism"
   },
   "artic-16298": {
@@ -235,9 +239,11 @@
   "artic-25865": {
     "tags": [
       "everyday-life",
-      "seascape"
+      "seascape",
+      "work"
     ],
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "caption": "Two figures in brimmed hats work from a small wooden boat on a rough green and grey sea. One bends over a net full of blue and silver fish; the other crouches at the end of the boat, back turned. A red float bobs in front, and faint sails stand on the hazy horizon."
   },
   "artic-260424": {
     "tags": [
