@@ -300,7 +300,8 @@
     "tags": [
       "interior"
     ],
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "caption": "A wooden bed with a red blanket fills the right side of a small room whose walls and doors now look blue. Two yellow chairs and a table with a jug and basin stand to the left, near a green-framed window. Pictures hang above the bed, and the floor is streaked with green and pinkish brown."
   },
   "artic-31285": {
     "tags": [
@@ -727,7 +728,8 @@
       "everyday-life",
       "music"
     ],
-    "caption": "A fiddler and two listeners gather inside a barn, while a Black labourer listens from outside the open door. Music connects the four men across the composition, but Mount keeps their spaces visibly divided, reflecting the racial boundaries of antebellum America."
+    "caption": "Inside an open barn, a boy in a blue cap sits playing the fiddle. An older man sits further back, and another man stands near the door with a hand in his pocket. Outside, screened from them by the door, a Black man in a worn coat and patched overalls leans on the planks with his head tilted and his hat in his hand. A jug and an axe stand nearby.",
+    "collectionURL": "https://www.clevelandart.org/art/1991.110"
   },
   "cleveland-159234": {
     "tags": [
@@ -977,8 +979,11 @@
   },
   "met-435882": {
     "tags": [
+      "flowers",
       "still-life"
-    ]
+    ],
+    "caption": "Yellow, orange, red and green apples lie on a wooden table partly covered by a crumpled white cloth. Behind them, towards the right, a pale flowerpot holds a plant with large green leaves and small pink flowers. The background is blue-green, with a dark blue strip down the right side.",
+    "year": 1890
   },
   "met-435888": {
     "tags": [
@@ -1130,9 +1135,10 @@
   },
   "met-436528": {
     "tags": [
+      "flowers",
       "still-life"
     ],
-    "caption": "Van Gogh fills a white pitcher with cobalt irises whose thick, urgent strokes electrify the pale ground. The violet-blue flowers and green leaves turn the still life into an experiment in vibrating colour."
+    "caption": "A large bunch of blue irises with long green leaves spreads from a pale, round-bellied jug on a green surface. The background is off-white, with ridges of thick paint. The colours have faded over time."
   },
   "met-436529": {
     "tags": [
@@ -1612,9 +1618,10 @@
   },
   "met-437879": {
     "tags": [
-      "portrait"
+      "figure"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A young woman turns her head over her shoulder with a slight, closed-lipped smile. Light falls on her high forehead and one side of her face, and a small earring glints in the shadow. She is wrapped in pale blue-grey cloth, with a yellowish scarf hanging from the back of her head. The background is almost black."
   },
   "met-437881": {
     "tags": [
@@ -1660,7 +1667,8 @@
   "met-437980": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "Two dark green cypresses crowd the left and centre of the canvas, the taller one cut off by the top edge. Curling strokes shape the trees, the yellow-green undergrowth and the blue hills behind. A thin yellow crescent moon hangs at upper right in a turquoise sky with pink and cream clouds."
   },
   "met-437990": {
     "tags": [
@@ -2037,7 +2045,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Ingres records the light-absorbing black lace and velvet of Madame Moitessier's gown with minute precision, setting its dense textures against her cool gaze and flower-crowned hair.",
+    "caption": "A woman in an off-the-shoulder black velvet and lace gown stands before a patterned maroon wall, with roses in her dark hair. One hand holds a long string of pearls, the other a closed fan and a black lace shawl. A gilded chair stands at lower left.",
     "movement": "Classicism"
   },
   "nga-33253": {
@@ -2146,8 +2154,10 @@
   },
   "nga-43624": {
     "tags": [
-      "portrait"
-    ]
+      "everyday-life",
+      "figure"
+    ],
+    "caption": "A woman in a dark blue dress and black hat sits before an iron fence and looks out at us, with an open book and a sleeping puppy in her lap. Beside her a girl in white with a large blue sash stands with her back to us, holding a bar. White steam hides much of the view beyond."
   },
   "nga-46": {
     "tags": [
@@ -2555,9 +2565,10 @@
   },
   "rijks-200107947": {
     "tags": [
-      "portrait"
+      "figure",
+      "religious"
     ],
-    "caption": "Light from behind the reader falls on the open book and the single hand resting across its page, leaving her face in shadow. The bright paper and wrinkled skin draw attention to the act of reading rather than to her uncertain identity.",
+    "caption": "An old woman bends over a huge book lying open on her lap, one wrinkled hand flat on the page. She wears a gold-trimmed headdress and a red cloak with a grey fur collar. Light falls on the paper and her hand, while her face stays in shadow.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-200107952": {
@@ -2865,7 +2876,7 @@
     "tags": [
       "still-life"
     ],
-    "caption": "Bright reflections pick out the silver jug’s curling ornament beside a blue-and-white porcelain bowl of citrus fruit. A glass rises behind them in an elaborate gold mount, while an open watch sits near the dark table edge at the lower right.",
+    "caption": "A silver jug with swirling ornament and a raised lid stands on a ledge in a dark arched niche. Behind it, a large glass of white wine rests on a golden holder. To the right, a blue-and-white bowl tips forward among lemons and oranges, with an open watch and a pink ribbon beside it.",
     "movement": "Dutch Golden Age painting"
   },
   "rijks-200109429": {
@@ -3306,7 +3317,8 @@
       "everyday-life",
       "landscape"
     ],
-    "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/19486/"
+    "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/19486/",
+    "caption": "A dense crowd in dark suits and pale summer dresses gathers in the shade of a tree on a little river island. On its right side stands a woman in white with a blue sash. White sails rise at the far left, beyond a group of swimmers. An empty brown rowing boat points towards the islet from the lower left, and green boats are cut off by the bottom edge."
   },
   "wikidata-Q1091086": {
     "tags": [
@@ -3789,9 +3801,11 @@
       "landscape",
       "pastoral"
     ],
-    "caption": "Three shepherds and a woman gather around a stone tomb. Two men point toward its inscription, “Et in Arcadia ego,” bringing a reminder of mortality into the wooded Arcadian landscape.",
+    "caption": "Three shepherds in short draped cloth and a woman in long robes gather around a large stone tomb. One bearded man kneels to read the carved words \"Et in Arcadia ego\", while a younger man points to them and looks up at her. Trees and distant mountains stand behind.",
     "dateDisplay": "c. 1638",
-    "movement": "Classicism"
+    "movement": "Classicism",
+    "collection": "Musée du Louvre",
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062528"
   },
   "wikidata-Q1142058": {
     "tags": [
@@ -3891,9 +3905,10 @@
       "religious",
       "supernatural"
     ],
-    "caption": "Belshazzar turns toward a mysterious hand writing Hebrew letters on the wall. His raised arm and the spilling vessel beside him carry the sudden shock through the richly dressed banquet guests.",
+    "caption": "A bearded king in a gold cloak, white turban and small crown twists round, one arm flung out, to stare at a hand writing glowing Hebrew letters. At right a woman in red shrinks away, tipping wine from her goblet. At left a bearded man and a woman with pearls in her hair gape in alarm.",
     "dateDisplay": "c. 1636–1638",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/rembrandt-belshazzar-s-feast"
   },
   "wikidata-Q11690349": {
     "tags": [
@@ -3963,9 +3978,13 @@
   },
   "wikidata-Q1171740": {
     "tags": [
-      "landscape"
+      "architecture",
+      "landscape",
+      "night"
     ],
-    "caption": "A brilliant light radiates through the blue sky above a white house with green shutters and an orange-red roof. Short, restless strokes animate the walls, trees and pale road, where a dark-clad figure passes in front of the garden."
+    "caption": "A long white house with green shutters and an orange-red roof stands behind bushes and a low wall. Two of its upstairs windows show a narrow strip of bright red. Rings of pale yellow strokes surround a star in the blue sky. A woman in a dark dress walks along the road, and two more dark figures stand by the gateposts.",
+    "dateDisplay": "June 1890",
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/39642?lng=en"
   },
   "wikidata-Q11740522": {
     "tags": [
@@ -4354,10 +4373,12 @@
   },
   "wikidata-Q1212737": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior"
     ],
-    "caption": "Three women sit among patterned cushions and carpets while a fourth turns beside the curtain at right. Light falls across white sleeves, jewellery and glazed tiles, linking the figures to the rich surfaces of the room.",
-    "movement": "Orientalism"
+    "caption": "Three women sit on carpets in a dim, tiled room, one leaning on a cushion at left and another holding the tube of a hookah. At right a Black woman in a blue bodice, seen from behind, raises one hand and turns her head towards them.",
+    "movement": "Orientalism",
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010065869"
   },
   "wikidata-Q1212861": {
     "tags": [
@@ -4463,10 +4484,11 @@
       "flowers",
       "landscape"
     ],
-    "caption": "A church with pointed windows and a square bell tower rises against a deep blue sky. Pale paths divide around its blue-violet walls, and a woman walks along the left branch beside patches of green grass and small flowers.",
-    "dateDisplay": "1890",
+    "caption": "A stone church with a square tower and tall blue windows stands against a deep blue sky, with patches of orange on its roofs. In front, a pale path forks around a wedge of grass and flowers. A woman in a blue skirt walks on the left branch.",
+    "dateDisplay": "June 1890",
     "year": 1890,
-    "movement": "Post-Impressionism"
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/leglise-dauvers-sur-oise-vue-du-chevet-755"
   },
   "wikidata-Q1213936": {
     "tags": [
@@ -4518,7 +4540,7 @@
     "artistSort": "Ingres, Jean-Auguste-Dominique",
     "artistDeathYear": 1867,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-source-525",
-    "caption": "A standing nude holds a tilted water jar beside her head. Its stream falls past her curved body into the pool at her feet, set against a narrow recess of rock and foliage.",
+    "caption": "A nude woman stands against a dark rock wall, one arm raised over her head to steady a clay jar on her shoulder. Water spills from the jar over her other hand and falls into the pool at her feet. Leaves hang above her, and a yellow iris grows at lower left.",
     "movement": "Classicism"
   },
   "wikidata-Q12162390": {
@@ -9057,11 +9079,11 @@
   },
   "wikidata-Q2225699": {
     "tags": [
+      "figure",
       "flowers",
-      "mythological",
-      "portrait"
+      "mythological"
     ],
-    "caption": "A woman wearing a dense wreath of flowers and foliage holds a flowered staff at the left. Light picks out her face, pearl earring and embroidered gown against a dark, leafy setting. Her other hand gathers pale green drapery across the front of her costume.",
+    "caption": "A young woman stands turned to the left, her face towards us, in a thick wreath of flowers and greenery. One hand holds a slanting staff wound with flowers; the other lifts a satin mantle at her waist. She wears a pearl earring, a patterned scarf crossed over her chest and an embroidered dress with a wide, striped sleeve. Dark foliage surrounds her.",
     "dateDisplay": "1634",
     "year": 1634,
     "collectionURL": "https://www.hermitagemuseum.org/digital-collection/43371",
@@ -10165,12 +10187,17 @@
   },
   "wikidata-Q2413468": {
     "tags": [
-      "mythological"
+      "allegorical",
+      "animals",
+      "figure",
+      "landscape",
+      "supernatural"
     ],
     "artist": "Attributed to Francisco Goya",
     "artistSort": "Goya, Francisco (attributed to)",
-    "caption": "A giant rises above the hills with his back turned and a fist raised. Far below, people, carts and animals scatter across the dark foreground; the difference in scale makes their panic seem almost impossible to escape.",
-    "movement": "Romanticism"
+    "caption": "A naked giant, seen from behind, rises beyond dark hills with his left fist raised and cloud drifting around his hips. In the valley below, tiny people and cattle run in different directions around a covered wagon.",
+    "movement": "Romanticism",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-colossus/2a678f69-fbdd-409c-8959-5c873f8feb82"
   },
   "wikidata-Q2413789": {
     "tags": [
@@ -19601,10 +19628,13 @@
   },
   "wikidata-Q674846": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "interior",
+      "night"
     ],
-    "caption": "Inside the Café de la Gare at Arles at night, a green billiard table with a cue lying on it stands in the middle of a yellow wooden floor, under red walls and a green ceiling. The owner, in a white suit, stands beside it, and hanging lamps glow with rings of yellow light. A few customers sit slumped at small tables along the walls, and at the back are a counter with bottles and a vase of pink flowers, a clock and an open doorway.",
-    "movement": "Post-Impressionism"
+    "caption": "Inside the Café de la Gare at Arles at night, a green billiard table with a cue and three balls on it stands on a yellow wooden floor, between red walls and under a green ceiling. The landlord, dressed in white, stands beside it, and rings of yellow and orange dashes surround the glowing lamps. A few customers sit at small tables along the walls, most of them slumped. At the back are a pale green counter with bottles and a vase of pink flowers, a clock and an open doorway.",
+    "movement": "Post-Impressionism",
+    "collectionURL": "https://artgallery.yale.edu/collections/objects/12507"
   },
   "wikidata-Q677682": {
     "tags": [
@@ -19980,8 +20010,9 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Rembrandt faces us squarely with his hands on his hips, wearing a black beret and a loose brown robe tied at the waist with a sash, a dark collar and a strip of white shirt at his throat. Light falls on his lined face, which looks straight out from a plain dark brown background.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Rembrandt faces us with his hands on his hips, in a black beret and a loose brown smock belted at the waist. A dark collar stands open around his neck, with a sliver of white shirt at the throat. Light falls on one side of his lined face, against a plain dark background.",
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://www.khm.at/en/artworks/large-self-portrait-1516"
   },
   "wikidata-Q745098": {
     "tags": [
@@ -20157,7 +20188,9 @@
       "group-portrait",
       "portrait"
     ],
-    "caption": "Behind green iron railings, between open green shutters, the painter Berthe Morisot sits in a white dress with a fan in her hand, leaning on the rail. The violinist Fanny Claus stands at right in white with a flower in her hair, pulling on a glove and holding a green parasol, and the painter Antoine Guillemet stands between them in a dark suit and blue tie. A boy, probably Manet's son Léon, is half lost in the dark room behind, and a hydrangea in a blue-and-white pot and a small dog with a ball sit at the foot of the balcony."
+    "caption": "Behind a green balcony railing, between open green shutters, the painter Berthe Morisot sits in white, leaning on the rail with a closed fan in her hand. The painter Antoine Guillemet stands behind her in a dark jacket and bright blue tie. At right the violinist Fanny Claus, also in white, wears gloves and white flowers in her hair, with a closed green parasol held across her. A boy with a ewer is barely visible in the dark room. Below are a blue-flowered plant in a white pot, a small dog and a ball.",
+    "dateDisplay": "1868–69",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/le-balcon-707"
   },
   "wikidata-Q7759351": {
     "tags": [
@@ -20628,10 +20661,14 @@
   },
   "wikidata-Q9074913": {
     "tags": [
+      "music",
       "religious"
     ],
     "caption": "King Saul sits at the left in a striped turban topped by a small crown and a gold and red robe, holding a long spear, one eye hidden behind a fold of a dark curtain. At the lower right the young David, in red, plays a harp with his head bowed.",
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1651–1654 and c. 1655–1658",
+    "year": 1651,
+    "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/621-saul-and-david"
   },
   "wikidata-Q9081326": {
     "tags": [
@@ -20717,11 +20754,15 @@
   },
   "wikidata-Q920030": {
     "tags": [
+      "family",
       "group-portrait",
-      "portrait"
+      "interior",
+      "portrait",
+      "self-portrait"
     ],
-    "caption": "King Charles IV and Queen Maria Luisa stand at the front of their family, lined up across a room in jewels, gold-shot silks and pale blue-and-white sashes. The queen, at the centre, holds the hand of a small boy in red and has her arm round a young girl, while the king stands to the right of them. At the left the painter stands in shadow beside a large canvas, and at the right a young woman holds a baby; two large paintings hang on the wall behind.",
-    "movement": null
+    "caption": "A royal family stands in a loose line across a dim room, the women in white and gold dresses, most of the men and boys wearing blue-and-white sashes. The queen, at the centre, has an arm round a young girl and holds the hand of a small boy in red; the king stands to the right in a dark coat with several medals on the chest. At the far left the painter stands in shadow beside a large canvas. At the right a young woman holds a baby, and two huge paintings hang behind.",
+    "movement": null,
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-family-of-carlos-iv/f47898fc-aa1c-48f6-a779-71759e417e74"
   },
   "wikidata-Q920041": {
     "tags": [
@@ -20990,12 +21031,13 @@
   },
   "wikidata-Q9392174": {
     "tags": [
-      "nude",
+      "figure",
+      "narrative",
       "religious"
     ],
     "collection": "Mauritshuis",
     "collectionURL": "https://www.mauritshuis.nl/en/our-collection/artworks/147-susanna",
-    "caption": "Susanna, undressed for her bath and wearing a pearl necklace and bracelets, crouches forward and looks round at us, one hand pressed to her chest and the other holding a white cloth to her lap. Her white shift and a red drape lie over a bench beside her, and a gold vessel stands on a stone pedestal at the left. In the dark bushes at the right, the face of an old man is just visible watching her.",
+    "caption": "A naked young woman sits bent forward on a draped seat and looks out at us. She wears a pearl necklace and gold bracelets. One hand is at her breast, and the other holds a white cloth over her lap. Beside her lie a white shift and a deep red cloth. A gold-coloured vessel stands on a carved stone support at the left. In the dark bushes at the upper right, a man's face is just visible.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q9392232": {
@@ -21061,10 +21103,12 @@
   },
   "wikidata-Q941549": {
     "tags": [
-      "everyday-life"
+      "everyday-life",
+      "landscape"
     ],
-    "caption": "At La Grenouillère, a bathing and boating spot on the Seine, people in dark and white summer clothes stand and sit on a small round platform under a single tree, with narrow plank walkways leading off it to the left and right. Swimmers bob in the river at left, and at right visitors sit under the fringed roof of a moored building with large painted lettering on its side. Empty rowing boats lie in the foreground, and the rippling water is broken into blue, white and dark green strokes beneath a bank of yellow-green trees.",
-    "movement": "Impressionism"
+    "caption": "People stand and sit on a small round platform under a single tree in the middle of a river. Two women at its left wear dark bathing costumes, and bathers stand in the water beyond them. Narrow walkways lead left and right, the right one to a floating restaurant with large lettering on its side. Empty rowing boats lie in the foreground, on water broken into strokes of blue, white, ochre and dark green.",
+    "movement": "Impressionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/437135"
   },
   "wikidata-Q944909": {
     "tags": [
