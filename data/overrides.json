@@ -39,16 +39,19 @@
   },
   "artic-110663": {
     "tags": [
+      "animals",
       "battle",
       "literary"
     ],
-    "movement": "Romanticism"
+    "movement": "Romanticism",
+    "caption": "Two horsemen fight at close quarters under a dark, streaked sky. The one on the left, in a billowing pale cloak, holds a sword level. The one on the right, seen from behind, lifts a mace above his turban. At lower right a man with a curved knife crouches on the ground."
   },
   "artic-111317": {
     "tags": [
       "portrait"
     ],
-    "movement": "Neoclassicism"
+    "movement": "Neoclassicism",
+    "caption": "A man with thick brown curls and reddish side-whiskers looks straight at us, one hand on his hip and the other thumb tucked into his black embroidered jacket. A white cross hangs from a red ribbon at his neck, and a gold sword hilt shows at his side. Behind him are a wall striped in greens and a green curtain. Pale gloves, a rolled paper and a black hat rest on a chair at the lower left."
   },
   "artic-111436": {
     "tags": [
@@ -68,13 +71,16 @@
       "animals",
       "everyday-life"
     ],
-    "movement": "Rococo"
+    "movement": "Rococo",
+    "caption": "A small boy in a pale, wide-brimmed hat and a broad ruffled collar sits astride a dark brown ram, raising a thin branch in one hand. He wears a striped orange and black suit, a rose-coloured sash and buckled shoes. A bell hangs from the ram's yellow collar. Behind them are trees, blue hills and a bright, cloudy sky."
   },
   "artic-11272": {
     "tags": [
       "flowers"
     ],
-    "movement": null
+    "movement": null,
+    "caption": "Red cockscombs stand upright on the left of a gold six-panel folding screen, the tallest with a round, bristling head. To the right grow thick clumps of maize, with long, drooping green and brown leaves, pale feathery tassels and dark red silks. A patterned gold and green border runs around the edge.",
+    "year": 1650
   },
   "artic-11723": {
     "tags": [
@@ -223,10 +229,15 @@
   },
   "artic-27310": {
     "tags": [
+      "animals",
+      "family",
+      "nsfw",
+      "nude",
       "religious"
     ],
-    "caption": "The infant Christ reaches up to touch Mary’s face as she supports his bare body on her lap. Joseph and Elizabeth lean into the group, while the young John approaches beside a lamb; their linked gestures make the sacred gathering feel intimate.",
-    "movement": "Baroque"
+    "caption": "Mary, in a red dress with one breast bare, holds the naked Christ Child on her lap as he reaches up to her chin. At the left, bearded Joseph bends towards a lamb and young John, who wears an animal skin. Elizabeth, in a white headcloth, looks on from the right above a wicker cradle.",
+    "movement": "Baroque",
+    "year": 1615
   },
   "artic-27943": {
     "tags": [
@@ -269,9 +280,10 @@
   },
   "artic-43145": {
     "tags": [
+      "architecture",
       "landscape"
     ],
-    "caption": "A procession winds below a cliffside temple bathed in warm late light. Claude restores ancient Delphi to imagined grandeur, using atmospheric distance to soften the hills beyond.",
+    "caption": "A round, domed temple crowns a steep, wooded mountain under a blue sky with drifting cloud. A walled town and an arched bridge lie in shadow at its foot. In the right foreground, a piper leads people and a reddish-brown bull past tall, dark trees. Water and pale blue hills stretch away beyond.",
     "movement": "Classicism"
   },
   "artic-44018": {
@@ -283,17 +295,22 @@
   },
   "artic-4758": {
     "tags": [
+      "animals",
       "landscape"
     ],
-    "caption": "A church tower rises beyond a sunlit village, while a cart stands in the shady lane beneath spreading trees. Constable’s broken white highlights flicker across sky and ground, giving the rough paint surface the sparkle of a landscape still wet after rain.",
+    "caption": "A grey church tower rises over red-roofed houses at the left, under a blue sky full of thick white clouds. Tall trees fill the right half and shade a lane. In the foreground are a wooden plough, a black horse, a cart and a brown and white cow. One man leans on a gate, and another, in a red jacket, sits on the ground.",
     "movement": "Romanticism"
   },
   "artic-4796": {
     "tags": [
       "everyday-life",
-      "seascape"
+      "seascape",
+      "transport",
+      "work"
     ],
-    "movement": "Romanticism"
+    "movement": "Romanticism",
+    "caption": "A fishing boat packed with people leans in rough water under a tall, pale sail, a white flag at its masthead. A small boat with no one in it floats beside it. To the right a figure stands with one arm raised in a crowded open boat. Dark storm clouds part to show blue sky.",
+    "year": 1837
   },
   "artic-56905": {
     "tags": [
@@ -307,15 +324,16 @@
       "landscape",
       "religious"
     ],
-    "caption": "Saint John writes among fragments of ancient stone, with an eagle just behind him. Beyond this small foreground scene, Poussin arranges trees, an obelisk, a temple and distant hills into a landscape of measured intervals and clear, steady light.",
+    "caption": "A grey-bearded Saint John, in red with a yellow cloak, sits on the ground with a written page propped on his knees. An eagle stands behind him, and broken columns and cut stones lie around. Beyond the trees are an obelisk, a ruined temple, water and hills under a blue sky.",
     "movement": "Classicism"
   },
   "artic-59847": {
     "tags": [
       "mythological",
-      "nsfw"
+      "nsfw",
+      "nude"
     ],
-    "caption": "Mars raises a knotted cord over the blindfolded Cupid while Venus reaches across to restrain him. Cupid’s wings spread beneath his body; a bow, arrows and helmet lie on the ground as doves fly away at the upper right.",
+    "caption": "Mars, in red, raises a knotted cord over Cupid, who lies blindfolded on the ground with his mouth open and one white wing spread beside him. Venus, one breast bare, crouches at the left and reaches out to stop Mars. A plumed helmet, arrows, a quiver and a bow lie in front. At the upper right a dove flies off, with the wing of another at the edge.",
     "movement": "Caravaggisti"
   },
   "artic-60755": {
@@ -323,7 +341,8 @@
       "architecture",
       "landscape"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A tall, broken brick tower stands beside a still pool that reflects it. Ruined walls and fallen blocks of brickwork lie to its left. Across the water at right, a shepherd in red tends sheep below wooded hills, under heavy grey clouds with patches of blue."
   },
   "artic-61128": {
     "tags": [
@@ -362,13 +381,15 @@
     "tags": [
       "landscape"
     ],
-    "movement": "Hudson River school"
+    "movement": "Hudson River school",
+    "caption": "A snow-covered volcano, with a pinkish puff at its summit, rises behind brown mountains under a pale blue-grey sky. Below, a waterfall split by a large rock drops through dark forest into still water, where a person sits in a small boat. Palms and a big boulder stand on the right bank, and in the corner a figure in a straw-coloured hat sits by a path with a red jar."
   },
   "artic-80084": {
     "tags": [
       "religious"
     ],
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "caption": "Christ hangs alone on a rough wooden cross against a dark, empty background, lit from the right. His head rests on his shoulder, and a white cloth is wrapped round his hips, with one end hanging beside his leg. His feet are nailed side by side above a small wooden block. A board with writing in three scripts is fixed above him, and a crumpled scrap of paper is on the post below."
   },
   "artic-80530": {
     "tags": [
@@ -415,7 +436,9 @@
       "architecture",
       "landscape"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "A watermill with a broad red-tiled roof stands beside dark water on the right. Water pours down between its wheels. Tall trees with twisting trunks fill the left, where a man in a red jacket walks along a path under a cloudy sky.",
+    "year": 1665
   },
   "artic-87045": {
     "tags": [
@@ -447,13 +470,16 @@
   "artic-90048": {
     "tags": [
       "landscape"
-    ]
+    ],
+    "caption": "White and green waterfalls drop into a wide river between wooded banks in red, orange and gold. Two small figures, one standing and one seated, are on a rocky ledge in the foreground. Dark clouds hang low over the falls, breaking at the upper right to show bright cloud and blue sky."
   },
   "artic-95998": {
     "tags": [
-      "portrait"
+      "figure",
+      "military"
     ],
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "caption": "An old man with grey curls and a short beard turns his head towards the right, his face half in shadow. He wears a broad black cap with two curling plumes, a pearl earring, a polished steel collar and a black cloak. A gold chain with a medallion hangs across his chest against a plain grey-brown background."
   },
   "artic-97910": {
     "tags": [
@@ -512,7 +538,8 @@
   "cleveland-135420": {
     "tags": [
       "flowers"
-    ]
+    ],
+    "caption": "A white morning glory, seen from very close, fills most of the canvas. Its petals, shaded with grey, lilac and pale green, fan out from a light green throat that holds a small pale knob on a thin stalk. Part of a black petunia, with slate-blue folds, rises from the bottom edge towards the right."
   },
   "cleveland-135428": {
     "tags": [
@@ -532,7 +559,8 @@
     "tags": [
       "flowers",
       "landscape"
-    ]
+    ],
+    "caption": "Pale lily pads float in loose clusters on violet and blue water, which turns green towards the bottom of a very wide canvas. The largest group lies near the top, right of centre. At lower right, a red bloom and a yellow one stand out beside a white-green pad. No horizon or far bank is visible."
   },
   "cleveland-136682": {
     "tags": [
@@ -608,7 +636,7 @@
       "cityscape",
       "transport"
     ],
-    "caption": "A bird's-eye view of Lower Manhattan reduces buildings, tracks and the passing Church Street elevated train to flat planes of salmon, cream and black. Sheeler concentrates the city into a rhythmic pattern of shape, colour, light and shadow."
+    "caption": "A steep view down onto lower Manhattan, with buildings reduced to flat, sharp-edged shapes in salmon, cream, grey and brown. At right a brown elevated train runs beside empty tracks that slant up to the top edge. A large blue-black shadow spreads across the foreground."
   },
   "cleveland-150389": {
     "tags": [
@@ -2243,7 +2271,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A baby's face and one small hand emerge at the crest of a mountain of frilled white cloth and mosaic-like patchwork. Klimt lets shifting patterns and vivid color fill almost the entire square canvas."
+    "caption": "A baby's pale face and one small curled hand show among frilly white cloth at the top of a tall mound of patterned fabrics. The baby looks down and out of the picture. Below, patches of orange, blue, pink, green and purple spread to the bottom corners, many outlined in black. The background is a loosely brushed, mottled green."
   },
   "nga-576": {
     "tags": [
@@ -3063,10 +3091,11 @@
   },
   "wikidata-Q10468599": {
     "tags": [
-      "everyday-life"
+      "figure",
+      "narrative"
     ],
-    "collectionURL": "https://www.modernamuseet.se/en/stockholm/exhibitions/nils-dardel-and-the-modern-age/about-the-exhibition/",
-    "caption": "A pale, androgynous dandy lies with one hand at the heart and takes a final look in a small mirror. Women gather against the blue-purple background while the other man performs the role of a professional mourner, turning the death into an ambiguous, staged ritual.",
+    "collectionURL": "https://sis.modernamuseet.se/en/objects/1965/",
+    "caption": "A pale man in a green suit lies with his head on a large white pillow, eyelids lowered. One hand rests on his chest and a mirror lies loose in the other. Four figures surround him against deep blue. One presses a white handkerchief to his face, and another holds up a patterned red cloth over the man's legs.",
     "movement": "Modernism"
   },
   "wikidata-Q104875925": {
@@ -3124,7 +3153,9 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A dark-haired woman with red lips, her body in profile, turns her face towards us over a bare shoulder as a patterned robe slips down her arm. She holds an open fan against her chest. Behind her a bright yellow ground is scattered with pink and blue lotus blossoms, leaves and large long-tailed phoenixes."
+    "caption": "A dark-haired woman with red lips stands turned to the left, her patterned robe slipped from a bare shoulder. She holds an open fan against her chest and looks past us. The yellow ground behind her is scattered with leaves, pink and blue lotus blossoms and three large birds: a phoenix at upper left, a crane at right and a golden pheasant below it.",
+    "dateDisplay": "1917–1918",
+    "year": 1917
   },
   "wikidata-Q1065493": {
     "tags": [
@@ -5335,7 +5366,8 @@
     ],
     "caption": "Small red horsemen ride along a dark horizon beneath an expansive sky that fades from deep blue to pale cream. Below them, broad green and black bands alternate with narrower red, blue, ochre and white strips of ground.",
     "dateDisplay": "c. 1932",
-    "year": 1932
+    "year": 1932,
+    "collectionURL": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zh_9435/index.php?lang=en"
   },
   "wikidata-Q1523789": {
     "tags": [
@@ -5543,7 +5575,7 @@
       "architecture",
       "transport"
     ],
-    "caption": "A pale Victorian house rises behind a railroad track that crosses the foreground and hides its base. Sunlight illuminates the left wall and parts of the tower, while deep blue-grey shadows cover the porch and right side beneath a lightly brushed blue sky.",
+    "caption": "A pale Victorian house rises behind a railway track that crosses the foreground and hides its base. Sunlight strikes the left wall, the red chimneys, parts of the tower and a few porch columns, while much of the rest lies in deep blue-grey shadow beneath a lightly brushed blue sky.",
     "dateDisplay": "1925",
     "year": 1925,
     "movement": "",
@@ -6158,7 +6190,7 @@
       "figure",
       "interior"
     ],
-    "caption": "A woman reclines against a pillow with a cigarette between her lips, wearing a pink camisole and loose green-and-white striped trousers. Blue fabric patterned with pale flowers covers the bed and frames the scene; two closed books lie near her bare feet.",
+    "caption": "A dark-haired woman reclines against a pillow with a cigarette between her lips, wearing a thin-strapped camisole and loose striped trousers. Blue fabric patterned with pale flowers covers the bed and hangs at both sides of the scene. Two closed books lie near her bare feet.",
     "dateDisplay": "1923",
     "year": 1923,
     "collectionURL": "https://www.centrepompidou.fr/en/ressources/oeuvre/cpg8rdy"
@@ -6310,13 +6342,15 @@
   },
   "wikidata-Q17083478": {
     "tags": [
+      "animals",
       "everyday-life",
+      "landscape",
       "portrait"
     ],
-    "caption": "Fyodor Chaliapin stands on a snowy rise in a dark fur-trimmed coat and hat, one hand at his chest and the other holding a walking stick. A white dog looks up beside his feet; behind him, crowds, bright fairground stalls, a tall slide, and horse-drawn sledges fill the snow-covered town.",
+    "caption": "Fyodor Chaliapin stands on a snowy rise in a long dark coat lined with brown fur and a fur hat, his face turned to the left. One hand is at his chest and the other holds a twisted walking stick. A white dog with a black patch over one eye looks up at him. Behind them, crowds, fairground stalls, a tall slide and horse-drawn sledges fill a snow-covered town.",
     "dateDisplay": "1922",
     "year": 1922,
-    "collectionURL": "https://artsandculture.google.com/asset/portrait-of-fyodor-chaliapin/rgE05psGNUiB7w",
+    "collectionURL": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zh_1869/index.php?lang=en",
     "title": "Portrait of Fyodor Chaliapin — Russian Museum version"
   },
   "wikidata-Q1713690": {
@@ -7185,8 +7219,10 @@
   },
   "wikidata-Q18683417": {
     "tags": [
+      "animals",
       "everyday-life",
-      "portrait"
+      "figure",
+      "still-life"
     ],
     "caption": "A woman in a blue patterned dress raises a saucer of tea beside a gleaming samovar. Watermelon, fruit and baked goods crowd the white-covered table, while a cat stands on the railing beside her shoulder. Beyond the terrace, church towers and market buildings stretch beneath a blue sky with pink clouds.",
     "dateDisplay": "1918",
@@ -7196,10 +7232,13 @@
   },
   "wikidata-Q18683418": {
     "tags": [
+      "animals",
       "cityscape",
-      "everyday-life"
+      "everyday-life",
+      "landscape",
+      "transport"
     ],
-    "caption": "Horse-drawn sleighs carry bundled passengers across snowy hills above a town of church towers and colourful buildings. Crowds gather around fairground attractions below, while people sit beneath frost-covered trees at the right. Flocks of dark birds cross a sky streaked with pink, yellow and green.",
+    "caption": "Horses pull a yellow and red sledge full of passengers along a snowy ridge, with a driver in blue at the reins. Below lies a snow-covered town of domes and towers, where a crowd surrounds a round fairground tent. At the right a small group gathers around a felled tree, one of them holding an accordion. Dark birds cross a sky of pink, yellow and green.",
     "dateDisplay": "1916",
     "year": 1916,
     "collectionURL": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zh_4358/index.php?lang=en"
@@ -7317,7 +7356,7 @@
     "tags": [
       "abstract"
     ],
-    "caption": "Long black diagonals cross a cluster of overlapping coloured shapes on an off-white ground. Yellow and red triangles, checkerboard grids and curved lines surround a black-ringed circle with a red centre. A broad violet curve bends around the right side, while three parallel black bars sit near the lower corner.",
+    "caption": "Long black diagonals cross a cluster of overlapping coloured shapes on an off-white ground. Yellow and red triangles, checkerboard grids and curved lines surround a black-ringed circle with a red centre. A broad violet curve bends around the right side, while three parallel black bars sit near the lower right corner.",
     "dateDisplay": "1923",
     "year": 1923,
     "collectionURL": "https://www.centrepompidou.fr/en/ressources/oeuvre/cKaan6A"
@@ -7456,9 +7495,12 @@
   },
   "wikidata-Q18920504": {
     "tags": [
-      "cityscape"
+      "cityscape",
+      "figure",
+      "night"
     ],
-    "caption": "Two women in feathered hats, waiting for clients, stand on a round grey traffic island in the foreground. The one at left wears a black coat with a dark veil over her face; the other wears a long blue-green coat with a white collar. Around them a bright green street tilts away, with men in dark suits walking past, a domed building at upper left and a pink building with arched openings behind."
+    "caption": "Two women in feathered hats, waiting for clients, stand on a rounded grey traffic island in the foreground. The one at left, in profile, wears black, with a dark veil hanging from her wide hat brim. The other faces us in a long blue dress with a pale ruffled collar. Behind them men in dark suits cross a green street and pale pavements. A round building with a dome stands at upper left, and a pink building with arches and a clock at the centre.",
+    "collectionURL": "https://search.smb.museum/object/obj-962196"
   },
   "wikidata-Q1892745": {
     "tags": [
@@ -7819,9 +7861,11 @@
   },
   "wikidata-Q19883652": {
     "tags": [
-      "everyday-life"
+      "cityscape",
+      "everyday-life",
+      "figure"
     ],
-    "caption": "Two women in long violet and dark green coats, pale fur collars and elaborate hats stand among men in dark suits and hats. Their pink faces and elongated bodies are outlined with sharp, dark strokes. A man at the right leans forward beside the blue street edge, while a broad pink pavement narrows into the crowded background.",
+    "caption": "Two women in long coats, one violet and one dark blue-green, walk close together on a bright pink street. They have pale fur collars, tall feathered hats and pink faces with red lips. Men in dark coats and hats crowd behind the woman on the right. At the right, a man holding a cane turns his face away towards a patch of pale blue.",
     "title": "Street, Berlin",
     "dateDisplay": "1913",
     "year": 1913,
@@ -7832,7 +7876,7 @@
     "tags": [
       "animals"
     ],
-    "caption": "A cat's broad face fills the picture, with long pale eyes, green irises and narrow dark pupils. Fine lines trace its pointed ears, cheeks and whiskers around a red, heart-shaped nose. A small pink bird appears between the eyes on its forehead, against washes of ochre, rose and blue-green.",
+    "caption": "A cat's broad face fills the picture, with long pale eyes, blue-green irises and narrow dark pupils. Fine lines trace its pointed ears, cheeks and whiskers, and the tip of its nose is a red heart. A small bird, drawn in thin lines over a patch of pink, appears on its forehead. The colours around them are mostly ochre, orange and off-white, with touches of blue-green.",
     "title": "Cat and Bird",
     "dateDisplay": "1928",
     "year": 1928,
@@ -7970,7 +8014,7 @@
       "nsfw",
       "nude"
     ],
-    "caption": "A dark-haired nude reclines across a red couch, her arms raised around her head and her face turned toward the viewer. Dark outlines trace her pale body against the patterned upholstery. White cushions appear beneath her head and legs, while her hands and feet extend beyond the edges of the canvas.",
+    "caption": "A dark-haired nude lies across a patterned red cloth, her arms raised around her head and her face turned toward the viewer. Dark outlines trace her pale body against the red. White cushions or cloths show around her arms and beneath her legs. Her hands and feet are cut off by the edges of the canvas.",
     "title": "Reclining Nude",
     "dateDisplay": "1917",
     "year": 1917,
@@ -8069,7 +8113,7 @@
       "nsfw",
       "nude"
     ],
-    "caption": "Two nude figures lie embracing on a crumpled white sheet, their heads close together at the upper right. One figure's back faces the viewer, with a hand spread across the shoulder. Dark contours outline the bodies and the sheet's angular folds against a roughly brushed yellow-green background.",
+    "caption": "A naked man and woman embrace on a crumpled white blanket. His back is to the viewer, and her hand is spread across it. Their heads meet at the upper right, where her long, dark, wavy hair covers much of her face. Dark outlines trace the bodies and the folds, and the ground around them is loosely brushed in yellow, green and brown.",
     "title": "The Embrace",
     "dateDisplay": "1917",
     "year": 1917,
@@ -11598,13 +11642,14 @@
   "wikidata-Q28002609": {
     "tags": [
       "family",
-      "group-portrait",
+      "figure",
+      "interior",
       "nsfw",
       "nude",
-      "portrait",
       "self-portrait"
     ],
-    "caption": "A man crouches behind a seated woman, with a clothed child nestled between her knees. Their bodies form a close, rising triangle, but their gazes turn in different directions; patches of green, ochre and pink make the skin seem restless against the dark furnishings."
+    "caption": "A naked man with short, tousled hair crouches in a dark room, one long arm hanging over his raised knee. A naked woman with reddish-brown hair squats in front of him, her knees drawn up. Between her legs, a small child in blue-green clothes looks off to the right.",
+    "collectionURL": "https://sammlung.belvedere.at/objects/3071/kauerndes-menschenpaar-die-familie"
   },
   "wikidata-Q2805058": {
     "tags": [
@@ -11709,10 +11754,11 @@
   },
   "wikidata-Q28442826": {
     "tags": [
+      "interior",
       "nsfw",
       "nude"
     ],
-    "caption": "A nude woman sits on a chest painted with large flowers, beside a heap of pillows and a pink quilt. Roses repeat across the blue wallpaper, surrounding her with the saturated colour and crowded decoration of the bedroom."
+    "caption": "A nude woman with red-gold hair sits on white bedding laid over a chest painted with large flowers. She leans on one hand beside a pile of pillows, her other arm across her body and one foot on a round cushion. A puffy pink quilt lies at the left, and bunches of red roses repeat across the striped blue wallpaper."
   },
   "wikidata-Q28442857": {
     "tags": [
@@ -19357,10 +19403,15 @@
   },
   "wikidata-Q6622215": {
     "tags": [
-      "portrait"
+      "cityscape",
+      "literary",
+      "night",
+      "portrait",
+      "transport"
     ],
-    "caption": "A huge gold figure 5 fills the picture, with two smaller 5s nested inside it, over the red, boxy front of a fire engine reduced to flat shapes. Angled grey and black buildings and white globe lights crowd around it. The name BILL is lettered in red at the top, CARLO appears in small dots of light near the centre, and the initials C.D. and W.C.W. sit in red along the bottom edge.",
-    "movement": "Precisionism"
+    "caption": "A huge gold figure 5 nearly fills the picture, with two smaller 5s nested inside it, over the red, boxy shapes of a fire engine marked \"No.\" Slanting grey and black planes and white globe lights surround it. The name BILL is lettered in red at the top, CARLO appears in small dots of light to the right of centre with the edge of its O clipped, and the initials C.D. and W.C.W. are in red at the bottom.",
+    "movement": "Precisionism",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/488315"
   },
   "wikidata-Q663133": {
     "tags": [
@@ -20022,10 +20073,16 @@
   },
   "wikidata-Q7754055": {
     "tags": [
-      "historical"
+      "allegorical",
+      "family",
+      "interior",
+      "night",
+      "nsfw"
     ],
-    "caption": "A man is strangled at the left while another attacker twists his arm; a bound woman faces away in the foreground. Jagged limbs, tilted furniture and cramped space turn the room into a scene with no apparent escape.",
-    "movement": "Expressionism"
+    "caption": "In a cramped room under slanting beams, a man with a spotted cloth round his neck cries out as a pipe-smoking man with a bandaged head grips his arm. In front, a woman in an open blue bodice and red stockings is seen from behind, arms raised, legs spread, loops around her wrists. At the right a man in a peaked cap stands over a fair-haired child. In the foreground are a gramophone horn and two candles, one standing and one toppled.",
+    "movement": "Expressionism",
+    "dateDisplay": "1918–1919",
+    "collectionURL": "https://sammlung.kunstsammlung.de/en/works/12"
   },
   "wikidata-Q775407": {
     "tags": [
@@ -21345,9 +21402,10 @@
   },
   "artic-193664": {
     "tags": [
+      "figure",
       "portrait"
     ],
-    "caption": "A seated man in a loose red smock gazes upward, iron cuffs on both wrists and a heavy chain trailing beside him against a dark, bare background.",
+    "caption": "A Black man in loose red clothes, open at the chest, sits on a bench and looks up to the right. Metal cuffs circle both wrists, and his hands rest on his thighs. A heavy chain runs along the bench beside him. The background is dark and bare.",
     "title": "The Captive Slave (Ira Aldridge)",
     "artist": "John Philip Simpson",
     "artistSort": "Simpson, John Philip",
@@ -21474,9 +21532,10 @@
   "artic-144969": {
     "tags": [
       "architecture",
-      "interior"
+      "interior",
+      "music"
     ],
-    "caption": "Dappled sunlight falls across the floor of a palm house, where women in Eastern dress rest on a red carpet among slender white columns and tropical fronds.",
+    "caption": "Four women in bright, gold-patterned clothes and thin veils sit, recline or stand in a tall hall full of palms and climbing plants. Two are on a red carpet, one of them holding a long-necked stringed instrument. Flowering vines wind up white columns with pink bases, and spots of sunlight fall on the pale floor.",
     "title": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
     "artist": "Carl Blechen",
     "artistSort": "Blechen, Carl",
@@ -21562,10 +21621,13 @@
   },
   "artic-4428": {
     "tags": [
+      "everyday-life",
+      "flowers",
       "interior",
+      "literary",
       "portrait"
     ],
-    "caption": "Mère Grégoire sits behind a grey marble counter scattered with coins and a ledger, holding up a small flower beside a glass vase of mixed blooms in a dim brown interior.",
+    "caption": "A stout, dark-haired woman in a black dress with a white lace collar and cuffs sits behind a marble counter, her head turned to the right. She rests one hand on a large closed book and holds up a small flower in the other. Coins lie on the counter, and a glass vase of mixed flowers stands at the left.",
     "title": "Mère Grégoire",
     "artist": "Gustave Courbet",
     "artistSort": "Courbet, Gustave",
@@ -21603,9 +21665,10 @@
   "artic-4788": {
     "tags": [
       "allegorical",
+      "nude",
       "portrait"
     ],
-    "caption": "Lady Sarah Bunbury, in pink and white with a blue sash, holds a gold dish over a smoking gilded tripod beneath a statue of the Three Graces, while a girl in green beside her pours a libation.",
+    "caption": "Lady Sarah Bunbury, in mauve-pink and white robes with a blue sash, rests one knee on a low stool and tips a gold dish over a smoking tripod, making a libation. She looks up towards a statue of the Three Graces, shown as nude women. Behind her, a girl in green pours from a jug into a shallow dish.",
     "title": "Lady Sarah Bunbury Sacrificing to the Graces",
     "artist": "Sir Joshua Reynolds",
     "artistSort": "Reynolds, Joshua, Sir",
@@ -21619,12 +21682,12 @@
       "animals",
       "portrait"
     ],
-    "caption": "Maharana Bhim Singh, haloed, rides a bejeweled white horse across a green field amid attendants in orange turbans, an orange parasol at upper left and swirling blue clouds above.",
+    "caption": "Maharana Bhim Singh, with a gold-rayed halo, rides a pale, jewelled horse across a green field. Attendants in white, most with coloured turbans, walk around him, one leading a cheetah and another holding a falcon. An orange parasol stands at upper left and a large black disc with a gold sun at upper right, with curling blue clouds between them.",
     "title": "Maharana Bhim Singh in Procession",
     "artist": "Ghasi",
     "artistSort": "Ghasi",
     "dateDisplay": "c. 1820",
-    "year": 1815,
+    "year": 1820,
     "collectionURL": "https://www.artic.edu/artworks/49195"
   },
   "artic-57051": {
@@ -21632,7 +21695,7 @@
       "architecture",
       "landscape"
     ],
-    "caption": "Massive ruined arches and colonnades recede beyond a broad stairway, while small figures gather at lion-head fountains and two horses stand in the sunlit foreground.",
+    "caption": "A huge ruined arch, overgrown along the top, opens on to more arches and rows of columns above a wide stairway. Statues of men with horses stand on tall plinths at either side, with water spouting into basins below. Small figures gather among fallen stones, and a white horse and a brown one stand in front of the steps.",
     "title": "The Fountains",
     "artist": "Hubert Robert",
     "artistSort": "Robert, Hubert",
@@ -21644,9 +21707,10 @@
   "artic-62042": {
     "tags": [
       "animals",
+      "everyday-life",
       "still-life"
     ],
-    "caption": "A hanging deer, a sprawled white swan, a peacock, a boar's head and hares crowd a market table, as a bearded man in red raises his hat and two cockerels face off beneath.",
+    "caption": "A deer hangs over a table heaped with dead game, fruit and vegetables, among them a white swan, a peacock, hares and a boar's head. At the left a bearded man in red raises his black hat, while a youth in a broad-brimmed hat bends beside him with something small and red in his fingers. Two roosters fight under the table.",
     "title": "Still Life with Dead Game, Fruits, and Vegetables in a Market",
     "artist": "Frans Snyders",
     "artistSort": "Snyders, Frans",
@@ -21702,7 +21766,7 @@
     "tags": [
       "portrait"
     ],
-    "caption": "An old bearded man in a dark cap and ruffled collar raises one hand, his face and brown robe built from loose, visible strokes against a pale gray-green ground.",
+    "caption": "A bearded man in a dark cap, shown at half length, looks out over an open, upturned collar. His brown costume has wide shoulders and long folds, and one closed hand shows at the right edge. The background is a mottled grey-green, and the brushstrokes are loose and easy to see.",
     "title": "Portrait of a Man in Costume",
     "artist": "Jean-Honoré Fragonard",
     "artistSort": "Fragonard, Jean-Honoré",
@@ -22584,7 +22648,7 @@
       "everyday-life",
       "interior"
     ],
-    "caption": "A woman in a white head wrap leans on a dark kitchen table between a brass basin, earthenware jars, and a painted jug, with a mortar and pestle and stacked dishes at right.",
+    "caption": "A young African woman in a white head wrap and dark green clothes bends over a kitchen table, looking down to the left. Around her are a tilted yellowish bowl, a two-handled jar, a painted jug, stacked dishes and a mortar and pestle. A basket hung with white cloth is on the wall at right.",
     "title": "Kitchen Scene",
     "artist": "Diego Velázquez",
     "artistSort": "Velázquez, Diego",
