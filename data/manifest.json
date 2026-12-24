@@ -7890,7 +7890,7 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "Klimt dissolves the girl's white dress into a mosaic of floral confetti against violet, letting the pattern nearly swallow the sitter's composed, direct gaze.",
+      "caption" : "A girl with long brown hair and a large pale blue bow stands facing us, feet apart and one elbow out. Bright flowers cross the chest of her white ruffled dress. Behind her, small blossoms dot a purple background; under her feet, a pale rug is scattered with birds, plants and patches of colour.",
       "collection" : "The Metropolitan Museum of Art",
       "collectionURL" : "https://www.metmuseum.org/art/collection/search/436819",
       "dateDisplay" : "1912–13",
@@ -12665,7 +12665,7 @@
       "artist" : "John Singer Sargent",
       "artistDeathYear" : 1925,
       "artistSort" : "Sargent, John Singer",
-      "caption" : "A woman reclines along a gray sofa, wrapped in ivory cloth and a shimmering silver-gray skirt. Sargent's loose strokes turn her languid pose into an image of calm, private luxury.",
+      "caption" : "A dark-haired woman lies back on a grey sofa, eyes lowered and fingers laced in her lap. A cream shawl with a blue-grey patterned border wraps her shoulders and spills over a wide, shiny silver-grey skirt. Above her runs the gilt frame of a dark painting.",
       "collection" : "National Gallery of Art",
       "collectionURL" : "https://www.nga.gov/artworks/35080",
       "dateDisplay" : "1911",
@@ -12693,7 +12693,9 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "everyday-life"
+        "everyday-life",
+        "interior",
+        "portrait"
       ],
       "title" : "Nonchaloir (Repose)",
       "wikidata" : "Q20191580",
@@ -19921,7 +19923,7 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "Klimt dissolves a lakeside manor into a shimmering mosaic of green dabs, its reflection breaking apart in the still water below.",
+      "caption" : "Kammer Castle, with cream walls and a huge brown roof, rises behind a bank of thickly dabbed green foliage. A white church tower stands at left and a grey hut on posts at the water's edge. Below, the pale walls and tower return as blurred bands in the green lake.",
       "collection" : "National Gallery Prague",
       "collectionURL" : "https://www.ngprague.cz/o-nas/novinky/160-vyroci-narozeni-gustava-klimta",
       "dateDisplay" : "1908–1909",
@@ -26875,9 +26877,9 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "Danaë curls on her side with closed eyes, her red hair spreading beside her face and a bent leg filling the foreground. A stream of golden shapes runs down the left side, while dark purple fabric patterned with gold circles curves around her body.",
+      "caption" : "Danaë curls on her side with closed eyes, her red hair spreading beside her face and a bent leg filling the foreground. A stream of golden shapes runs down the left side, while dark wine-coloured fabric patterned with gold circles curves around her body.",
       "collection" : "Private collection",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1445107",
+      "collectionURL" : "https://www.klimt-database.com/en/klimts-artworks/1907-1909/gustav-klimt-at-his-zenith/",
       "dateDisplay" : "1907–1908",
       "id" : "wikidata-Q1445107",
       "image" : {
@@ -30195,7 +30197,7 @@
       "artistDeathYear" : 1916,
       "artistSort" : "Boccioni, Umberto",
       "caption" : "Overlapping curved and angular forms spread across the canvas in blue, yellow, green, pink and red, crossed by dark outlines. Boccioni reduces the cyclist to a dense central cluster of shapes, surrounded by sweeping bands of colour.",
-      "collection" : "Mattioli Collection",
+      "collection" : "Mattioli Collection, on loan to Museo del Novecento, Milan",
       "collectionURL" : "https://www.museodelnovecento.org/percorsi/collezione-gianni-mattioli",
       "dateDisplay" : "1913",
       "id" : "wikidata-Q16549755",
@@ -31016,7 +31018,7 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "A skeleton in a blue robe patterned with crosses grips a red club at the left. Across a broad gap of dark green, a cluster of women, a child, and an embracing couple is enclosed by brightly colored patterns; pale faces and bare limbs emerge between the ornaments.",
+      "caption" : "At the left, a skeleton in a blue robe patterned with black crosses grips a red club in both hands. Across a wide, dark gap, women, a baby and an embracing couple are packed together among brightly coloured patterns and flowers. One girl, at the group's left edge, has her eyes wide open.",
       "collection" : "Leopold Museum",
       "collectionURL" : "https://onlinecollection.leopoldmuseum.org/en/object/629-death-and-life/",
       "dateDisplay" : "1910–1911, reworked in 1912–1913 and 1915–1916",
@@ -31045,6 +31047,7 @@
       },
       "tags" : [
         "allegorical",
+        "nsfw",
         "nude",
         "supernatural"
       ],
@@ -31132,7 +31135,7 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "Gold-colored branches curl into broad spirals across this working drawing. A black bird with a red eye perches to the right of the patterned trunk, while blue eye-shaped motifs, circular ornaments, and flowers punctuate the design; handwritten notes remain visible between the branches.",
+      "caption" : "Gold-coloured branches curl into broad spirals across this working drawing. A black bird with a red eye perches to the right of the patterned trunk, while blue eye-shaped motifs, circular ornaments, and flowers punctuate the design; handwritten notes remain visible between the branches.",
       "collection" : "MAK – Museum of Applied Arts",
       "collectionURL" : "https://sammlung.mak.at/en/collect/working-drawing-of-the-execution-of-a-mosaic-frieze-for-the-dining-hall-of-stoclet-house-in-brussels-part-4-tree-of-life_158521",
       "dateDisplay" : "1910–1911",
@@ -31160,7 +31163,8 @@
       },
       "tags" : [
         "allegorical",
-        "animals"
+        "animals",
+        "flowers"
       ],
       "title" : "Tree of Life — working drawing for the Stoclet Frieze, Part 4",
       "wikidata" : "Q17029800",
@@ -32810,7 +32814,7 @@
       "artist" : "Kazimir Malevich",
       "artistDeathYear" : 1935,
       "artistSort" : "Malevich, Kazimir",
-      "caption" : "A knife grinder and his sharpening machine break into overlapping blue, green, orange and gray planes. Repeated hands, feet and sections of the wheel suggest successive movements of the worker. Malevich combines a fragmented Cubist vocabulary with Futurism’s emphasis on motion.",
+      "caption" : "A knife grinder in a cap bends over a pale round wheel on a wooden stand, his body and surroundings broken into blue, green, orange and grey planes. His moustache, fingers and one foot appear several times over, as does the knife blade. Grey step-like blocks rise at the right.",
       "collection" : "Yale University Art Gallery",
       "collectionURL" : "https://artgallery.yale.edu/collections/objects/45338",
       "dateDisplay" : "1912–1913",
@@ -35884,9 +35888,9 @@
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "Tall mooring poles cut across the view of Santa Maria della Salute, whose domes and adjoining buildings appear in blue, pink and yellow. Small dark boats lie among the poles on the left. Short strokes of turquoise, lavender, rose and gold spread across the canal, breaking the buildings' reflections into ripples.",
+      "caption" : "Mooring poles in blue, purple and orange stand in the canal at left, the tallest running off the top of the picture. To their right rise the two domes of Santa Maria della Salute, in pale pink, lilac and blue, beside lower buildings with purple roofs. Small dark boats lie among the poles, and short strokes of many colours cover the water.",
       "collection" : "Museum of Fine Arts Boston",
-      "collectionURL" : "https://customprints.mfa.org/detail/479495/monet-grand-canal-venice-1908",
+      "collectionURL" : "https://collections.mfa.org/objects/31790",
       "dateDisplay" : "1908",
       "id" : "wikidata-Q19564337",
       "image" : {
@@ -36646,7 +36650,7 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "A pregnant woman bows her head above an exposed breast, one hand raised near her face. A skull peers from beside her belly. Her long garment spreads downward in red, gold and multicolored circles and spirals, enclosing three bowed female heads with raised hands against a dark, gold-flecked ground.",
+      "caption" : "A pregnant woman with bare breasts bows her head, eyes closed, one hand raised in front of her. A skull shows beside her belly. Her long red robe is covered with gold ovals, with multicoloured spirals down the left side. At its foot three women bow their heads, hands raised, against a dark, gold-flecked ground.",
       "collection" : "Museum of Modern Art",
       "collectionURL" : "https://www.moma.org/collection/works/79792",
       "dateDisplay" : "1907–1908",
@@ -36685,7 +36689,7 @@
       "artist" : "Umberto Boccioni",
       "artistDeathYear" : 1916,
       "artistSort" : "Boccioni, Umberto",
-      "caption" : "A soccer player's body merges with overlapping curves and angular planes of blue, violet, red-brown and ochre. A rounded calf remains recognizable near the center, surrounded by darker forms. Pale blue, white and yellow wedges cut across the composition, with small strokes of contrasting color covering the surface.",
+      "caption" : "A soccer player's body merges with overlapping curves and angular planes of blue, violet, red-brown and ochre. A rounded calf remains recognisable near the centre, set among darker forms and a pale blue wedge. Pale blue, white and yellow wedges cut across the composition, with small strokes of contrasting colour covering the surface.",
       "collection" : "Museum of Modern Art",
       "collectionURL" : "https://www.moma.org/collection/works/80009",
       "dateDisplay" : "1913",
@@ -37233,6 +37237,7 @@
         "sitelinks" : 4
       },
       "tags" : [
+        "flowers",
         "landscape"
       ],
       "title" : "Cottage Garden with Sunflowers",
@@ -49650,9 +49655,9 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "Fritza Riedler sits with her hands loosely joined, her pale dress spreading over an armchair covered in eye-like patterns. Small geometric shapes punctuate the orange background, and a curved patch of mosaic-like ornament frames her head.",
+      "caption" : "Fritza Riedler sits with the fingers of both hands touching in her lap, her ruffled white dress spreading in front of an armchair covered in eye-like patterns. Small squares dot the orange-red wall, and an arched panel of mosaic-like ornament frames her head.",
       "collection" : "Belvedere",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q28001663",
+      "collectionURL" : "https://sammlung.belvedere.at/objects/2177/fritza-riedler",
       "dateDisplay" : "1906",
       "id" : "wikidata-Q28001663",
       "image" : {
@@ -61983,9 +61988,9 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "A mother holds a sleeping child beside an older woman whose face is hidden by her hand and falling hair. Circles, flowers and geometric patterns surround the figures, drawing the three stages of life into a single narrow column against the darker background.",
+      "caption" : "A naked old woman stands in profile, her head bowed into one hand and her long grey hair falling over her face. Beside her a younger woman with flowers in her hair sleeps with a small child in her arms. Discs, triangles and spirals fill the tall column around them. Behind it, a black band lies above a mottled field flecked with white dots.",
       "collection" : "Galleria Nazionale d'Arte Moderna e Contemporanea di Roma",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q3829156",
+      "collectionURL" : "https://gnamc.cultura.gov.it/en/masterpiece/le-tre-eta/",
       "dateDisplay" : "1905",
       "id" : "wikidata-Q3829156",
       "image" : {
@@ -62011,6 +62016,7 @@
       },
       "tags" : [
         "allegorical",
+        "family",
         "nsfw",
         "nude"
       ],
@@ -78252,9 +78258,9 @@
       "artist" : "Henri Matisse",
       "artistDeathYear" : 1954,
       "artistSort" : "Matisse, Henri",
-      "caption" : "Matisse's wife Amélie sits against a plain blue background in a red headscarf patterned with yellow, her dark hair showing beneath it. She wears a dark blue-green robe with rust-orange leaf shapes and white trim flecked with black, and rests her hands one over the other on a yellow upright. Her pale face, with pink cheeks and red lips, is turned slightly to our left.",
+      "caption" : "Matisse's wife Amélie sits against a plain blue background in a red headscarf patterned with yellow, her dark hair showing beneath it. She wears a dark blue-green dress with rust-orange flowers and leaves and white trim with dark flecks, and rests her hands one over the other on a yellow upright. Her pale face, with pink cheeks and red lips, is turned slightly to our left.",
       "collection" : "Barnes Foundation",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q6728519",
+      "collectionURL" : "https://collection.barnesfoundation.org/objects/6365/Red-Madras-Headdress-(Le-Madras-rouge)/",
       "dateDisplay" : "1907",
       "id" : "wikidata-Q6728519",
       "image" : {
@@ -78902,9 +78908,9 @@
       "artist" : "André Derain",
       "artistDeathYear" : 1954,
       "artistSort" : "Derain, André",
-      "caption" : "Trees with red trunks and leaves dashed in blue and green crowd the foreground above yellow-green grass, with lilac strokes marking a path. Behind them the mountains are laid in flat patches of orange, coral and bright blue, and cream and pink clouds swirl across a green-blue sky.",
+      "caption" : "Trees with twisting red trunks and leaves dashed in blue and green rise from yellow-green grass, with lilac strokes marking a path. Beyond them the mountains are laid in broad patches of orange, coral and bright blue, with looser strokes on the lower slopes, and cream clouds swirl across a blue-green sky.",
       "collection" : "National Gallery of Art",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q6925696",
+      "collectionURL" : "https://www.nga.gov/artworks/61250-mountains-collioure",
       "dateDisplay" : "1905",
       "id" : "wikidata-Q6925696",
       "image" : {
@@ -80217,10 +80223,10 @@
       "artist" : "Henri Matisse",
       "artistDeathYear" : 1954,
       "artistSort" : "Matisse, Henri",
-      "caption" : "Matisse stands in profile at the left in blue-and-white striped pyjamas, one hand in his pocket, facing his wife Amélie, who sits on the right in a black dress with a green collar on a blue chair. Between them, against a flat deep-blue wall, a window with a black curling iron railing opens onto a green garden with a tree trunk, round blue beds dotted with red flowers and a pink building beyond.",
+      "caption" : "Matisse stands in profile at the left in blue-and-white striped pyjamas, one hand in his pocket, facing his wife Amélie, who sits on the right in a black dress with a green collar on a blue chair. Between them, on a flat blue ground, a window with a curling black iron railing opens onto a green garden with a tree, rounded blue flower beds dotted with red, and part of a pink building beyond.",
       "collection" : "Hermitage Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q7727514",
-      "dateDisplay" : "1908",
+      "collectionURL" : "https://www.hermitagemuseum.org/digital-collection/28401?lng=en",
+      "dateDisplay" : "1908–1912",
       "id" : "wikidata-Q7727514",
       "image" : {
         "format" : "jpeg",
@@ -80245,7 +80251,10 @@
         "sitelinks" : 4
       },
       "tags" : [
-        "everyday-life"
+        "group-portrait",
+        "interior",
+        "portrait",
+        "self-portrait"
       ],
       "title" : "The Conversation",
       "wikidata" : "Q7727514",
@@ -83022,9 +83031,9 @@
       "artist" : "Henri Matisse",
       "artistDeathYear" : 1954,
       "artistSort" : "Matisse, Henri",
-      "caption" : "A woman in a dark blue blouse and white apron leans over a table to set down a dish of fruit. The tablecloth and the wall behind are the same deep red, both covered with dark blue tendrils and baskets of flowers. On the table stand a fruit stand, two glass carafes, a vase of flowers and loose lemons, and a ladder-back chair with a yellow rush seat stands at the left. A window at the upper left looks out on a green garden with white-blossomed trees and a pink house under a blue sky.",
+      "caption" : "A woman in a dark blue blouse and white apron leans over a table, both hands on a footed dish of fruit. The tablecloth and the wall behind are the same deep red, both patterned with dark blue branches and baskets of flowers. On the table are two glass carafes, loose fruit and a fruit stand with a vase of flowers rising from it. A chair with a yellow rush seat stands at the left. Behind it, a window looks out on a green garden with white-crowned trees and a pink house under a blue sky.",
       "collection" : "Hermitage Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q921429",
+      "collectionURL" : "https://www.hermitagemuseum.org/digital-collection/28389?lng=en",
       "dateDisplay" : "1908",
       "id" : "wikidata-Q921429",
       "image" : {
@@ -83050,6 +83059,9 @@
         "sitelinks" : 15
       },
       "tags" : [
+        "everyday-life",
+        "figure",
+        "flowers",
         "interior",
         "still-life"
       ],
@@ -83534,9 +83546,9 @@
       "artist" : "Umberto Boccioni",
       "artistDeathYear" : 1916,
       "artistSort" : "Boccioni, Umberto",
-      "caption" : "A woman in a blue skirt and a pale blue-and-white blouse, seen from behind, leans over a balcony rail into a street broken into angled facets of colour. Below her, workers in white shirts climb among tall wooden poles and piles of red brick on a building site, while pale houses with dark windows tilt inwards from every side. Brown horses run across the foreground at lower left and right, and other figures lean from balconies on both sides.",
-      "collection" : "Sprengel Museum",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q934482",
+      "caption" : "A woman in a blue skirt and a pale blue-and-white blouse, seen from behind, leans out over a street broken into angled facets of colour. Beyond her, workers, many in white shirts, move among tall brown poles and heaps of red brick on a building site, while pale and purple houses with dark windows tilt inwards. Reddish-brown horses appear at lower left and beside her right hip, and a figure leans from a balcony on each side.",
+      "collection" : "Sprengel Museum Hannover",
+      "collectionURL" : "https://www.sprengel-museum.de/stadtgeschichten",
       "dateDisplay" : "1911",
       "id" : "wikidata-Q934482",
       "image" : {
@@ -83561,7 +83573,10 @@
         "sitelinks" : 9
       },
       "tags" : [
-        "cityscape"
+        "animals",
+        "cityscape",
+        "figure",
+        "work"
       ],
       "title" : "The Street Enters the House",
       "wikidata" : "Q934482",
