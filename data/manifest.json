@@ -116,6 +116,7 @@
         "status" : "CC0"
       },
       "medium" : "Oil on canvas",
+      "movement" : "Ashcan School",
       "paletteDominantHSL" : [
         42,
         70,
@@ -968,6 +969,7 @@
         "status" : "CC0"
       },
       "medium" : "Oil on canvas",
+      "movement" : "Ashcan School",
       "paletteDominantHSL" : [
         193,
         43,
@@ -1012,6 +1014,7 @@
         "status" : "CC0"
       },
       "medium" : "Oil on canvas",
+      "movement" : "Symbolism",
       "paletteDominantHSL" : [
         209,
         49,
@@ -3005,7 +3008,7 @@
       "caption" : "A pool of dark blue-green water lies between snow-covered banks, with rounded mounds of snow at its edges and grey rocks showing through behind. Slender trees with scattered orange leaves stand on both sides, against a pale blue and white hillside.",
       "collection" : "Art Institute of Chicago",
       "collectionURL" : "https://www.artic.edu/artworks/72801",
-      "dateDisplay" : "c. 1889",
+      "dateDisplay" : "c. 1893",
       "id" : "artic-72801",
       "image" : {
         "format" : "jpeg",
@@ -3039,7 +3042,7 @@
         "landscape"
       ],
       "title" : "Icebound",
-      "year" : 1889
+      "year" : 1893
     },
     {
       "artist" : "Frederic Edwin Church",
@@ -3517,6 +3520,7 @@
         "status" : "CC0"
       },
       "medium" : "Oil on canvas",
+      "movement" : "Fauvism",
       "paletteDominantHSL" : [
         47,
         43,
@@ -3649,6 +3653,7 @@
         "status" : "CC0"
       },
       "medium" : "Oil on canvas",
+      "movement" : "Aestheticism",
       "paletteDominantHSL" : [
         60,
         3,
@@ -65287,7 +65292,7 @@
         "group-portrait",
         "portrait"
       ],
-      "title" : "Five Eldest Children of Charles I",
+      "title" : "The Five Eldest Children of Charles I",
       "wikidata" : "Q3937419",
       "year" : 1637
     },
@@ -83717,6 +83722,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q9372002",
         "status" : "PD"
       },
+      "movement" : "Baroque",
       "significance" : {
         "canonLists" : [
 

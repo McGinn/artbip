@@ -502,7 +502,8 @@
       "flowers",
       "still-life"
     ],
-    "caption": "A potted geranium with pink flowers stands on a green and brown tabletop against a pale blue wall. Around it are a patterned jug, four red vegetables, a red dish and a small red bottle. Two pale sculpted figures flank the pot, one bent over at the left, the other stretched out at the right, propped on its arms."
+    "caption": "A potted geranium with pink flowers stands on a green and brown tabletop against a pale blue wall. Around it are a patterned jug, four red vegetables, a red dish and a small red bottle. Two pale sculpted figures flank the pot, one bent over at the left, the other stretched out at the right, propped on its arms.",
+    "movement": "Fauvism"
   },
   "artic-87479": {
     "tags": [
@@ -16250,7 +16251,8 @@
     "caption": "Prince Charles, in rose-red with a broad lace collar, rests a hand on the head of a huge seated mastiff. To the left stand Princess Mary, in shiny white, and the smaller Prince James, in a lace cap. On the right Princess Elizabeth holds the baby Princess Anne, with a small spaniel below. Behind are a green curtain and a red-covered table with a jug and fruit.",
     "movement": "Baroque",
     "collection": "Royal Collection, Windsor Castle",
-    "collectionURL": "https://www.rct.uk/collection/404405/the-five-eldest-children-of-charles-i"
+    "collectionURL": "https://www.rct.uk/collection/404405/the-five-eldest-children-of-charles-i",
+    "title": "The Five Eldest Children of Charles I"
   },
   "wikidata-Q3937421": {
     "tags": [
@@ -20934,7 +20936,8 @@
     "dateDisplay": "1610–1611",
     "year": 1610,
     "collectionURL": "https://www.hermitagemuseum.org/digital-collection/48132?lng=en",
-    "title": "Venus and Adonis"
+    "title": "Venus and Adonis",
+    "movement": "Baroque"
   },
   "wikidata-Q9372007": {
     "tags": [
@@ -21584,7 +21587,8 @@
     "dateDisplay": "1914",
     "year": 1914,
     "collectionURL": "https://www.artic.edu/artworks/109780",
-    "artistDeathYear": 1925
+    "artistDeathYear": 1925,
+    "movement": "Ashcan School"
   },
   "artic-109926": {
     "tags": [
@@ -21645,7 +21649,8 @@
     "dateDisplay": "1905",
     "year": 1905,
     "collectionURL": "https://www.artic.edu/artworks/15401",
-    "artistDeathYear": 1938
+    "artistDeathYear": 1938,
+    "movement": "Ashcan School"
   },
   "artic-154235": {
     "tags": [
@@ -21660,7 +21665,8 @@
     "dateDisplay": "1893",
     "year": 1893,
     "collectionURL": "https://www.artic.edu/artworks/154235",
-    "artistDeathYear": 1944
+    "artistDeathYear": 1944,
+    "movement": "Symbolism"
   },
   "artic-184371": {
     "tags": [
@@ -21801,8 +21807,8 @@
     "title": "Icebound",
     "artist": "John Henry Twachtman",
     "artistSort": "Twachtman, John Henry",
-    "dateDisplay": "c. 1889",
-    "year": 1889,
+    "dateDisplay": "c. 1893",
+    "year": 1893,
     "collectionURL": "https://www.artic.edu/artworks/72801",
     "artistDeathYear": 1902,
     "movement": "Impressionism"
@@ -21835,7 +21841,8 @@
     "dateDisplay": "1894",
     "year": 1894,
     "collectionURL": "https://www.artic.edu/artworks/8958",
-    "artistDeathYear": 1903
+    "artistDeathYear": 1903,
+    "movement": "Aestheticism"
   },
   "artic-93900": {
     "tags": [
