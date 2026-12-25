@@ -4258,10 +4258,11 @@
       "mythological",
       "nude"
     ],
-    "caption": "Elegantly dressed men and women gather on a garden terrace beneath flying cupids. A lute player sits among them, while a statue of Venus sends water into a fountain at right and trees open onto a distant landscape at left.",
+    "caption": "Elegantly dressed men and women gather on a garden terrace while winged children fly overhead and mingle with them. At the right, water streams from the breasts of a fountain statue of Venus. At the left, trees open onto a distant landscape.",
     "dateDisplay": "1630–1635",
     "year": 1633,
-    "movement": "Baroque"
+    "movement": "Baroque",
+    "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/el-jardin-del-amor/8c9e39be-c70c-403a-a386-e7609e7af236"
   },
   "wikidata-Q1195610": {
     "tags": [
@@ -4369,12 +4370,14 @@
     "tags": [
       "interior",
       "narrative",
+      "nsfw",
       "religious"
     ],
-    "caption": "Soldiers pin Samson to the ground, chain his wrist and drive a blade into his eye. Behind the struggle, Delilah looks back while holding his cut hair and scissors, her figure lit against the dark curtains.",
+    "caption": "Soldiers hold Samson on his back while one drives a dagger into his eye and blood spurts out. His wrist is chained and one bare foot is raised. At the left a man in red points a broad blade at him. Behind, Delilah looks back from a bright opening, with cut hair in one hand and shears in the other.",
     "dateDisplay": "1636",
     "year": 1636,
-    "movement": "Dutch Golden Age painting"
+    "movement": "Dutch Golden Age painting",
+    "collectionURL": "https://sammlung.staedelmuseum.de/en/work/the-blinding-of-samson"
   },
   "wikidata-Q1211943": {
     "tags": [
@@ -4685,7 +4688,7 @@
       "portrait",
       "transport"
     ],
-    "caption": "Bonaparte rides a mule along a narrow, snowy mountain path, wearing a grey coat and black bicorne. A guide with a long staff walks beside the animal, while another traveller follows behind.",
+    "caption": "Bonaparte, in a grey coat and a black bicorne edged with gold, rides a dark mule over snowy rocks. A guide in a broad hat walks beside the animal with a long staff. Behind, at the lower left, a cloaked rider holds on to his hat.",
     "dateDisplay": "1848",
     "year": 1848,
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062901"
@@ -5082,9 +5085,11 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Elisabeth Lederer stands facing the viewer in a pale dress and patterned wrap, her hands resting low in front of her. Small costumed figures fill the blue-green background around her, while colourful floral and curling motifs flank her skirt above an orange patterned floor.",
+    "caption": "Elisabeth Lederer, dark-haired, stands facing us in a white dress and flowered wrap on an orange and pink carpet. Behind her skirt spreads a bright pattern of flowers, clouds and two blue dragons. Small figures in Chinese dress fill the blue-green background, one of them on a white horse.",
     "dateDisplay": "1914–1916",
-    "year": 1914
+    "year": 1914,
+    "collection": "Private collection",
+    "collectionURL": "https://www.sothebys.com/en/buy/auction/2025/leonard-a-lauder-collector-evening-auction/bildnis-elisabeth-lederer-portrait-of-elisabeth"
   },
   "wikidata-Q1368055": {
     "tags": [
@@ -10419,9 +10424,9 @@
     "tags": [
       "religious"
     ],
-    "caption": "Mary looks upward with her hands crossed over her chest, wearing a white dress and deep blue mantle. A crescent moon curves beneath the hem amid clouds and numerous child angels. Golden light surrounds her head, while darker clouds and overlapping figures gather along the right side.",
-    "dateDisplay": "1678",
-    "year": 1678,
+    "caption": "Mary stands among clouds with her eyes raised and her hands crossed on her chest. She wears a white dress and a deep blue mantle, and light rays out around her head against an orange sky. A thin crescent moon curves at her hem. Child angels crowd below her and on both sides, some of them lost in shadow at the right.",
+    "dateDisplay": "1660–1665",
+    "year": 1660,
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/la-inmaculada-concepcion-de-los-venerables/76179d81-beaf-4f9e-9a05-ef92340a00d1",
     "movement": "Baroque"
   },
@@ -10755,7 +10760,7 @@
     "dateDisplay": "1789",
     "year": 1789,
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062238",
-    "caption": "Brutus sits in shadow at the left as bearers carry his sons’ bodies into the room behind him. At the right, a woman reaches toward the procession while supporting a collapsing young woman. Another seated figure hides her face beneath a blue-green cloth.",
+    "caption": "Brutus sits in shadow at the left, a paper in his hand, while bearers carry a body on a draped bier behind him. At the right, in the light, a woman reaches towards them as she holds up a collapsing girl. Another girl raises her hands, and a seated figure hides her face in blue cloth.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q2535486": {
@@ -11752,7 +11757,7 @@
     ],
     "collection": "Musée Fabre, Montpellier",
     "collectionURL": "https://www.museefabre.fr/vue-de-village",
-    "caption": "A girl in a white dress with pink stripes sits beneath a pine, facing the viewer above the river and sunlit village of Castelnau."
+    "caption": "A girl in a white dress with pink stripes sits on the ground beneath a pine and looks at us, a sprig of flowers in her hands. Below her a river winds past trees towards a sunlit village."
   },
   "wikidata-Q27978848": {
     "tags": [
@@ -12203,8 +12208,8 @@
     "dateDisplay": "1905",
     "year": 1905,
     "collection": "Statens Museum for Kunst, Copenhagen",
-    "collectionURL": "https://open.smk.dk/artwork/image/KMSr171?modal=true&page=0&q=matisse",
-    "caption": "A green band divides Amélie Matisse’s face beneath dark blue hair, with yellow and pink facial planes set against broad orange, violet and turquoise fields.",
+    "collectionURL": "https://open.smk.dk/artwork/image/KMSr171",
+    "caption": "Amélie Matisse's face, seen close up, is split by a green stripe running from her hairline down her nose. One side is mostly yellow, the other pink. Her dark blue hair is piled in a topknot, and blocks of violet, orange and blue-green fill the background.",
     "movement": "Fauvism"
   },
   "wikidata-Q2905377": {
@@ -12222,14 +12227,13 @@
       "animals",
       "historical",
       "landscape",
-      "military",
-      "portrait"
+      "military"
     ],
-    "dateDisplay": "1867–1886",
-    "year": 1867,
+    "dateDisplay": "1886",
+    "year": 1886,
     "collection": "Hearst Castle, San Simeon; California State Parks",
     "collectionURL": "https://www.napoleon.org/histoire-des-2-empires/tableaux/oedipe",
-    "caption": "Bonaparte sits on a dark horse facing the Great Sphinx, with ranks of troops across the distant desert and shadows of other riders entering at the lower left.",
+    "caption": "Bonaparte sits in profile on a dark horse at the left, facing the huge weathered head of the Great Sphinx across stony ground. Thin dark lines of troops are spread over the desert plain in the distance, and dark shadows fall across the lower left corner.",
     "movement": "academic art"
   },
   "wikidata-Q2909911": {
@@ -12601,12 +12605,11 @@
   },
   "wikidata-Q3119110": {
     "tags": [
-      "landscape",
-      "portrait"
+      "figure"
     ],
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010064060",
-    "caption": "A young woman turns her head upward to the right, her eyes raised and lips parted. Her loose white blouse, pale shawl and dark skirt fill the foreground, with small grave crosses, slender trees and a cloudy sky behind her.",
+    "caption": "A young woman sits with her head turned sharply to the right, eyes raised and lips parted. Her white blouse has slipped off one shoulder, and one hand rests on her dark patterned skirt. Behind her are small grave crosses, headstones, dark trees and a cloudy sky.",
     "movement": "Romanticism"
   },
   "wikidata-Q3135789": {
@@ -12955,7 +12958,7 @@
     ],
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-robe-rose-61",
-    "caption": "Thérèse des Hours sits with her back turned on a stone terrace, wearing a pink striped dress and black apron; pale village buildings appear between dark trees beyond her.",
+    "caption": "Thérèse des Hours sits on a low stone wall with her back to us, in a pink striped dress with a black apron across her lap. Beyond dark trees stand the pale houses and bell tower of a village.",
     "movement": "Impressionism"
   },
   "wikidata-Q3212522": {
@@ -13013,11 +13016,11 @@
     "artist": "Jean-Honoré Fragonard and Marguerite Gérard",
     "artistSort": "Fragonard, Jean-Honoré and Gérard, Marguerite",
     "artistDeathYear": 1837,
-    "dateDisplay": "Late 1780s",
+    "dateDisplay": "1787",
     "year": 1787,
     "collection": "State Hermitage Museum, Saint Petersburg",
-    "collectionURL": "https://www.hermitagemuseum.org/uploads/files/publications/d41d8cd98f00b204e9800998ecf8427e1731921599.pdf",
-    "caption": "A kiss at the left doorway interrupts the woman's reach toward a striped cloth; her brightly folded dress stands out against dark curtains, while other women occupy the adjoining room.",
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/37606?lng=en",
+    "caption": "A man leans in round a door at the left and kisses a young woman in cream satin on the cheek. Her far arm stretches the other way, holding a long, sheer striped shawl that trails over a chair and a small table. Dim figures gather in the room beyond a second door.",
     "movement": "Rococo"
   },
   "wikidata-Q3220733": {
@@ -13159,7 +13162,7 @@
   },
   "wikidata-Q3227448": {
     "tags": [
-      "everyday-life",
+      "figure",
       "interior"
     ],
     "title": "The Suicide (Le Suicidé)",
@@ -13167,7 +13170,7 @@
     "year": 1877,
     "collection": "Emil Bührle Collection, on long-term loan at Kunsthaus Zürich",
     "collectionURL": "https://collection.kunsthaus.ch/en/collection/item/604964/",
-    "caption": "A man lies across a bed with his head tipped back and a pistol hanging from one hand; a red stain marks his pale shirt, while blue-grey walls and red bedding surround him."
+    "caption": "A man in a white shirt and dark trousers lies back across a bed, his feet on the floor. A revolver hangs from one hand and there is a red stain on his shirt. A red cover lies at the right, and part of a picture shows on the blue-grey wall."
   },
   "wikidata-Q3227830": {
     "tags": [
@@ -14836,8 +14839,8 @@
     ],
     "dateDisplay": "c. 1780",
     "year": 1780,
-    "collectionURL": "https://hermitagemuseum.org/uploads/files/publications/d41d8cd98f00b204e9800998ecf8427e1731921599.pdf",
-    "caption": "A woman with tall grey curls and a feathered blue headpiece gathers shimmering blue fabric against her chest. A black ribbon circles her neck above a small gold cross, while pale, loose strokes describe the translucent fabric across her shoulders."
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/38759?lng=en",
+    "caption": "A woman with tall grey powdered hair and a feathered blue hat looks out from a dark background. One hand gathers a shimmering blue shawl to her chest. A black ribbon at her neck ends in a small gold cross, and thin white fabric covers her shoulders in loose strokes."
   },
   "wikidata-Q3701418": {
     "tags": [
@@ -15024,7 +15027,7 @@
     "year": 1844,
     "artistDeathYear": 1877,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/lhomme-blesse-925",
-    "caption": "Courbet portrays himself reclining against a tree, with closed eyes and a red stain on his open white shirt. A sword leans at the left, while his hand rests across the dark fabric covering his body."
+    "caption": "Courbet shows himself lying back against a tree, eyes closed, with a stain on his open white shirt. A sword leans at the left. Dark brown cloth covers his body, and one hand rests on it. At the upper right, dark leaves open onto a dim sky."
   },
   "wikidata-Q375216": {
     "tags": [
@@ -15201,14 +15204,15 @@
   },
   "wikidata-Q3788158": {
     "tags": [
+      "nsfw",
       "nude",
       "portrait"
     ],
     "dateDisplay": "c. 1636–1638",
     "year": 1638,
     "artistDeathYear": 1640,
-    "collectionURL": "https://www.khm.at/en/objectdb/detail/1637/",
-    "caption": "Helena Fourment looks towards the viewer, holding a dark fur wrap across her body above a red floor covering."
+    "collectionURL": "https://www.khm.at/en/artworks/helena-fourment-het-pelsken-1637",
+    "caption": "Helena Fourment stands on a red carpet and looks towards the viewer, holding a dark fur-lined cloak around her hips. Her shoulders, breasts and legs are bare, and one arm crosses beneath her breasts."
   },
   "wikidata-Q3793016": {
     "tags": [
@@ -15412,7 +15416,7 @@
     "dateDisplay": "1877",
     "artistDeathYear": 1919,
     "collectionURL": "https://collection.pushkinmuseum.art/entity/OBJECT/78254",
-    "caption": "Jeanne Samary rests her cheek against one hand, wearing a blue-green dress against a pink background traced with loose blue and green marks."
+    "caption": "Jeanne Samary leans on one elbow with her chin and cheek in her hand, looking straight at us. She wears a low-necked blue-green dress with flowers at one shoulder, a ring and a bracelet. Loose curls of blue and green cross the pink background at the right."
   },
   "wikidata-Q3808227": {
     "tags": [
@@ -15448,7 +15452,7 @@
     "title": "Avond (Evening): The Red Tree",
     "year": 1908,
     "collectionURL": "https://www.kunstmuseum.nl/en/collection/avond-evening-red-tree",
-    "caption": "A red-streaked trunk divides into twisting dark branches that spread across a blue field, with scattered yellow and pink strokes below.",
+    "caption": "A bare tree with a red-streaked trunk spreads twisting branches across almost the whole of a blue canvas. Short orange, pink and yellow strokes dot the strip of ground below.",
     "dateDisplay": "1908–1910"
   },
   "wikidata-Q3819135": {
@@ -15514,8 +15518,8 @@
       "landscape"
     ],
     "movement": "Impressionism",
-    "collectionURL": "https://www.getty.edu/education/k-12-learning/explore-the-promenade/",
-    "caption": "A man holds his companion’s hand and parts the greenery beside a narrow path; her white dress catches the light against the dark foliage."
+    "collectionURL": "https://www.getty.edu/art/collection/object/103RJJ",
+    "caption": "A man in a yellow hat with red bands leans out of the bushes and holds the hand of a woman in a long white dress with a blue bow at the back. His other hand reaches into the branches. Patches of sunlight fall on the ground beside them."
   },
   "wikidata-Q3823528": {
     "tags": [
@@ -15626,13 +15630,15 @@
   },
   "wikidata-Q3842290": {
     "tags": [
+      "family",
       "group-portrait",
+      "nsfw",
       "portrait"
     ],
     "title": "Magdalena Ventura and Her Husband (The Bearded Lady)",
     "collection": "Fundación Casa Ducal de Medinaceli",
-    "collectionURL": "https://www.petitpalais.paris.fr/sites/default/files/content/press-kits/dp_ribera_uk_oct_2024.pdf",
-    "caption": "Magdalena Ventura faces the viewer while nursing an infant, with her husband behind her and a long inscription on stone blocks at the right."
+    "collectionURL": "https://fundacionmedinaceli.org/en/fa_collection/the-bearded-lady/",
+    "caption": "Magdalena Ventura, a woman with a long black beard, stands facing us and nurses a baby wrapped in red. Her husband stands behind her in the shadows at the left. At the right, a Latin inscription covers two stacked stone blocks, with a spindle and what looks like a bobbin of wool on top."
   },
   "wikidata-Q3842349": {
     "tags": [
