@@ -3968,7 +3968,7 @@
       "religious"
     ],
     "year": 1660,
-    "caption": "The young Christ sits beside a sheep, resting one hand on its back and holding a shepherd’s staff across his lap. Broken classical stonework and a distant flock place the devotional image in a pastoral landscape.",
+    "caption": "The young Christ, in a pink tunic and a rough skin garment, sits on a rock and looks straight out. One hand rests on a sheep standing beside him; the other holds a shepherd's crook. One bare leg is stretched out to the right. Behind him are a broken column and a carved block, and a flock grazes in the distance.",
     "dateDisplay": "c. 1660",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-good-shepherd/28013a12-7a77-4a4f-9b26-85422f4d7afe",
     "movement": "Baroque"
@@ -5003,7 +5003,7 @@
       "interior",
       "portrait"
     ],
-    "caption": "Lydia Cassatt sits in profile in a dark armchair, wearing a pink bonnet and dress with pale gloves and a ruffled white collar. She holds a cup and saucer before her, while white and violet flowers rise behind her shoulder.",
+    "caption": "A woman in a pink bonnet and dress, with a white ruffled collar and long white gloves, sits in profile in a dark striped armchair. She holds up a gold-rimmed cup and saucer. Beyond her, white and violet flowers grow in a blue-green stand.",
     "dateDisplay": "c. 1880–1881",
     "year": 1880,
     "collectionURL": "https://www.metmuseum.org/art/collection/search/10388"
@@ -5404,14 +5404,16 @@
   },
   "wikidata-Q14942039": {
     "tags": [
+      "animals",
       "everyday-life",
       "landscape",
       "transport"
     ],
-    "caption": "Two women in straw hats sit in a rowing boat, one in dark blue and the other in a pale dress. Angular blue, green and white strokes describe the lake behind them, where ducks swim near the boat.",
+    "caption": "Two women in straw hats sit in a rowing boat. One, in dark blue, is seen in profile; the other, in a pale dress, faces us. Ducks swim beside the boat, and loose strokes of green, blue and white make up the lake and the trees beyond.",
     "dateDisplay": "c. 1879",
     "year": 1879,
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/berthe-morisot-summer-s-day"
   },
   "wikidata-Q14955264": {
     "tags": [
@@ -5838,9 +5840,10 @@
       "portrait",
       "work"
     ],
-    "caption": "Ruby Loftus leans toward a lathe, one hand near its cutting mechanism and the other resting beside a control. She wears blue work clothes and a bright green hair covering; curling metal shavings fill the foreground, with other factory workers behind her.",
+    "caption": "A young woman in blue work clothes and a green hair-net, with pink showing at her collar, leans over a lathe. One hand is on the machine and the other rests on its tool block. Metal shavings coil in the foreground. Behind her are other workers, most in red headgear.",
     "dateDisplay": "1943",
-    "year": 1943
+    "year": 1943,
+    "collectionURL": "https://www.iwm.org.uk/collections/item/object/15504"
   },
   "wikidata-Q15934829": {
     "tags": [
@@ -10638,7 +10641,7 @@
       "music",
       "mythological"
     ],
-    "caption": "Four dancers join hands in a circle as the winged figure of Time plays a stringed instrument at right. A child blows bubbles at lower left, and another holds an hourglass beside Time. Above them, Apollo’s horse-drawn chariot crosses the clouds behind Aurora, who scatters flowers.",
+    "caption": "Four dancers hold hands in a ring while a winged, bearded old man plays a lyre at right. A child blows bubbles at lower left, and another holds up an hourglass at lower right. A two-headed stone post hung with flowers stands at left. Above, a horse-drawn chariot crosses the clouds behind a flying figure who scatters flowers.",
     "dateDisplay": "c. 1634–1636",
     "year": 1635,
     "collectionURL": "https://wallacelive.wallacecollection.org/eMP/eMuseumPlus?module=collection&objectId=65042&service=ExternalInterface",
@@ -11727,7 +11730,7 @@
     "dateDisplay": "1780–1781",
     "year": 1780,
     "collectionURL": "https://wilanow-palac.pl/aktualnosc/portret-konny-stanislawa-kostki-potockiego-j-l-davida-w-swietle-nowych-badan-konserwatorskich-i-archiwalnych",
-    "caption": "Potocki turns towards us with his hat extended, sitting upright on a pale horse that lifts one foreleg; a spotted dog looks up from the lower left.",
+    "caption": "A young man in white shirt sleeves, a blue sash and yellow breeches sits on a pale horse, holding out his hat and looking towards us. The horse arches its neck and lifts one foreleg. A spotted dog looks up from the lower left, in front of a wall of large stone blocks.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q275349": {
@@ -12298,7 +12301,7 @@
     ],
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/le-tub-2086",
-    "caption": "Seen from above, a nude woman crouches in a shallow round tub, one hand reaching behind her head; jugs and a brush occupy the surface beside her.",
+    "caption": "Seen from above, a nude red-haired woman crouches in a shallow round tub, leaning on one hand and holding a sponge to the back of her neck. At the right, a pale shelf holds a copper pot, a white jug, a brush and a hairpiece.",
     "movement": "Impressionism"
   },
   "wikidata-Q2915406": {
@@ -12568,13 +12571,14 @@
   "wikidata-Q3076965": {
     "tags": [
       "animals",
+      "hunting",
       "landscape",
       "portrait"
     ],
     "dateDisplay": "1635–1636",
     "year": 1635,
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/el-principe-baltasar-carlos-cazador/caf46687-5c05-4d08-a5f2-f4cd4b670ae8",
-    "caption": "The young prince stands beneath a spreading tree, holding a hunting gun whose butt rests on the ground. A large brown-and-white dog lies at his left, while another dog looks toward him from the right edge; blue-gray mountains stretch behind the group."
+    "caption": "A young prince in hunting clothes and a lace collar stands beneath a tree, one gloved hand on a long gun whose butt rests on the ground. A large brown-and-white dog lies at the left with its eyes closed. At the right, a greyhound cut off by the edge of the canvas faces him. Blue-grey mountains rise in the distance."
   },
   "wikidata-Q3079004": {
     "tags": [
@@ -12583,7 +12587,7 @@
       "landscape"
     ],
     "collectionURL": "https://artsandculture.google.com/asset/a-view-through-three-arches-of-the-third-storey-of-the-colosseum-c-w-eckersberg/6gHbhM9j6BwodQ?hl=en",
-    "caption": "Three weathered stone arches frame Roman roofs, towers and patches of green beneath a cloud-filled sky. Grasses and low plants grow among broken masonry in the foreground, contrasting with the sunlit orange-brown piers."
+    "caption": "Three weathered stone arches frame Roman roofs, towers and patches of green beneath a blue and grey sky with white clouds. Grasses and low plants grow among broken masonry in the foreground, contrasting with the sunlit orange-brown piers."
   },
   "wikidata-Q3080509": {
     "tags": [
