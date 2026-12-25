@@ -20911,9 +20911,9 @@
       "artist" : "El Greco",
       "artistDeathYear" : 1614,
       "artistSort" : "Greco, El",
-      "caption" : "The infant lies on a bright white cloth amid figures in red, blue, green and yellow drapery. Above the worshippers, winged angels hold a long curling banner against the dark background.",
+      "caption" : "Mary, in red and blue, shows the naked baby on a bright white cloth. Joseph and three shepherds gather close around, one of them an old man kneeling in front with his hands together. An ox's head with a long curved horn appears below the baby. Angels fly above with a lettered banner against a dark sky.",
       "collection" : "Museo del Prado",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1114913",
+      "collectionURL" : "https://www.museodelprado.es/en/the-collection/art-work/the-adoration-of-the-shepherds/4fb170c0-d4cf-4c3e-8293-a8d7152aff78",
       "dateDisplay" : "1612–1614",
       "id" : "wikidata-Q1114913",
       "image" : {
@@ -23472,9 +23472,9 @@
       "artist" : "Georges de La Tour",
       "artistDeathYear" : 1652,
       "artistSort" : "Tour, Georges de La",
-      "caption" : "A player at left reaches behind his back for a concealed ace of diamonds. A woman points toward him while a servant holds wine, and the richly dressed young man at right studies his cards.",
+      "caption" : "Three people sit at a table with cards and gold coins. The man at left draws an ace of diamonds from the back of his belt. A woman in pearls looks sideways and points towards him, while a servant holds a glass of red wine and a wicker-covered bottle. At right, a young man in a plumed hat looks at his cards.",
       "collection" : "Department of Paintings of the Louvre",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1193312",
+      "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010066276",
       "dateDisplay" : "c. 1636–1640",
       "id" : "wikidata-Q1193312",
       "image" : {
@@ -23907,9 +23907,9 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "A tall oak with leafy lower branches and a bare, broken crown rises beside a pool. A shepherd leans against its trunk as sheep graze across the meadow, with villages and blue mountains stretching into the distance.",
+      "caption" : "A tall oak with leafy lower branches and a bare, broken top stands beside a pool. A shepherd leans against its trunk while sheep graze nearby, and beyond the meadows lie tiny buildings and a range of mountains.",
       "collection" : "Alte Nationalgalerie",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q1198515",
+      "collectionURL" : "https://recherche.smb.museum/detail/959549",
       "dateDisplay" : "1822",
       "id" : "wikidata-Q1198515",
       "image" : {
@@ -23936,9 +23936,8 @@
       },
       "tags" : [
         "animals",
-        "architecture",
         "landscape",
-        "work"
+        "pastoral"
       ],
       "title" : "Solitary Tree",
       "wikidata" : "Q1198515",
@@ -39372,8 +39371,8 @@
       "artist" : "Anne Vallayer-Coster",
       "artistDeathYear" : 1818,
       "artistSort" : "Vallayer-Coster, Anne",
-      "caption" : "A seated woman looks down at an open music book on her lap, holding a violin upright by its neck and lifting a page with her other hand. Her pale dress has a lavender bodice and gathered sleeves, with a matching ribbon in her hair. A bow lies across her lap, and a gold-toned upholstered chair stands against dark architectural panelling.",
-      "collection" : "Nationalmuseum",
+      "caption" : "A young woman in a white dress sits turned to one side, her face in profile, looking down at an open music book on her lap. She holds a violin upright by its neck, its broken strings curling loose, and lifts a page with her other hand. Her bodice has a lavender front, matched by the ribbon in her hair. A bow lies across her lap, and her gilt armchair stands against a dark wall with stone mouldings.",
+      "collection" : "Nationalmuseum, Stockholm",
       "collectionURL" : "https://collection.nationalmuseum.se/en/collection/item/177753/",
       "dateDisplay" : "1773",
       "id" : "wikidata-Q21260816",
@@ -44163,8 +44162,8 @@
       "artist" : "Jean-Auguste-Dominique Ingres",
       "artistDeathYear" : 1867,
       "artistSort" : "Ingres, Jean-Auguste-Dominique",
-      "caption" : "Caroline Rivière faces the viewer in a white high-waisted dress, with a pale fur wrap around her arms. One long brown glove crosses her waist. Behind her, a river passes wooded banks and a church beneath a gray-blue sky.",
-      "collection" : "Department of Paintings of the Louvre",
+      "caption" : "A girl with dark, centre-parted hair stands with her body turned and her face towards us. She wears a white high-waisted dress and long tan gloves, with a long white fur looped round her arms. Behind her lie a river, wooded banks and a church spire under a blue-grey sky.",
+      "collection" : "Musée du Louvre, Paris",
       "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010059995",
       "dateDisplay" : "1805",
       "id" : "wikidata-Q24011",
@@ -44429,7 +44428,7 @@
       "artist" : "Jusepe de Ribera",
       "artistDeathYear" : 1652,
       "artistSort" : "Ribera, Jusepe de",
-      "caption" : "A smiling boy stands barefoot beneath a broad, cloud-filled sky, carrying a wooden crutch across his shoulder. He holds a written appeal for alms in one hand and a black hat against his hip with the other. Low hills lie beyond his worn brown clothes.",
+      "caption" : "A smiling boy stands barefoot under a broad, cloudy sky, a wooden crutch across his shoulder. In one hand he holds out a paper with a written appeal for alms; with the other he holds a black hat against his hip. His brown clothes are torn and frayed. Low hills lie behind him.",
       "collection" : "Department of Paintings of the Louvre",
       "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010059547",
       "dateDisplay" : "1642",
@@ -44457,6 +44456,7 @@
         "sitelinks" : 13
       },
       "tags" : [
+        "everyday-life",
         "portrait"
       ],
       "title" : "The Clubfoot",
@@ -44780,10 +44780,10 @@
       "artist" : "Dante Gabriel Rossetti",
       "artistDeathYear" : 1882,
       "artistSort" : "Rossetti, Dante Gabriel",
-      "caption" : "Mary sits on a white bed against the wall as Gabriel extends a stem of lilies toward her. White clothing and pale walls surround their golden halos, while a blue curtain and red embroidered hanging bring strong color into the narrow room. Flames surround Gabriel’s bare feet.",
+      "caption" : "Mary sits on a low white bed, drawn back against the wall, as an angel in white holds a stem of lilies towards her. Both have golden halos. A white dove flies between them, a blue cloth hangs behind the bed, and yellow flames surround the angel's bare feet. A narrow red embroidery with white lilies stands at the right.",
       "collection" : "Tate",
       "collectionURL" : "https://www.tate.org.uk/art/artworks/rossetti-ecce-ancilla-domini-the-annunciation-n01210",
-      "dateDisplay" : "March 1850",
+      "dateDisplay" : "1849–50",
       "id" : "wikidata-Q2425901",
       "image" : {
         "format" : "jpeg",
@@ -44813,7 +44813,7 @@
       ],
       "title" : "Ecce Ancilla Domini",
       "wikidata" : "Q2425901",
-      "year" : 1850
+      "year" : 1849
     },
     {
       "artist" : "Sandro Botticelli",
@@ -47006,7 +47006,7 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "At Esther's banquet, the queen extends a hand beside Ahasuerus while Haman lowers his head in shadow; her gold cloak glows against the dark room.",
+      "caption" : "Three figures sit round a cloth-covered table in a dark room. A turbaned man bends his head in shadow at the left. In the centre sits a king in a crowned turban, holding a sceptre. Beside him a woman in an orange-red dress and a long gold cloak holds her hands out over a golden dish.",
       "collection" : "Pushkin State Museum of Fine Arts, Moscow",
       "collectionURL" : "https://collection.pushkinmuseum.art/entity/OBJECT/78675",
       "dateDisplay" : "1660",
@@ -50213,7 +50213,7 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "A dark-haired woman turns her face toward the viewer above a pale garment patterned with pink, blue and yellow brushstrokes, set against a deep green background.",
+      "caption" : "A woman with dark, swept-up hair turns her face towards us, her lips parted and her cheeks flushed. Loose strokes of pink, blue and yellow pattern her pale garment against a green background.",
       "collection" : "Galleria d’Arte Moderna Ricci Oddi, Piacenza",
       "collectionURL" : "https://riccioddi.it/klimt.php",
       "dateDisplay" : "1916–1917",
@@ -50410,7 +50410,7 @@
       "artist" : "Jean-Léon Gérôme",
       "artistDeathYear" : 1904,
       "artistSort" : "Gérôme, Jean-Léon",
-      "caption" : "Light streams through ceiling openings onto a bath interior, where two foreground women turn toward a standing attendant beside blue floral tiles and a pool.",
+      "caption" : "Shafts of light fall from small ceiling openings into a bathhouse. A bare-breasted woman sits on a red and green carpet and a red-haired nude lies on a tiled platform beside her. Both look up at a standing attendant in dark blue robes and a turban, who holds two water pipes. Small figures sit and stand by a pool behind.",
       "collection" : "State Hermitage Museum, Saint Petersburg",
       "collectionURL" : "https://www.hermitagemuseum.org/digital-collection/37799",
       "dateDisplay" : "c. 1876",
@@ -50439,6 +50439,7 @@
       },
       "tags" : [
         "everyday-life",
+        "interior",
         "nsfw",
         "nude"
       ],
@@ -51661,7 +51662,7 @@
       "artist" : "Canaletto",
       "artistDeathYear" : 1768,
       "artistSort" : "Canaletto",
-      "caption" : "Canaletto looks across a Venetian square scattered with stone blocks and workers, past weathered houses and a wooden shed to the canal and a tall bell tower beneath a broad cloudy sky.",
+      "caption" : "Stone blocks lie scattered across a Venetian square, where masons work beside a long wooden shed braced with crossed beams. A woman bends over a well, and at lower left another reaches towards a child on the ground. Weathered houses frame the view on both sides. Across a canal with gondolas stand a brick church and a tall bell tower under a cloudy sky.",
       "collection" : "National Gallery, London",
       "collectionURL" : "https://www.nationalgallery.org.uk/paintings/canaletto-the-stonemason-s-yard",
       "dateDisplay" : "c. 1725",
@@ -51689,7 +51690,8 @@
       },
       "tags" : [
         "cityscape",
-        "everyday-life"
+        "everyday-life",
+        "work"
       ],
       "title" : "The Stonemason's Yard",
       "wikidata" : "Q2943415",
@@ -52567,9 +52569,9 @@
       "artist" : "Peder Severin Krøyer",
       "artistDeathYear" : 1909,
       "artistSort" : "Krøyer, Peder Severin",
-      "caption" : "Artists and companions raise slender glasses around a white-covered table beneath dense foliage. Bottles and plates crowd the tabletop, while a child sits on a woman’s lap in the foreground; patches of sunlight brighten the linen, clothing and leaves.",
+      "caption" : "Men and women raise slim glasses across a table crowded with bottles in a leafy, sunlit garden. In front, a woman in white puts an arm round a fair-haired girl with a pink sash, who leans on the white tablecloth.",
       "collection" : "Gothenburg Museum of Art",
-      "collectionURL" : "https://goteborgskonstmuseum.se/samlingen/furstenbergska-galleriet/",
+      "collectionURL" : "https://collection.goteborgskonstmuseum.se/en/collection/item/2138",
       "dateDisplay" : "1887–1888",
       "id" : "wikidata-Q3135789",
       "image" : {
@@ -52595,6 +52597,7 @@
       },
       "tags" : [
         "everyday-life",
+        "family",
         "group-portrait",
         "portrait"
       ],
@@ -52918,7 +52921,7 @@
       "artist" : "Jean-Auguste-Dominique Ingres",
       "artistDeathYear" : 1867,
       "artistSort" : "Ingres, Jean-Auguste-Dominique",
-      "caption" : "Winged Victory holds a laurel wreath above the seated Homer before a columned temple; figures crowd the steps around him, offering books, instruments and other emblems of their arts.",
+      "caption" : "Winged Victory holds a laurel wreath over the bearded, bare-chested Homer, who sits enthroned before a columned temple. On the steps below him sit two women, one in orange-red with a sword beside her, the other in green with an oar. Crowds press in on both sides, some of them holding out a scroll, a lyre and other offerings.",
       "collection" : "Musée du Louvre, Paris",
       "collectionURL" : "https://collections.louvre.fr/en/ark:/53355/cl010065748",
       "dateDisplay" : "1827",
@@ -52948,7 +52951,8 @@
       "tags" : [
         "allegorical",
         "architecture",
-        "historical"
+        "historical",
+        "literary"
       ],
       "title" : "The Apotheosis of Homer",
       "wikidata" : "Q3202169",
@@ -53150,7 +53154,7 @@
       "artist" : "Henri Rousseau",
       "artistDeathYear" : 1910,
       "artistSort" : "Rousseau, Henri",
-      "caption" : "A dark nude figure holds a flute horizontally among rising snakes; a pale moon lights the sky above water, a pink bird and dense layers of foliage.",
+      "caption" : "A dark, unclothed figure plays a flute at the water's edge under a pale full moon, with a snake draped over the shoulders. Two more snakes rear up from the grass beside a pink bird, and a larger one reaches out of the trees. Dense foliage fills the right side.",
       "collection" : "Musée d’Orsay, Paris",
       "collectionURL" : "https://www.musee-orsay.fr/en/artworks/la-charmeuse-de-serpents-9090",
       "dateDisplay" : "1907",
@@ -53181,6 +53185,7 @@
         "animals",
         "figure",
         "landscape",
+        "music",
         "night",
         "nude"
       ],
@@ -53230,7 +53235,7 @@
       "artist" : "Edvard Munch",
       "artistDeathYear" : 1944,
       "artistSort" : "Munch, Edvard",
-      "caption" : "A couple in red and black embraces on a green shoreline lawn, flanked by solitary women in white and black; other pairs dance beneath the moon and its reflection.",
+      "caption" : "On a green meadow by the sea, a man in black dances close to a woman in a long red dress. A fair-haired woman in white stands to the left and a woman in black to the right. Behind them other couples dance, and the moon casts a pink reflection on the water.",
       "collection" : "Nasjonalmuseet, Oslo",
       "collectionURL" : "https://www.nasjonalmuseet.no/samlingen/objekt/NG.M.00941",
       "dateDisplay" : "1899–1900",
@@ -53248,7 +53253,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3208135",
         "status" : "PD"
       },
-      "movement" : "Expressionism",
+      "movement" : "Symbolism",
       "significance" : {
         "canonLists" : [
 
@@ -56783,7 +56788,7 @@
       "artist" : "Claude Monet",
       "artistDeathYear" : 1926,
       "artistSort" : "Monet, Claude",
-      "caption" : "Pale triangular sails gather beside Argenteuil’s green riverbank, their reflections broken into broad strokes across the blue Seine beneath red-roofed houses.",
+      "caption" : "Pale sails gather at the left of a blue river, their reflections broken into broad, separate strokes. A figure stands at the mast of the tallest boat. On the green bank at right are trees, small figures and two houses with orange-red roofs.",
       "collection" : "Musée d’Orsay, Paris",
       "collectionURL" : "https://www.musee-orsay.fr/en/artworks/regates-argenteuil-1089",
       "dateDisplay" : "c. 1872",
@@ -57134,7 +57139,7 @@
       "artist" : "Francisco Goya",
       "artistDeathYear" : 1828,
       "artistSort" : "Goya, Francisco",
-      "caption" : "Four dark figures float above a tree-lined landscape: one holds a small doll-like form, another raises a circular object, and the figure at the right lifts scissors beside a raised hand.",
+      "caption" : "Four dark figures float above a landscape of trees and water. One at the left holds up a small doll, and another behind raises a ring on a handle. A bare-chested figure in a dark headcloth faces us, arms behind the back. At the right, a figure seen from behind lifts a small pair of scissors.",
       "collection" : "Museo Nacional del Prado, Madrid",
       "collectionURL" : "https://www.museodelprado.es/coleccion/obra-de-arte/las-parcas-atropos/8c8672a8-953e-4c00-9d49-c97fd1ed203f",
       "dateDisplay" : "1820–1823",
@@ -57918,9 +57923,9 @@
       "artist" : "Anthony van Dyck",
       "artistDeathYear" : 1641,
       "artistSort" : "Dyck, Anthony van",
-      "caption" : "Winged Cupid bends towards the sleeping Psyche, reaching for the blue cloth above her head, beneath a leafy tree beside a bare trunk and a pale, clouded sky.",
+      "caption" : "Winged Cupid, nude with red drapery flying behind him, strides in from the left, a bow in one hand. With the other he touches the blue cloth over the head of Psyche, who lies asleep and nearly naked, her hand on an open golden box. Behind them stand a leafy tree and an almost bare one.",
       "collection" : "Royal Collection",
-      "collectionURL" : "https://www.rct.uk/collection/exhibitions/treasures-from-the-royal-collection-mythology-and-regency/the-queens-gallery/cupid-and-psyche-1",
+      "collectionURL" : "https://www.rct.uk/collection/405571/cupid-and-psyche",
       "dateDisplay" : "1639–1640",
       "id" : "wikidata-Q3614563",
       "image" : {
@@ -58470,7 +58475,7 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Rembrandt turns towards the viewer above a stone ledge, wearing a broad dark hat and fur-trimmed costume drawn from Renaissance portraiture.",
+      "caption" : "Rembrandt, in a broad dark hat and a fur-collared coat, turns his face towards us against a plain brown background. His forearm rests on a ledge, the heavy dark sleeve spilling over its edge and the hand closed in a fist.",
       "collection" : "National Gallery",
       "collectionURL" : "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-34",
       "dateDisplay" : "1640",
@@ -58749,7 +58754,7 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "An ox carcass hangs from a wooden frame in a dim interior, its pale exposed flesh contrasting with the shadowed figure behind it.",
+      "caption" : "A skinned, headless ox carcass hangs by its hind legs from a wooden bar in a dark interior, its ribs and pale fat exposed. Behind it, at the right, a woman looks over a half door.",
       "collection" : "Musée du Louvre",
       "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010065605",
       "dateDisplay" : "1655",
@@ -58777,6 +58782,7 @@
         "sitelinks" : 14
       },
       "tags" : [
+        "interior",
         "still-life"
       ],
       "title" : "A Slaughtered Ox",
