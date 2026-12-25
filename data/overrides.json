@@ -774,7 +774,8 @@
     "tags": [
       "landscape"
     ],
-    "movement": "Hudson River school"
+    "movement": "Hudson River school",
+    "caption": "Dark rain clouds hang over a wooded hill and a broken, leaning tree on the left. On the right, under a clearer sky, a wide river loops around sunlit fields. Low among the foreground rocks a small man in a hat sits at an easel, with a furled umbrella on a ledge to the right."
   },
   "met-10499": {
     "tags": [
@@ -3451,7 +3452,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Pablo de Valladolid stands with his feet apart and one arm extended, his black clothes outlined against an empty, earth-toned background. A shadow beneath his shoes gives the figure a foothold without defining a room."
+    "caption": "Pablo de Valladolid, in a black suit and cloak with a white collar, stands with his feet apart. He stretches one arm out to the side and rests the other hand at his waist. The grey-brown space around him is empty except for the shadow at his feet.",
+    "dateDisplay": "c. 1635",
+    "year": 1635,
+    "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/pablo-de-valladolid/774285f3-fb64-4b00-96a9-df799ab10222"
   },
   "wikidata-Q1113824": {
     "tags": [
@@ -4044,10 +4048,11 @@
       "nude",
       "portrait"
     ],
-    "caption": "A woman turns her eyes upward to the side, wearing gold-coloured hoop earrings and a necklace. White cloth falls below one exposed shoulder and breast, with green fabric and a partly visible fan at the bottom of the portrait.",
+    "caption": "A woman with a lifted chin looks up past the viewer against a pale yellow background. She wears a headscarf, hoop earrings and a gold necklace. White cloth leaves one shoulder and breast bare. Part of a painted fan shows at lower left, beside green fabric.",
     "title": "Study of a Woman",
     "dateDisplay": "1884",
-    "year": 1884
+    "year": 1884,
+    "collectionURL": "https://cyfrowe.mnw.pl/en/catalog/454849"
   },
   "wikidata-Q11787907": {
     "tags": [
@@ -4131,8 +4136,9 @@
       "landscape",
       "work"
     ],
-    "caption": "Two harvesters rest beside a stack of straw, one lying on her side and the other reclining with his hands behind his head. Shoes and sickles lie nearby, while oxen and a cart stand farther across the yellow field.",
-    "dateDisplay": "December 1889–January 1890"
+    "caption": "A man and a woman in blue clothes sleep on straw beside a tall stack. He lies on his back with his hat over his eyes and his hands behind his head; she rests her head on her folded arms. Two shoes and two sickles lie near them, and oxen stand by a cart across the yellow field.",
+    "dateDisplay": "December 1889–January 1890",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-meridienne-750"
   },
   "wikidata-Q11830152": {
     "tags": [
@@ -4293,11 +4299,12 @@
       "animals",
       "landscape"
     ],
-    "caption": "Four blue horses overlap in a tall, tightly packed formation, their heads turning left at different heights. Pale highlights divide their bodies into angular planes, against yellow, orange and red shapes beneath a curved rainbow.",
+    "caption": "Four blue horses are packed closely together, one above another, their heads all turned to the left. Pale patches break up their curved bodies. Yellow, orange and reddish shapes surround them, and a rainbow curves across the upper left.",
     "dateDisplay": "1913",
     "year": 1913,
     "collection": "Formerly Nationalgalerie, Berlin; whereabouts unknown",
-    "movement": "Expressionism"
+    "movement": "Expressionism",
+    "collectionURL": "https://www.smb.museum/en/museums-institutions/nationalgalerie/exhibitions/detail/martin-gostner/"
   },
   "wikidata-Q1197913": {
     "tags": [
@@ -4385,9 +4392,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A woman in a dark veil and dress looks toward the viewer, holding an open red-brown fan in a pale glove. Her other hand gathers the veil at her chest; beads and a hanging cross appear beside a blue ribbon at her waist.",
+    "caption": "A woman in a black veil and dark, low-necked dress looks out against a plain grey-brown background. One pale-gloved hand holds an open red-brown fan; the other is raised to the edge of the veil. A gold rosary with a cross hangs from her wrist above a light blue bow.",
     "dateDisplay": "c. 1640",
-    "year": 1640
+    "year": 1640,
+    "collectionURL": "https://www.wallacecollection.org/explore/collection/search-the-collection/lady-fan/"
   },
   "wikidata-Q1212084": {
     "tags": [
@@ -5444,10 +5452,11 @@
       "portrait",
       "theatre"
     ],
-    "caption": "A woman in a pink dress and pearl necklace sits in a red theatre chair, holding a fan across her lap. A mirror behind her reflects her shoulder and the curved balconies filled with spectators.",
+    "caption": "A woman in an off-the-shoulder pink dress and a pearl necklace sits on a red seat, smiling slightly and holding a fan. A mirror behind her reflects her head and shoulder, a chandelier and curved balconies with small figures of spectators.",
     "dateDisplay": "1879",
     "year": 1879,
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "collectionURL": "https://www.philamuseum.org/objects/72182"
   },
   "wikidata-Q1516449": {
     "tags": [
@@ -13901,8 +13910,8 @@
     "dateDisplay": "1894",
     "year": 1894,
     "collection": "National Museum, Oslo",
-    "collectionURL": "https://www.munch.no/en/object/PE.M.00480",
-    "caption": "A girl sits facing the viewer on the edge of a pale bed, her hands crossed low over her knees, beside a large dark shadow rising across the wall."
+    "collectionURL": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00807",
+    "caption": "A naked girl sits facing us on the edge of a pale bed, staring straight ahead. Her arms cross over her lap and her hands rest at her knees. A large dark shadow rises on the wall beside her."
   },
   "wikidata-Q3439636": {
     "tags": [
@@ -15092,13 +15101,14 @@
   "wikidata-Q3766163": {
     "tags": [
       "everyday-life",
+      "interior",
       "portrait"
     ],
     "dateDisplay": "c. 1888–1890",
     "year": 1888,
     "artistDeathYear": 1891,
     "collectionURL": "https://gallerycollections.courtauld.ac.uk/object-p-1932-sc-396",
-    "caption": "A seated woman holds a powder puff beside a small standing mirror. Dense coloured dots describe her pale skin, dark bodice and full yellow skirt, against a blue-green wall with a framed flower arrangement above."
+    "caption": "A seated woman with high-piled dark hair looks down, holding up a powder puff before a small mirror on a wooden table. She wears a white chemise, a purple-blue corset and a full pale yellow skirt. On the blue-green wall, an open folding mirror shows a pot of flowers. The whole scene is built from small dabs of colour."
   },
   "wikidata-Q3766167": {
     "tags": [
@@ -15605,10 +15615,11 @@
   },
   "wikidata-Q3832428": {
     "tags": [
+      "flowers",
       "landscape"
     ],
-    "collectionURL": "https://www.hermitagemuseum.org/uploads/files/publications/d41d8cd98f00b204e9800998ecf8427e1731921599.pdf",
-    "caption": "Pale lilac blossoms rise through dense green leaves beside a narrow pink path, with yellow flowers and a blue background surrounding the bush."
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/28773?lng=en",
+    "caption": "A large lilac bush with pale violet and cream blossoms fills most of the canvas. Small dark blue irises grow at the left and beside a narrow pink path at the right. Yellow flowers spread along both sides, and a reddish tree trunk leans across the deep blue background."
   },
   "wikidata-Q3835761": {
     "tags": [
