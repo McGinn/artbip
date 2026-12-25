@@ -26046,6 +26046,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q12859910",
         "status" : "PD"
       },
+      "movement" : "Impressionism",
       "significance" : {
         "canonLists" : [
 
@@ -52428,6 +52429,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3079004",
         "status" : "PD"
       },
+      "movement" : "Danish Golden Age painting",
       "significance" : {
         "canonLists" : [
 
@@ -52832,7 +52834,7 @@
       "tags" : [
         "flowers"
       ],
-      "title" : "Irises screen",
+      "title" : "Irises (left screen)",
       "wikidata" : "Q31892412",
       "year" : 1701
     },

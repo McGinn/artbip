@@ -5005,7 +5005,8 @@
     "caption": "A woman in a pink bonnet and dress, with a white ruffled collar and long white gloves, sits in profile in a dark striped armchair. She holds up a gold-rimmed cup and saucer. Beyond her, white and violet flowers grow in a blue-green stand.",
     "dateDisplay": "c. 1880–1881",
     "year": 1880,
-    "collectionURL": "https://www.metmuseum.org/art/collection/search/10388"
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/10388",
+    "movement": "Impressionism"
   },
   "wikidata-Q1304358": {
     "tags": [
@@ -12583,7 +12584,8 @@
       "landscape"
     ],
     "collectionURL": "https://artsandculture.google.com/asset/a-view-through-three-arches-of-the-third-storey-of-the-colosseum-c-w-eckersberg/6gHbhM9j6BwodQ?hl=en",
-    "caption": "Three weathered stone arches frame Roman roofs, towers and patches of green beneath a blue and grey sky with white clouds. Grasses and low plants grow among broken masonry in the foreground, contrasting with the sunlit orange-brown piers."
+    "caption": "Three weathered stone arches frame Roman roofs, towers and patches of green beneath a blue and grey sky with white clouds. Grasses and low plants grow among broken masonry in the foreground, contrasting with the sunlit orange-brown piers.",
+    "movement": "Danish Golden Age painting"
   },
   "wikidata-Q3080509": {
     "tags": [
@@ -12714,7 +12716,8 @@
     "collectionURL": "https://www.nezu-muse.or.jp/en/collection/detail.php?id=10301",
     "caption": "On this left screen, blue irises and pointed green leaves rise in uneven clusters across a gold ground, leaving broad open spaces above and between the plants.",
     "year": 1701,
-    "movement": "Rimpa school"
+    "movement": "Rimpa school",
+    "title": "Irises (left screen)"
   },
   "wikidata-Q318944": {
     "tags": [
