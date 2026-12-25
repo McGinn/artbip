@@ -46184,14 +46184,14 @@
       "id" : "wikidata-Q2529703",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "5791559e078058f0937dd9d0c1569ea38d088cae7f1b662e3416bc71a5d54bb9",
-        "sourceMaxHeight" : 2660,
-        "sourceMaxWidth" : 2024,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20049.jpg?width=2024",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20049.jpg?width={w}"
+        "sha256" : "f958ef516fa71e9e4b738694d04bbf84c25efa0a42fe9be3d0cf56e2b4509dae",
+        "sourceMaxHeight" : 1542,
+        "sourceMaxWidth" : 1200,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Manet%20-%20Emile%20Zola.jpg?width=1200",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Manet%20-%20Emile%20Zola.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
+        "evidence" : "commons:PD-Art+PD-old-100-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q2529703",
         "status" : "PD"
       },

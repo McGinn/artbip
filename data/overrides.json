@@ -10709,7 +10709,20 @@
     "dateDisplay": "1868",
     "year": 1868,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/emile-zola-713",
-    "caption": "Émile Zola sits side-on in a patterned armchair, legs crossed, holding open an illustrated book. A screen painted with a bird and blossom stands at the left. On the right, books, papers, an inkwell and a quill crowd a desk, with three pictures in a frame above it."
+    "caption": "Émile Zola sits side-on in a patterned armchair, legs crossed, holding open an illustrated book. A screen painted with a bird and blossom stands at the left. On the right, books, papers, an inkwell and a quill crowd a desk, with three pictures in a frame above it.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "f958ef516fa71e9e4b738694d04bbf84c25efa0a42fe9be3d0cf56e2b4509dae",
+      "sourceMaxHeight": 1542,
+      "sourceMaxWidth": 1200,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Manet%20-%20Emile%20Zola.jpg?width=1200",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Manet%20-%20Emile%20Zola.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-100-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q2529703",
+      "status": "PD"
+    }
   },
   "wikidata-Q2529918": {
     "tags": [
