@@ -3484,7 +3484,7 @@
       "military",
       "portrait"
     ],
-    "caption": "The court entertainer known as Don Juan de Austria poses in pink and black with a command baton and a feathered hat. Armour and ammunition lie at his feet, while a naval battle fills the opening behind him.",
+    "caption": "A moustached man in a tall black hat with pink and red plumes stands holding a long baton. He wears a black doublet, pink sleeves, reddish breeches and a pink-lined cape. Armour, a gun and round shot lie on the floor, and through an opening on the right ships burn amid smoke.",
     "dateDisplay": "c. 1632",
     "year": 1632,
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-buffoon-juan-de-austria/66016ebf-0468-4a0a-8a3f-30c6d4b42c42"
@@ -3773,10 +3773,12 @@
   "wikidata-Q1133881": {
     "tags": [
       "animals",
+      "landscape",
       "portrait"
     ],
-    "caption": "The young prince rides a rearing horse, holding a baton beneath a cloudy sky. His pink sash trails to the right above a broad landscape of hills and snowy mountains.",
-    "dateDisplay": "1634–1635"
+    "caption": "A young boy in a broad black hat rides a rearing brown pony, holding up a baton in his right hand. A pink sash with gold fringe flies out behind him. Beyond lie wooded hills and snowy mountains under a cloudy sky.",
+    "dateDisplay": "1634–1635",
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/prince-baltasar-carlos-on-horseback/5d224aa8-4d2c-47e0-b3b2-3ea37229cdcb"
   },
   "wikidata-Q1134060": {
     "tags": [
@@ -4310,11 +4312,12 @@
     "tags": [
       "landscape"
     ],
-    "caption": "Snow-covered peaks rise beyond successive dark ridges, with a tall, layered rock formation in the foreground. Small trees and patches of green vegetation grow among the nearer rocks beneath a pale blue sky.",
+    "caption": "A jagged, snow-covered mountain rises against a pale blue sky, above hazy violet and green ridges. In front, a tall stack of layered rock stands on a mossy slope with a dark conifer beside it. Slender birches grow farther right, and the nearest rocks lie in shadow.",
     "dateDisplay": "1824–1825",
-    "year": 1825,
+    "year": 1824,
     "collection": "Alte Nationalgalerie; on loan from Deka, Frankfurt am Main",
-    "movement": "Romanticism"
+    "movement": "Romanticism",
+    "collectionURL": "https://id.smb.museum/object/961850"
   },
   "wikidata-Q1198007": {
     "tags": [
@@ -4947,10 +4950,11 @@
       "military",
       "portrait"
     ],
-    "caption": "Bonaparte turns his head back while gripping a flagstaff in one gloved hand and holding a sabre low in the other. Gold embroidery and a red-and-white sash brighten his dark uniform against the billowing flag and smoky background.",
+    "caption": "Bonaparte's body turns to the left while his head turns back to the right, his long hair loose. One black-gloved hand grips a flagstaff and the other holds a sabre low. Gold embroidery and a red-and-white sash stand out against his dark blue uniform. The flag billows behind him, and smoke rises from burning buildings.",
     "dateDisplay": "1796",
     "year": 1796,
-    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010238363"
+    "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010238363",
+    "collection": "Musée du Louvre, on deposit at the Château de Versailles"
   },
   "wikidata-Q1283024": {
     "tags": [
@@ -10406,8 +10410,8 @@
     "tags": [
       "everyday-life"
     ],
-    "caption": "Two barefoot boys sit eating fruit in a dark, sheltered corner. The boy at left lifts a bunch of grapes above his open mouth while holding a melon slice; the other looks toward him with a cut melon and knife across his lap. Torn clothes, a wicker basket and scattered rind fill the foreground.",
-    "dateDisplay": "1645",
+    "caption": "Two barefoot boys in torn clothes sit eating fruit in a dark corner. The one on the left lowers grapes into his open mouth and holds a slice of melon. The other watches him with a full cheek, a bitten slice in one hand and a cut melon and knife in his lap. A basket of grapes stands at left, and rind and seeds lie on the floor.",
+    "dateDisplay": "c. 1645",
     "year": 1645,
     "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/y7GEQgvGPV",
     "movement": "Spanish Baroque painting"
@@ -10806,7 +10810,7 @@
     "dateDisplay": "1777",
     "year": 1777,
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/el-quitasol/a230a80f-a899-4535-9e90-ad883bd096c5",
-    "caption": "A young man holds a green parasol above a seated woman in a blue bodice and bright yellow skirt. She turns toward the viewer with a folded fan in her outstretched hand. A small black dog rests on the pale cloth across her lap, beside a dark wall and an open view of trees and sky."
+    "caption": "A young man holds a green parasol over a woman seated on the ground in a blue bodice and bright yellow skirt. She faces us with a closed fan in her raised hand and a small black dog curled in her lap. A dark wall rises on the left; trees and blue sky open on the right."
   },
   "wikidata-Q2537695": {
     "tags": [
@@ -11187,7 +11191,7 @@
     "dateDisplay": "June–July 1887",
     "collection": "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0197V1962",
-    "caption": "A partridge flies just above the wheat, where red poppies punctuate green and yellow stalks beneath a broad, lightly clouded sky."
+    "caption": "A partridge flies just above a band of tall wheat that bends in the wind, with red poppies among the stalks. Cut stubble fills the foreground, and a broad, lightly clouded sky opens above."
   },
   "wikidata-Q2624258": {
     "tags": [
@@ -11515,7 +11519,7 @@
       "military"
     ],
     "collectionURL": "https://pba.lille.fr/content/download/1958/15932/file/David%2C%2BB%C3%A9lisaire.pdf",
-    "caption": "A boy holds out Belisarius’s helmet for alms as a woman gives and a soldier raises his hands in astonishment at the fallen general.",
+    "caption": "Blind, bearded Belisarius sits below massive columns with one hand stretched out, while a boy between his knees holds up an overturned helmet for alms. A veiled woman bends to put her gift in it. Behind her, a helmeted soldier in a red cloak raises both hands.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q2706250": {
@@ -11676,8 +11680,8 @@
     "collection": "Minneapolis Institute of Art",
     "dateDisplay": "1820",
     "year": 1820,
-    "collectionURL": "https://fundaciongoyaenaragon.es/eng/obra/goya-a-su-medico-arrieta/200",
-    "caption": "Arrieta supports the pale, weakened Goya around the shoulder and offers him a glass; the inscription below thanks the doctor for the care that saved the painter’s life.",
+    "collectionURL": "https://collections.artsmia.org/art/1226",
+    "caption": "Goya sits up in bed, pale, his head tilted back and his hands gripping the sheet. Arrieta, in a green coat, holds him by the shoulder and raises a glass towards his mouth. Dim faces show in the dark behind them, and two lines of Spanish run along the bottom.",
     "image": {
       "format": "jpeg",
       "sourceMaxHeight": 4876,
@@ -12063,7 +12067,7 @@
     ],
     "collection": "National Portrait Gallery, Washington, DC, and Museum of Fine Arts, Boston — joint ownership",
     "collectionURL": "https://npg.si.edu/object/npg_NPG.80.115",
-    "caption": "Washington’s gray-haired head and dark collar emerge from a brown painted field, while the unfinished lower portion and left edge remain largely pale canvas."
+    "caption": "George Washington's head, with grey hair and flushed cheeks, is set against a brown painted background. Below his white neckcloth and dark collar the paint breaks off. The lower part of the canvas and a wide strip at the left are bare, with a few stains."
   },
   "wikidata-Q28796715": {
     "tags": [
@@ -12334,13 +12338,12 @@
   "wikidata-Q2921123": {
     "tags": [
       "everyday-life",
-      "interior",
+      "figure",
       "nsfw",
-      "nude",
-      "portrait"
+      "nude"
     ],
     "collectionURL": "https://kmska.be/en/masterpiece/seated-nude",
-    "caption": "A seated nude with dark hair and outlined almond-shaped eyes rests her hands beside her hips, with a pale towel across her lap and dark panels behind her."
+    "caption": "A nude woman with long dark hair sits with her head tilted, her hands resting on either side of her and a white towel across her lap. Behind her are dark blue-grey and reddish-brown panels. A blue-grey basin with a curved rim fills the lower left corner."
   },
   "wikidata-Q2933825": {
     "tags": [
@@ -12521,12 +12524,11 @@
       "animals",
       "cityscape",
       "historical",
-      "military",
-      "nude"
+      "military"
     ],
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010065702",
-    "caption": "Armored riders enter among kneeling and fallen figures, carrying tall lances and banners. A chestnut horse bends its head above discarded standards, while the city and blue harbor spread behind the group beneath clouds and smoke.",
+    "caption": "Armoured crusaders on horseback, with tall lances and banners, ride among fallen and pleading people on a paved terrace. An old man in a red cloak reaches towards them, and a chestnut horse lowers its head. At lower right a woman with a bare back bends over another. Smoke rises over a pale city beside blue water.",
     "movement": "Romanticism"
   },
   "wikidata-Q3065237": {
@@ -12849,7 +12851,7 @@
     ],
     "collection": "Château de Versailles",
     "collectionURL": "https://collections.chateauversailles.fr/?permid=permobj_933dd55c-dea5-44e9-bdae-3298b80d8f4b",
-    "caption": "Napoleon extends his arm from a raised platform as soldiers lift their hands and eagle-topped standards toward him; red curtains frame the court at the left.",
+    "caption": "On a raised platform at the left, Napoleon, in a gold wreath, white ermine cape and deep red robe, stretches out his arm. Soldiers surge up the steps from the right with flags and gold eagles, while men in plumed hats raise batons. Courtiers gather beneath red curtains, and the sky is cloudy.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q3208973": {
@@ -12908,8 +12910,8 @@
     "title": "Mont Sainte-Victoire",
     "dateDisplay": "1892–95",
     "collection": "Barnes Foundation, Philadelphia",
-    "collectionURL": "https://www.cezannecatalogue.com/catalogue/entry.php?id=744",
-    "caption": "Mont Sainte-Victoire rises above a patchwork of green fields, trees and pale buildings; pink and ochre rock faces are divided by dark blue contours."
+    "collectionURL": "https://collection.barnesfoundation.org/objects/4672/Mont-Sainte-Victoire-(La-Montagne-Sainte-Victoire)/",
+    "caption": "A broad, flat-topped mountain rises over a valley of fields, trees and scattered houses. A pale-walled house with a lean-to stands among dark trees just right of centre. In the distance at the far right is a low viaduct with small arches."
   },
   "wikidata-Q3211055": {
     "tags": [
@@ -13087,7 +13089,7 @@
     "year": 1635,
     "collection": "Museo Nacional del Prado, Madrid",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-coronation-of-the-virgin/5f39f2cc-0197-4522-aecf-1d8e3b2e4ae7/",
-    "caption": "Christ and the Father hold a floral crown above Mary's lowered eyes; the dove spreads its wings in radiant light, while winged children and small heads gather beneath her blue cloak."
+    "caption": "Christ, at left, and God the Father, at right, hold a wreath of roses above Mary. She sits among clouds with her eyes lowered and one hand on her breast, wrapped in a blue cloak. A white dove shines above them, and small winged children gather below."
   },
   "wikidata-Q3221991": {
     "tags": [
@@ -13377,7 +13379,7 @@
     "year": 1867,
     "collection": "Musée d’Orsay",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/reunion-de-famille-59",
-    "caption": "Bazille’s family poses on a shaded terrace, with the artist at far left; pale patterned dresses and a vivid blue skirt stand against dark jackets and the bright countryside beyond."
+    "caption": "Eleven people pose on a terrace under a spreading tree, most of them looking out at us. A woman in bright blue sits on a bench at the left; another, in a white dress with blue dots, turns round on a chair at the centre. A straw hat, an umbrella and flowers lie on the ground, with sunlit country beyond."
   },
   "wikidata-Q326887": {
     "tags": [
@@ -13536,7 +13538,7 @@
     "year": 1890,
     "collection": "National Gallery Prague",
     "collectionURL": "https://www.ngprague.cz/en/about/news/International-Customs-Day",
-    "caption": "Rousseau stands on a Paris riverbank in a black suit and beret, holding a palette and brush; a flag-covered ship, iron bridge and distant Eiffel Tower surround his monumental figure.",
+    "caption": "Rousseau stands on a riverside quay in a black suit and beret, holding a long brush and a palette lettered with two names. Behind him are a ship strung with flags, the Eiffel Tower and an arched bridge, with a balloon in the sky. A tiny couple stands on the quay at lower left.",
     "movement": "naïve art"
   },
   "wikidata-Q3320114": {
@@ -13572,7 +13574,7 @@
     "year": 1808,
     "collection": "Musée du Louvre",
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010066486",
-    "caption": "Napoleon extends an arm from horseback amid wounded soldiers on a snowy battlefield, while bodies fill the foreground and distant formations recede beneath a dark, smoky sky."
+    "caption": "Napoleon, in a fur-trimmed grey coat on a golden horse, raises one hand over a snowy battlefield. Wounded men crowd around him, and a rider with white plumes faces him on a dark horse. Large, snow-dusted bodies fill the foreground. Lines of troops and a small church stand under a smoky sky."
   },
   "wikidata-Q334360": {
     "tags": [
@@ -14071,7 +14073,7 @@
     "year": 1780,
     "collection": "Museo del Prado, Madrid",
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/cristo-crucificado/093cbda0-b9c4-445e-b6d3-56c423811f46",
-    "caption": "Christ raises his face beneath a crown of thorns, his pale body stretched across a wooden cross against a dark background, with both feet resting on a small ledge.",
+    "caption": "Christ hangs on a wooden cross against a dark background, wearing a crown of thorns and a knotted loincloth. His head is tilted back, with his eyes raised and his mouth open. His feet rest side by side on a ledge, each pierced by a nail. A plaque with lettering is fixed above him.",
     "movement": "Neoclassical painting"
   },
   "wikidata-Q354396": {
@@ -14342,13 +14344,15 @@
       "everyday-life",
       "landscape",
       "music",
+      "nsfw",
+      "nude",
       "religious"
     ],
     "dateDisplay": "1892",
     "year": 1892,
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/arearea-291",
-    "caption": "A red-orange dog lowers its head beside two seated women, one holding a pipe to her mouth, beneath a spreading tree amid bands of green, yellow and red."
+    "caption": "A red-orange dog noses the ground in front of two seated women, one in a blue wrap playing a flute, the other in white looking out. Behind them are flat bands of green, yellow and red, with small figures beside a tall statue in the distance."
   },
   "wikidata-Q3625842": {
     "tags": [
@@ -14430,7 +14434,7 @@
     "year": 1669,
     "artistDeathYear": 1669,
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-63",
-    "caption": "Light catches Rembrandt’s ageing face beneath a brown cap, while his dark red robe and folded hands recede into shadow.",
+    "caption": "Rembrandt, with grey curls and a brown cap banded in white, turns his lit face towards us. His dark reddish robe and clasped hands sink into shadow.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q3630745": {
@@ -14500,14 +14504,16 @@
   },
   "wikidata-Q3633443": {
     "tags": [
-      "everyday-life"
+      "dance",
+      "everyday-life",
+      "interior"
     ],
     "title": "At the Moulin Rouge: The Dance",
     "dateDisplay": "1889–1890",
     "year": 1889,
     "artistDeathYear": 1901,
     "collectionURL": "https://www.philamuseum.org/objects/82776",
-    "caption": "Valentin dances opposite a woman lifting her skirts, surrounded by spectators, while a pink-clad woman dominates the foreground."
+    "caption": "In a crowded dance hall, a red-haired woman kicks up a red-stockinged leg, showing white petticoats, as she faces a thin man in a top hat. A woman in a pink dress and feathered hat stands in profile in the foreground."
   },
   "wikidata-Q3633456": {
     "tags": [
@@ -15027,8 +15033,10 @@
   },
   "wikidata-Q3745698": {
     "tags": [
+      "flowers",
       "interior",
-      "seascape"
+      "seascape",
+      "transport"
     ],
     "title": "Open Window, Collioure",
     "dateDisplay": "1905",
@@ -15666,7 +15674,8 @@
     "tags": [
       "everyday-life",
       "interior",
-      "portrait"
+      "portrait",
+      "theatre"
     ],
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/hilaire-germain-edgar-degas-miss-la-la-at-the-cirque-fernando",
     "caption": "Miss La La hangs by a leather mouthpiece held between her teeth, seen from below against the orange ceiling and green girders of the circus.",
