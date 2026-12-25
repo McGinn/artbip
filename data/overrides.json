@@ -260,7 +260,6 @@
     "tags": [
       "animals",
       "family",
-      "nsfw",
       "nude",
       "religious"
     ],
@@ -7926,8 +7925,7 @@
   "wikidata-Q19857397": {
     "tags": [
       "allegorical",
-      "mythological",
-      "nsfw"
+      "mythological"
     ],
     "caption": "A tall woman in a pink dress and a white robe patterned in blue and gold looks upward, a small sun above her head and one foot on a globe. Beside her a bearded man wrapped in a lion's skin looks down. At his feet a winged child gazes up, and crowns and pearls lie on the floor.",
     "dateDisplay": "c. 1565",
@@ -8133,7 +8131,6 @@
       "allegorical",
       "animals",
       "mythological",
-      "nsfw",
       "nude"
     ],
     "caption": "A ceiling design seen from below. Apollo stands in a burst of sunlight on clouds left of centre; to the right, winged figures lead a dark horse, a white horse and a tan one up a bank of cloud. A helmeted figure and a woman recline on a dark cloud below, and other gods float across a pale sky. Crowds of figures and animals line all four edges, the top group upside down, inside a painted cornice with pale sculptural figures at the corners.",
@@ -11222,7 +11219,6 @@
     "tags": [
       "narrative",
       "night",
-      "nsfw",
       "religious",
       "supernatural"
     ],
@@ -15449,7 +15445,20 @@
     "dateDisplay": "1877",
     "artistDeathYear": 1919,
     "collectionURL": "https://collection.pushkinmuseum.art/entity/OBJECT/78254",
-    "caption": "Jeanne Samary leans on one elbow with her chin and cheek in her hand, looking straight at us. She wears a low-necked blue-green dress with flowers at one shoulder, a ring and a bracelet. Loose curls of blue and green cross the pink background at the right."
+    "caption": "Jeanne Samary leans on one elbow with her chin and cheek in her hand, looking straight at us. She wears a low-necked blue-green dress with flowers at one shoulder, a ring and a bracelet. Loose curls of blue and green cross the pink background at the right.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "dee3eaaef780d8a80991c63e2f4184e6c7afd9ebf5901da4d41de04588d6524a",
+      "sourceMaxHeight": 9207,
+      "sourceMaxWidth": 7604,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renoir%20-%20Portrait%20of%20Jeanne%20Samary%20%281877%20Pushkin%20Museum%29.jpg?width=3840",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Renoir%20-%20Portrait%20of%20Jeanne%20Samary%20%281877%20Pushkin%20Museum%29.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-100-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q3807740",
+      "status": "PD"
+    }
   },
   "wikidata-Q3808227": {
     "tags": [
@@ -16997,7 +17006,6 @@
   "wikidata-Q3948607": {
     "tags": [
       "narrative",
-      "nsfw",
       "nude",
       "religious"
     ],
