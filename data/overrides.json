@@ -3415,11 +3415,15 @@
   "wikidata-Q1111394": {
     "tags": [
       "group-portrait",
+      "interior",
       "portrait",
+      "religious",
       "self-portrait"
     ],
-    "caption": "Rembrandt raises a tall glass as Saskia sits on his lap, both turning towards the viewer. His feathered hat, smiling face and richly coloured costume give the double portrait a mood of exuberance.",
-    "movement": "Dutch Golden Age painting"
+    "caption": "Rembrandt, laughing under a plumed hat, raises a tall glass and puts his other hand to Saskia's back as she sits on his lap. Both turn to look at us. A peacock pie stands on the table at the left.",
+    "movement": "Dutch Golden Age painting",
+    "dateDisplay": "c. 1635",
+    "collectionURL": "https://skd-online-collection.skd.museum/Details/Index/376227"
   },
   "wikidata-Q11129389": {
     "tags": [
@@ -3677,8 +3681,9 @@
       "architecture",
       "everyday-life"
     ],
-    "caption": "Prisoners walk in a circle within a courtyard enclosed by high brick walls. Green, blue and ochre strokes cover the masonry, while three men stand apart at the right.",
-    "dateDisplay": "1890"
+    "caption": "Prisoners in drab green clothes walk in a ring inside a yard with high brick walls. Most wear caps, but a fair-haired man at the front is bareheaded and turns his face outwards. Three men, two of them in top hats, stand apart at the right.",
+    "dateDisplay": "1890",
+    "collectionURL": "https://gallery.pushkinmuseum.art/artists/g/gogh_v/the_prison_courtyard.php"
   },
   "wikidata-Q1133103": {
     "tags": [
@@ -4159,9 +4164,9 @@
   "wikidata-Q1192090": {
     "tags": [
       "everyday-life",
-      "portrait"
+      "figure"
     ],
-    "caption": "A man in a tall black hat and a brown cloak leans against a plain wall. A glass of pale green drink stands on the ledge beside him, and a dark bottle lies on the ground near his feet.",
+    "caption": "A man in a tall black hat, a brown cloak and olive-brown trousers leans against a low ledge, his eyes in shadow. A glass of pale green drink stands on the ledge at left, and a dark bottle lies on the ground at lower left. A tall shadow rises on the wall behind him.",
     "dateDisplay": "1859",
     "year": 1859,
     "image": {
@@ -4176,7 +4181,8 @@
       "evidence": "commons:PD-Art+PD-old-100-expired",
       "sourceURL": "https://www.wikidata.org/wiki/Q1192090",
       "status": "PD"
-    }
+    },
+    "collectionURL": "https://artsandculture.google.com/asset/the-absinthe-drinker-edouard-manet/zwG8nxV1nz8icQ?hl=en"
   },
   "wikidata-Q1192570": {
     "tags": [
@@ -4480,9 +4486,10 @@
       "interior",
       "narrative"
     ],
-    "caption": "Blindfolded Lady Jane Grey kneels in a white satin underdress, reaching toward the execution block as a man guides her arm. Two attendants turn away at left, while the executioner waits at right with his axe resting beside the straw-covered platform.",
+    "caption": "A blindfolded young woman in a white satin dress kneels on a cushion, hands stretched towards a wooden block set in straw. A man in a fur-trimmed black robe bends over her and guides her arm. At left one woman slumps against a column and another turns her face to it. At right stands a man in red hose and a red cap, his hand on an axe.",
     "dateDisplay": "1833",
-    "year": 1833
+    "year": 1833,
+    "collectionURL": "https://www.nationalgallery.org.uk/paintings/paul-delaroche-the-execution-of-lady-jane-grey"
   },
   "wikidata-Q1213594": {
     "tags": [
@@ -4851,10 +4858,10 @@
       "narrative",
       "transport"
     ],
-    "caption": "Europa looks back toward the shore as a white bull carries her into the water. A seated companion raises both arms beside a standing woman, while pale horses and an ornate carriage wait beneath dark trees.",
+    "caption": "A white bull with a raised tail carries Europa through the water, away from the shore, as she turns to look back. On the bank a seated woman throws up both arms beside a standing woman with clasped hands. Behind them are pale horses, another woman with flowers in her hair, a driver and an ornate carriage under dark trees, and ships and a crane stand in mist at the left.",
     "dateDisplay": "1632",
     "year": 1632,
-    "collectionURL": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700002233",
+    "collectionURL": "https://www.getty.edu/art/collection/object/103QS8",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q124356656": {
@@ -5626,10 +5633,11 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Wally Neuzil tilts her head toward the viewer, her blue eyes outlined against a pale face and reddish hair. She wears a dark dress with a broad white collar; a slender branch with dark leaves rises at the right against the light background.",
+    "caption": "Wally Neuzil tilts her head to one side and looks out with large blue eyes. She has a pale face, reddish-brown hair and red lips, and wears a black dress with a broad, ragged white collar. A thin stem with dark leaves and red dots stands at the right against a whitish background.",
     "dateDisplay": "1912",
     "year": 1912,
-    "movement": "Expressionism"
+    "movement": "Expressionism",
+    "collectionURL": "https://onlinecollection.leopoldmuseum.org/en/object/527-portrait-of-wally-neuzil/"
   },
   "wikidata-Q1560719": {
     "tags": [
@@ -10506,7 +10514,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "A richly dressed woman sits beside a table with an open book, one hand across her chest and the other resting near the pages. A young attendant seen from behind offers her a shell-shaped goblet. An older woman is barely visible in the dark background.",
+    "caption": "A richly dressed woman sits beside a table with an open book, one hand across her chest and the other resting near the pages. A girl seen from behind offers her a shell-shaped goblet on a gold stem. An older woman is barely visible in the dark background.",
     "dateDisplay": "1634",
     "year": 1634,
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/judith-at-the-banquet-of-holofernes/08f69e61-f7c5-43f9-a76d-b24fbdc63681",
@@ -10685,7 +10693,7 @@
     "tags": [
       "religious"
     ],
-    "caption": "Christ’s pale body stands out against a dark green-black background. His head bows beneath a crown of thorns, with long hair falling across part of his face. Each foot is nailed separately to a wooden support, and thin streams of blood run down the cross beneath his hands and feet.",
+    "caption": "Christ hangs on a wooden cross against a dark ground, facing us with his head bowed. Long dark hair covers half his face beneath a crown of thorns, and a faint glow surrounds his head. He wears a knotted white loincloth. Each foot is nailed separately to a wooden ledge, and blood runs down the shaft below.",
     "dateDisplay": "c. 1632",
     "year": 1632,
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/cristo-crucificado/72cbb57e-f622-4531-9b25-27ff0a9559d7"
@@ -10701,7 +10709,7 @@
     "dateDisplay": "1868",
     "year": 1868,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/emile-zola-713",
-    "caption": "Émile Zola sits in a patterned armchair, holding an open illustrated book while looking to the right. A Japanese screen stands behind him, and three reproductions hang above his crowded desk. His black coat contrasts with the pale pages, papers and inkwell beside him."
+    "caption": "Émile Zola sits side-on in a patterned armchair, legs crossed, holding open an illustrated book. A screen painted with a bird and blossom stands at the left. On the right, books, papers, an inkwell and a quill crowd a desk, with three pictures in a frame above it."
   },
   "wikidata-Q2529918": {
     "tags": [
@@ -10785,13 +10793,14 @@
       "dance",
       "landscape",
       "music",
+      "nsfw",
       "nude",
       "pastoral"
     ],
     "dateDisplay": "1905–1906",
     "year": 1906,
-    "collectionURL": "https://www.barnesfoundation.org/press/press-release/matisse-and-renoir-new-encounters-at-the-barnes",
-    "caption": "Nude figures recline, embrace, play music and dance in a landscape of yellow ground, orange foliage and pink and green trees. A small ring of dancers occupies the distant clearing. Dark blue, green and red outlines link the large foreground bodies to the curving trunks and branches around them.",
+    "collectionURL": "https://collection.barnesfoundation.org/objects/7199/Le-Bonheur-de-vivre-also-called-The-Joy-of-Life/",
+    "caption": "Nude figures recline, embrace, dance and play pipes in a landscape of yellow ground, orange foliage and green and pink trees. Six small dancers form a ring in a distant clearing, with a strip of blue behind them. At the right, goats stand near a figure playing a pipe.",
     "movement": "Fauvism"
   },
   "wikidata-Q25442922": {
@@ -10870,7 +10879,7 @@
     ],
     "dateDisplay": "1854",
     "year": 1854,
-    "collectionURL": "https://museedartsdenantes.nantesmetropole.fr/wp-content/uploads/2025/08/18/rentree-2025-peinture-poesie-et-litterature-cycle-4-et-lycee-ok-web.pdf",
+    "collectionURL": "https://pop.culture.gouv.fr/notice/joconde/07430003793",
     "caption": "A woman kneels with her back to us, holding a large sieve over grain scattered on a white sheet. Another sorts grain by hand at the left, while a boy peers into a wooden winnowing machine at the right."
   },
   "wikidata-Q2565646": {
@@ -11091,7 +11100,7 @@
     ],
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010059215",
-    "caption": "Juliette Récamier turns towards the viewer from a curved wooden daybed, her white dress trailing towards a low footstool and her bare feet resting on the cushion.",
+    "caption": "Juliette Récamier sits sideways on a wooden daybed with curved ends, her legs stretched along its yellow cushion, and turns her head to look at us. Her white dress spills over the edge to the floor, and her feet are bare. A low footstool stands in front, and a tall lamp stand at left. The wall behind is plain and dark.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q26221143": {
@@ -11157,7 +11166,7 @@
     "dateDisplay": "c. 1670–1672",
     "collection": "National Gallery, London",
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/johannes-vermeer-a-young-woman-standing-at-a-virginal",
-    "caption": "A young woman turns towards the viewer from a virginal, with a painted Cupid behind her and an empty blue chair in the foreground.",
+    "caption": "A young woman in a blue bodice and pale skirt stands with her hands at the keyboard of a virginal and looks out at the viewer. On the wall behind are a small landscape in a gold frame and a large painting of Cupid holding up a blank card. An empty blue chair stands in the foreground.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q26250": {
@@ -11719,7 +11728,7 @@
       "portrait"
     ],
     "collection": "Museum Folkwang, Essen",
-    "collectionURL": "https://sammlung-online.museum-folkwang.de/eMP/eMuseumPlus?module=collection&objectId=3180&service=ExternalInterface&viewType=detailView",
+    "collectionURL": "https://sammlung-online.museum-folkwang.de/de/werke/3180.html",
     "caption": "Lise stands in a white dress beside a shaded tree, her tilted hat shading her face and a black lace parasol raised behind her shoulder.",
     "movement": "Impressionism"
   },
@@ -11824,14 +11833,15 @@
   "wikidata-Q2841473": {
     "tags": [
       "everyday-life",
-      "landscape"
+      "landscape",
+      "music"
     ],
     "artist": "Adolph Tidemand and Hans Gude",
     "artistSort": "Tidemand, Adolph; Gude, Hans",
     "artistDeathYear": 1903,
     "collection": "National Museum of Norway, Oslo",
     "collectionURL": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00467",
-    "caption": "A wedding party travels by boat across calm fjord water, with further boats near the shore and snow-covered mountains rising behind.",
+    "caption": "A bride in a small gold crown sits among a wedding party in a rowing boat on a calm fjord. A fiddler plays at one end, a standing man holds up a gun and a hat is waved in the air. More boats lie near the shore at right, below a wooden church. Steep mountains, some with snow, rise behind.",
     "movement": "Romanticism"
   },
   "wikidata-Q2842448": {
@@ -12135,7 +12145,7 @@
     "year": 1872,
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/berthe-morisot-au-bouquet-de-violettes-100102",
-    "caption": "Berthe Morisot faces the viewer in a black hat and dark clothing, her face lit from the side and a small bouquet of violets at her chest.",
+    "caption": "Berthe Morisot faces the viewer in a tall black hat with ribbons, a black scarf and dark clothing. Light falls on one side of her face, and a small bunch of blue violets sits at her chest.",
     "movement": null
   },
   "wikidata-Q2900098": {
@@ -12231,7 +12241,7 @@
     ],
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062570",
-    "caption": "Bonaparte reaches towards a standing patient’s bare torso in a mosque courtyard used as a hospital, while other patients lie across the foreground.",
+    "caption": "Bonaparte touches a standing patient's bare torso in a mosque courtyard used as a hospital, while other patients lie across the foreground.",
     "movement": "Romanticism"
   },
   "wikidata-Q291189": {
@@ -13205,6 +13215,7 @@
   },
   "wikidata-Q3234845": {
     "tags": [
+      "art",
       "everyday-life",
       "interior",
       "nsfw",
@@ -13218,7 +13229,7 @@
     "artistSort": "Seurat, Georges",
     "artistDeathYear": 1891,
     "collectionURL": "https://collection.barnesfoundation.org/objects/6994/Models-(Poseuses)/details",
-    "caption": "Three nude models show back, frontal and side views in Seurat's studio; La Grande Jatte hangs at left, while the seated figure at right handles a green stocking.",
+    "caption": "Three nude models show back, frontal and side views in Seurat's studio; La Grande Jatte stands at left, while the seated figure at right handles a green stocking.",
     "canonLists": [],
     "movement": "pointillism"
   },
@@ -13296,7 +13307,7 @@
     "year": 1654,
     "collection": "Musée du Louvre",
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010060453",
-    "caption": "Bathsheba lowers her head while holding David’s letter beside her knee; an attendant tends her extended foot below the glow of skin, white cloth and golden-brown fabric.",
+    "caption": "Bathsheba sits nude on white linen, her head bowed and a letter in the hand that rests on her knee. At lower left a servant bends over her outstretched foot. Behind them a heavy golden cloth glows against the dark.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q325267": {
@@ -13311,7 +13322,7 @@
     "year": 1659,
     "collection": "Gemäldegalerie, Berlin",
     "collectionURL": "https://search.smb.museum/object/obj-871387",
-    "caption": "Moses lifts dark tablets inscribed in Hebrew above his head; pale sleeves frame his lit face, while a brown cloak and ochre-grey background surround the solitary figure.",
+    "caption": "An older bearded man, shown down to the hips, holds two dark round-topped tablets above his head. Lines of Hebrew letters cover the front one, and a few more show on the one behind. Light falls on his forehead and rolled pale sleeves. He wears a red sash and a brown cloak, with brown and grey rocks behind him.",
     "movement": "Dutch Golden Age painting"
   },
   "wikidata-Q325981": {
@@ -13561,7 +13572,7 @@
     "year": 1859,
     "collection": "Metropolitan Museum of Art",
     "collectionURL": "https://www.metmuseum.org/art/collection/search/10481",
-    "caption": "Dense trees frame a river and bright waterfall beneath a broad mountain range, with a distant snow-covered summit rising beyond the sunlit valley."
+    "caption": "A wide valley opens between dense trees. A river drops over a broad waterfall into a pool in the foreground. At lower left, two small figures have stopped by a white cross beside a path. Bare mountains rise beyond, with a snow-covered peak in the distance at left."
   },
   "wikidata-Q3348220": {
     "tags": [
@@ -14090,7 +14101,7 @@
     "year": 1742,
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010066275",
-    "caption": "Diana sits on blue and white drapery beside a crouching companion, with a quiver and two dogs to the left and a heap of dead game beneath her bow at the right.",
+    "caption": "Two nude women rest beside a stream in a wood. Diana, with a crescent and pearls in her hair, sits on blue, white and striped cloth, her legs crossed. Her companion crouches beside her, leaning forward with a hand on the ground. Two dogs and a quiver of arrows are at the left, and a bow and a heap of dead game at the lower right.",
     "movement": "Rococo"
   },
   "wikidata-Q3558043": {
@@ -14465,13 +14476,15 @@
   },
   "wikidata-Q3633456": {
     "tags": [
-      "everyday-life"
+      "dance",
+      "everyday-life",
+      "interior"
     ],
     "dateDisplay": "1883",
     "year": 1883,
     "artistDeathYear": 1919,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/danse-la-ville-1160",
-    "caption": "A formally dressed couple turns in a ballroom, her white gown and long gloves standing out against his dark evening coat.",
+    "caption": "A couple dance close together beside tall palms and a pale, marble-like wall. She is seen from behind in a creamy white gown with a long train, her face in profile and a pink flower in her hair. He wears dark tails, and his white-gloved hand rests at her waist.",
     "image": {
       "format": "jpeg",
       "sha256": "22ddfc2e026ec3d7f0668538fbbf79e7047109baae072ad79288c8346fe75031",
@@ -14946,8 +14959,8 @@
     ],
     "dateDisplay": "c. 1664–1667",
     "year": 1664,
-    "collectionURL": "https://www.frick.org/blogs/curatorial/mapping_provenance_vermeers_mistress_maid",
-    "caption": "A maid holds out a folded letter to a woman seated at a writing table. The seated woman turns toward her with fingers against her chin, her yellow jacket and spotted white trim brightly lit against a dark background.",
+    "collectionURL": "https://collections.frick.org/objects/274/mistress-and-maid",
+    "caption": "A maid in brown with a bright blue apron holds out a folded paper to a woman seated at a table. The woman, in a yellow jacket with spotted white trim, touches her chin while her pen rests on a sheet of writing. On the greenish-blue tablecloth are a closed box and a small stand holding glass vessels, and dark curtain folds hang behind.",
     "movement": "Dutch Golden Age painting",
     "image": {
       "format": "jpeg",
