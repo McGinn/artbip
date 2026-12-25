@@ -3463,7 +3463,7 @@
       "military",
       "portrait"
     ],
-    "caption": "Olivares turns towards the viewer from a rearing horse, his armour catching the light and a command baton raised in his hand. Troops and drifting smoke spread across the distant landscape below.",
+    "caption": "A man in black and gold armour looks back over his shoulder from a rearing chestnut horse, holding out a baton. He wears a wide hat and a large red sash. Smoke rises over tiny troops in the distance, and a blank sheet of paper lies at the lower left.",
     "dateDisplay": "c. 1636",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/gaspar-de-guzman-count-duke-of-olivares-on/ca958021-65b0-421a-aaf0-55994df10575?searchid=abf2eee0-549e-9e91-b18a-31b997f255ce"
   },
@@ -3592,8 +3592,9 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Joseph Roulin sits facing the viewer in a blue postal uniform with yellow buttons and cuff decorations. His long beard spreads over his chest, and both hands rest low in the composition against a pale blue background.",
-    "dateDisplay": "1888"
+    "caption": "A bearded man in a dark blue uniform sits in an armchair, facing us. His cap reads \"POSTES\", and yellow braid loops over his cuffs. One large hand rests on the arm of the chair and the other hangs over the edge of a green table. The background is pale blue.",
+    "dateDisplay": "1888",
+    "collectionURL": "https://collections.mfa.org/objects/32542/postman-joseph-roulin"
   },
   "wikidata-Q1118295": {
     "tags": [
@@ -3731,9 +3732,10 @@
     "tags": [
       "portrait"
     ],
-    "caption": "Francisco Lezcano sits beneath a dark rocky overhang, holding what appears to be a pack of cards. One shoe sole faces the viewer, while a distant mountain landscape opens at the right.",
+    "caption": "Francisco Lezcano sits beneath a dark rocky overhang, dressed in green and holding what appears to be a pack of cards. One shoe sole faces the viewer, while a distant mountain landscape opens at the right.",
     "dateDisplay": "1635–1645",
-    "year": 1640
+    "year": 1635,
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/el-nio-de-vallecas/5a304c42-2eee-49da-b34e-3468b8cb7fb0"
   },
   "wikidata-Q1133821": {
     "tags": [
@@ -3876,8 +3878,11 @@
       "flowers",
       "landscape"
     ],
-    "caption": "Pale water-lily blossoms rise above blue and violet pads, while long green reflections descend through the pond. The open water at the lower right reflects a patch of blue sky.",
-    "dateDisplay": "c. 1914–1917"
+    "caption": "Pale water-lily blossoms sit among blue and violet pads, while long green reflections hang down through the pond. The open water at the lower right reflects a patch of blue sky.",
+    "dateDisplay": "c. 1914–1917",
+    "collection": "Private collection",
+    "collectionURL": "https://www.christies.com/lot/lot-6134208",
+    "year": 1914
   },
   "wikidata-Q1167178": {
     "tags": [
@@ -4014,13 +4019,15 @@
   "wikidata-Q1175910": {
     "tags": [
       "everyday-life",
+      "family",
       "interior",
       "narrative",
       "work"
     ],
-    "caption": "A helmeted fireman carries children through a burning room as a woman reaches up toward them. Firelight colours their faces and clothing red, while flames remain visible behind his legs.",
+    "caption": "A helmeted fireman comes down a carpeted staircase with three children: one on his back, one under his arm and a baby in shadow. A woman in a pale gown reaches up to them. Red light falls on the fireman and the two nearer children, small flames burn behind his boots, and rooftops show through a window.",
     "dateDisplay": "1855",
-    "movement": "Pre-Raphaelite Brotherhood"
+    "movement": "Pre-Raphaelite Brotherhood",
+    "collectionURL": "https://www.ngv.vic.gov.au/explore/collection/work/4185/"
   },
   "wikidata-Q11765896": {
     "tags": [
@@ -4562,13 +4569,15 @@
   "wikidata-Q1214779": {
     "tags": [
       "mythological",
+      "nsfw",
       "nude",
       "seascape"
     ],
-    "caption": "A mermaid sits among shore rocks, drawing a comb through her long red-brown hair. Her silvery tail curves beside a shell holding pearls, while waves break below high cliffs and a dark rock arch opens onto the sea.",
+    "caption": "A mermaid, bare above her silver tail, sits on a pebbly shore and draws a comb through her long red-brown hair. A shell with strings of pearls lies beside her. Waves break behind her below tall grey rocks, and an arch at right opens onto the sea.",
     "dateDisplay": "1900",
     "year": 1900,
-    "movement": "Pre-Raphaelitism"
+    "movement": "Pre-Raphaelitism",
+    "collectionURL": "https://artsandculture.google.com/asset/a-mermaid-john-william-waterhouse-ra/0wGJTrnhYkSPyA"
   },
   "wikidata-Q1215604": {
     "tags": [
@@ -4973,13 +4982,11 @@
   "wikidata-Q12841555": {
     "tags": [
       "animals",
-      "art",
       "flowers",
       "interior",
-      "music",
       "portrait"
     ],
-    "caption": "Madame de Pompadour reclines in a blue-green gown trimmed with flowers and pink bows, an open book resting on her lap. Papers, books and a writing desk surround her; a small black dog sits on the floor beside her feet.",
+    "caption": "Madame de Pompadour reclines in a green gown trimmed with pink roses and bows, an open book in one hand. A mirror behind her reflects a bookcase, a clock and the back of her head. A black spaniel sits on the floor at left, and a small writing table stands at right.",
     "dateDisplay": "1756",
     "year": 1756,
     "collectionURL": "https://www.sammlung.pinakothek.de/en/artwork/Dj4mX97G5A",
@@ -8701,12 +8708,14 @@
   },
   "wikidata-Q21041551": {
     "tags": [
-      "historical"
+      "family",
+      "historical",
+      "interior"
     ],
     "caption": "Peter sits in a red upholstered chair, looking up at Alexei, who stands beside a table with his head lowered. Papers, an inkwell and a quill lie on the patterned table covering; another sheet has fallen onto the black-and-white tiled floor. Framed paintings and empty wooden chairs line the dim room.",
     "dateDisplay": "1871",
     "year": 1871,
-    "collectionURL": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/pavel-tretyakov-and-nikolai-ge"
+    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8455/"
   },
   "wikidata-Q2105277": {
     "tags": [
@@ -11147,9 +11156,9 @@
     ],
     "dateDisplay": "April 1888",
     "year": 1888,
-    "collection": "Former Paul G. Allen Collection",
-    "collectionURL": "https://www.christies.com/en/lot/lot-6397113",
-    "caption": "Blossoming peach trees rise before a yellow fence and dark cypresses, their pale flowers and the blue sky broken into a dense pattern of small strokes."
+    "collection": "Private collection",
+    "collectionURL": "https://www.metmuseum.org/art/collection/search/828610",
+    "caption": "Two peach trees in blossom spread their branches left of centre in an orchard, with smaller trees nearby. A tall reed fence runs behind them, and pointed cypresses rise beyond it at the right. A narrow water channel cuts down the right edge. Short, separate strokes cover the ground and the sky."
   },
   "wikidata-Q26221175": {
     "tags": [
@@ -11848,12 +11857,15 @@
   },
   "wikidata-Q2811576": {
     "tags": [
-      "everyday-life",
-      "portrait"
+      "group-portrait",
+      "interior",
+      "nsfw",
+      "portrait",
+      "work"
     ],
     "collection": "University of Pennsylvania, Philadelphia",
-    "collectionURL": "https://archives.upenn.edu/exhibits/penn-history/class-histories/medical-class-of-1889/agnew-clinic/",
-    "caption": "Agnew stands at the left of a surgical demonstration, while white-gowned doctors and a nurse attend the patient before rows of dark-clothed students.",
+    "collectionURL": "https://pennartcollection.com/collection/art/10/the-agnew-clinic/",
+    "caption": "Agnew, white-haired and in a white gown, stands at a curved wooden rail with a scalpel in his hand. At right, three men in white tend a woman lying with one breast bare, as a nurse stands by. Tiers of dark-suited men look on.",
     "movement": "Realism"
   },
   "wikidata-Q2837807": {
@@ -12039,7 +12051,7 @@
     "year": 1893,
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/portrait-de-lartiste-recto-portrait-de-william-molard-verso-268",
-    "caption": "Gauguin wears a broad brown hat and dark coat against diagonal yellow and olive-green bands, with a framed reclining nude and a patterned cloth behind him."
+    "caption": "Gauguin, in a broad-brimmed brown hat and black coat, turns his face to the right and looks out sideways. A yellow beam slants behind the hat. At the upper right hangs a yellow-framed picture of a nude lying face down, above a blue cloth with yellow shapes."
   },
   "wikidata-Q2872725": {
     "tags": [
@@ -12939,7 +12951,7 @@
     "dateDisplay": "1876–77",
     "collection": "National Gallery, London",
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/pierre-auguste-renoir-at-the-theatre-la-premiere-sortie",
-    "caption": "A young woman in a ribboned bonnet leans forward in a theatre box, holding flowers; her companion’s face is partly hidden, and tiers of spectators fill the left background."
+    "caption": "A young woman in a blue bonnet and dark dress sits in profile in a theatre box, holding a small bouquet. Her companion's face is partly hidden behind the bonnet, and tiers of loosely painted spectators fill the left background."
   },
   "wikidata-Q3212142": {
     "tags": [
@@ -12951,7 +12963,7 @@
     "year": 1728,
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010065938",
-    "caption": "A gutted ray hangs above a kitchen ledge holding fish, oysters and utensils; a cat steps among the shells at the left, opposite dark pots and a draped white cloth.",
+    "caption": "A gutted ray hangs from a hook on a stone wall, its pale underside towards us. At left a cat picks its way over oyster shells, with open oysters lying in front. Two fish, a white cloth, a knife, a corked bottle, a copper-coloured pan and a dark green jug crowd the ledge.",
     "movement": "Naturalism"
   },
   "wikidata-Q3212193": {
@@ -12963,7 +12975,7 @@
     "dateDisplay": "1652–53",
     "collection": "Museo Nacional del Prado, Madrid",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/queen-mariana-of-austria/1a32172a-5ffd-4da2-9df4-998f99f6176e",
-    "caption": "Mariana stands in a wide black gown traced with silver trim, one hand on a chair and the other holding a white cloth; a red curtain hangs above her."
+    "caption": "Mariana stands in a very wide black dress trimmed with silver, one hand on a red chair back and the other holding a large white handkerchief. Red ribbons and a red and white feather decorate her broad hairstyle. A small golden clock stands on a red table behind her, under a heavy curtain."
   },
   "wikidata-Q3212195": {
     "tags": [
@@ -13207,7 +13219,7 @@
     "dateDisplay": "1740",
     "year": 1740,
     "collectionURL": "https://collection.nationalmuseum.se/en/collection/item/17773/",
-    "caption": "Venus sits above a crowded company of water nymphs and tritons; winged children circle a looping striped cloth overhead, while fanciful fish and curling waves fill the foreground.",
+    "caption": "Venus, nude, sits on blue and white cloth above a crowd of mostly nude sea nymphs, tritons, white doves and large fanciful fish in rough water. Winged children fly overhead, some around a long looping cloth with pink and silver stripes. Dark cloud and rocks rise at the right.",
     "movement": "Rococo"
   },
   "wikidata-Q3228069": {
@@ -13479,7 +13491,7 @@
     "dateDisplay": "1820–1823",
     "year": 1820,
     "collectionURL": "https://www.museodelprado.es/coleccion/obra-de-arte/dos-viejos-comiendo/67eecb35-18d3-4377-9482-739713680b42",
-    "caption": "Two aged figures emerge from a nearly black background: the one at the left holds a spoon over a bowl, while the other bends forward with a deeply shadowed face."
+    "caption": "Two aged figures lean out of a nearly black background. The hooded one on the left grins and holds a spoon over a shallow bowl; the one on the right, lower down, has a skull-like head with dark hollows for eyes and points a finger to the left."
   },
   "wikidata-Q3292681": {
     "tags": [
@@ -13490,7 +13502,7 @@
     "dateDisplay": "1814",
     "year": 1814,
     "collectionURL": "https://museedartsdenantes.nantesmetropole.fr/wp-content/uploads/2024/09/09/dossier-enseignants-le-portrait-cycles-23-4-oeuvres-web.pdf",
-    "caption": "Madame de Senonnes sits on a yellow satin sofa in a red velvet dress, surrounded by jewellery and pale fabric, with the back of her head reflected in a dark mirror."
+    "caption": "Madame de Senonnes sits among yellow satin cushions in a red velvet dress and a lace ruff, with rings on both hands, gold chains and a cross. A dark mirror behind her shows the back of her head, and cards are tucked into its frame."
   },
   "wikidata-Q3292964": {
     "tags": [
@@ -13554,7 +13566,7 @@
     "year": 1851,
     "collection": "Scottish National Gallery",
     "collectionURL": "https://www.nationalgalleries.org/art-and-artists/159116/monarch-glen",
-    "caption": "A stag stands on a grassy Highland slope, its broad antlers outlined against a cloudy sky and its sharply modelled coat set against misty mountains."
+    "caption": "A red-brown stag with wide, twelve-pointed antlers stands on a grassy rise, its head raised and turned to the left. Behind it, blue-grey mist drifts across rocky peaks under a cloudy sky."
   },
   "wikidata-Q3333210": {
     "tags": [
@@ -13828,7 +13840,7 @@
     "year": 1805,
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010065727",
-    "caption": "Pius VII sits in a gilded chair against a plain dark background, wearing red robes and a gold-embroidered stole while holding a folded paper.",
+    "caption": "Pius VII sits in a carved, gold-coloured chair against a plain dark background. He wears a white cap, a red cape edged with white fur and a red stole embroidered in gold, and holds a paper with handwriting on it.",
     "movement": "Neoclassical painting"
   },
   "wikidata-Q3402890": {
@@ -13930,7 +13942,7 @@
     "year": 1819,
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010066293",
-    "caption": "Ruggiero leans from a winged hippogriff to drive his lance into a sea monster, while Angelica stands chained to a rock above the foaming water.",
+    "caption": "Ruggiero, in gold armour and a flying white cloak, leans from a winged hippogriff and drives a long lance into a sea monster's mouth. Angelica stands naked against a rock above the foam, her wrists chained and her head thrown back.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q3449722": {
@@ -14033,7 +14045,7 @@
     "year": 1868,
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/madame-manet-au-piano-245",
-    "caption": "Suzanne Manet sits in profile at the piano with both hands on the keys, her black dress and pale sleeves set against a panelled wall beneath a mantel clock and mirror."
+    "caption": "Suzanne Manet sits in profile, facing right, with both hands on the piano keys. She wears black, with sheer sleeves. White-covered chairs stand behind her against a panelled wall, and at the upper right a gilt-framed mirror shows a gilt clock on a mantelpiece."
   },
   "wikidata-Q3535914": {
     "tags": [
@@ -14594,8 +14606,8 @@
     "dateDisplay": "1888",
     "year": 1888,
     "artistDeathYear": 1890,
-    "collectionURL": "https://iiif.harvardartmuseums.org/manifests/object/299843",
-    "caption": "Van Gogh’s closely cropped head and rust-brown coat stand against a green ground, with a faint dedication to Gauguin above him."
+    "collectionURL": "https://harvardartmuseums.org/collections/object/299843",
+    "caption": "Van Gogh, with closely cropped hair and a short reddish beard, wears a brown coat edged in blue over a pale shirt fastened with a round stud. The background is plain green, with traces of dark red lettering along the top left."
   },
   "wikidata-Q3646498": {
     "tags": [
@@ -14859,8 +14871,8 @@
     ],
     "dateDisplay": "1631–1632",
     "year": 1631,
-    "collectionURL": "https://pinacotecabrera.org/en/collezione-online/opere/last-supper/",
-    "caption": "Christ looks upward while holding bread above a white-covered table, surrounded by apostles leaning closely toward him. Candles burn at the right, and a foreground diner turns toward the viewer beneath a sweep of golden drapery."
+    "collectionURL": "https://pinacotecabrera.org/en/collezioni/collezione-on-line/last-supper/",
+    "caption": "Christ looks upward and blesses a round loaf as apostles crowd around a white-covered table. In the foreground a bearded man in a golden-yellow cloak turns to look out, a hand at his mouth and a dog at his feet. An open book stands between two lit candles at the upper right."
   },
   "wikidata-Q3700536": {
     "tags": [
@@ -15521,11 +15533,12 @@
   },
   "wikidata-Q3821251": {
     "tags": [
+      "architecture",
       "cityscape"
     ],
     "dateDisplay": "c. 1889",
-    "collectionURL": "https://www.sfgov.org/sfc/sites/default/files/Appendix%20C%20LOAN%20REQUESTS%20April13%202021%201st%20draft.pdf",
-    "caption": "Small red, orange and blue strokes build the Eiffel Tower against a pale blue sky, its broad arch narrowing into a faint summit.",
+    "collectionURL": "https://artsandculture.google.com/asset/wd/bAEJaGhtM_lv0w",
+    "caption": "Small dabs of red, orange, pink and blue build up the Eiffel Tower, whose upper end fades into a pale blue sky. Rust and blue dabs cluster like leaves at left, pale buildings stand at right, and a painted border of coloured dots frames the scene.",
     "movement": "pointillism"
   },
   "wikidata-Q3821820": {
@@ -15582,7 +15595,7 @@
     "title": "Gauguin’s Chair",
     "dateDisplay": "November 1888",
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0048V1962?v=1",
-    "caption": "A burning candle and two pale books rest on a green armchair seat, surrounded by curved reddish wood, blue shadows and a patterned floor."
+    "caption": "A reddish-brown armchair with curved arms stands on a floor flecked with red and yellow. On its green seat are two books and a lit candle in a dark candlestick. A lamp glows on the green wall behind."
   },
   "wikidata-Q3824633": {
     "tags": [
