@@ -4046,9 +4046,23 @@
       "flowers",
       "religious"
     ],
-    "caption": "Mary joins her hands and looks upward, wearing a white robe and a billowing blue mantle. A crescent moon curves beside her feet, while angels among the clouds carry flowers and branches.",
+    "caption": "Mary stands among clouds against a golden sky, in a white robe and billowing blue mantle, her palms joined to one side and her eyes raised. A crescent moon curves up beside the robe. Child angels below carry lilies, roses, palm fronds and olive.",
     "dateDisplay": "c. 1665",
-    "year": 1665
+    "year": 1665,
+    "image": {
+      "format": "jpeg",
+      "sha256": "0885906f46e6a5264750b721be555baa33bafb76c8efc86b6724baef8775eaad",
+      "sourceMaxHeight": 2952,
+      "sourceMaxWidth": 2051,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Imaculada%20-%20Murillo.jpg?width=2051",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Imaculada%20-%20Murillo.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-100-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q11770877",
+      "status": "PD"
+    },
+    "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-immaculate-conception-of-el-escorial/10a7a263-cec9-4bbc-8385-6c8c1893b4dd"
   },
   "wikidata-Q11786749": {
     "tags": [
@@ -4413,10 +4427,11 @@
       "transport"
     ],
     "title": "The Argenteuil Bridge",
-    "caption": "Moored sailboats fill the foreground of a river view, their pale hulls and tall masts reflected in the water. Trees and houses line the opposite bank, while a bridge with dark arches extends into the scene from the right.",
+    "caption": "White sailboats lie moored at the left of a broad river, their orange-brown masts bare and one pale sail furled. Trees and a yellow-roofed house line the far bank. At right, a small pink tower stands at the end of a bridge with pale piers and dark arches.",
     "dateDisplay": "1874",
     "year": 1874,
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "collectionURL": "https://www.musee-orsay.fr/en/artworks/le-pont-dargenteuil-1297"
   },
   "wikidata-Q1212737": {
     "tags": [
@@ -4744,13 +4759,12 @@
     "tags": [
       "everyday-life",
       "group-portrait",
-      "narrative",
-      "night",
-      "seascape"
+      "night"
     ],
-    "caption": "Adults and children form a circle around a blazing bonfire on Skagen beach. Wind-blown flames light faces and clothing in orange and yellow against the dark blue sea and sky, with a pale moon at upper right.",
+    "caption": "A tall bonfire burns on a beach at night, its flames and smoke blowing to the left. Adults and children stand or sit around it in a wide ring, those on the left mostly in pale clothes lit by the fire. A man in a straw hat holds a pole to the blaze. Behind lie a dark blue sea and a sky with a small moon at upper right.",
     "dateDisplay": "1906",
-    "year": 1906
+    "year": 1906,
+    "collectionURL": "https://artsandculture.google.com/asset/midsummer-eve-bonfire-on-skagen-s-beach-p-s-kr%C3%B8yer/QAFU_k-cR6WP_Q?hl=en"
   },
   "wikidata-Q1235695": {
     "tags": [
@@ -4892,9 +4906,11 @@
     "tags": [
       "portrait"
     ],
-    "caption": "A young woman faces the viewer against a loosely brushed red background. Her pale green dress and white blouse are framed by a blue shawl densely patterned with pink, orange and white flowers, with her hands visible near its lower edges.",
+    "caption": "A young woman with dark curly hair faces the viewer against a loosely brushed red background. A blue shawl, bordered with pink, orange, white and green flowers, hangs open over her white blouse and long pale green dress. Both of her hands show against the flowers.",
     "dateDisplay": "1917",
-    "year": 1917
+    "year": 1917,
+    "collection": "Private collection",
+    "collectionURL": "https://imkinsky.com/en/newsfeed/the-portrait-of-fraulein-lieser-by-gustav-klimt"
   },
   "wikidata-Q1247110": {
     "tags": [
@@ -5020,9 +5036,9 @@
       "figure",
       "religious"
     ],
-    "caption": "The long-haired, bearded head of Christ turns slightly to the left, with his eyes lowered. Golden light picks out his forehead, nose and cheek, while his dark hair and reddish-brown robe merge into the muted background.",
+    "caption": "Christ is shown as a long-haired, bearded young man, turned to the left with his eyes lowered. Light falls on his forehead and nose. His dark hair and plain reddish-brown robe, with a narrow pale opening at the neck, stand against an olive-brown background.",
     "dateDisplay": "1645–1650",
-    "year": 1647,
+    "year": 1645,
     "collectionURL": "https://search.smb.museum/en/object/obj-870659",
     "movement": "Dutch Golden Age painting"
   },
@@ -8950,13 +8966,14 @@
   },
   "wikidata-Q21619968": {
     "tags": [
-      "figure"
+      "figure",
+      "satirical"
     ],
-    "caption": "Masked figures crowd around a pale face beneath a tall black top hat. Pink, yellow and white masks show narrow eyes, red lips and dark open mouths above green, ochre and red costumes. At the right, a red-cloaked figure carries a small doll, while a skull-like mask peers out beneath a straw hat.",
+    "caption": "Masked figures crowd together under a streaky grey and white sky. At the centre stands a pale mask in a dark blue top hat and an ochre coat, next to a figure in green with a flowered hat. At the right, a woman in a red cloak and white bonnet carries a doll on her shoulder, and behind her a skull-like face wears a straw hat.",
     "title": "The Intrigue",
     "dateDisplay": "1890",
     "year": 1890,
-    "collectionURL": "https://jamesensor.vlaamsekunstcollectie.be/en/collection/the-intrigue/"
+    "collectionURL": "https://kmska.be/en/masterpiece/the-intrigue"
   },
   "wikidata-Q2165279": {
     "tags": [
@@ -9105,10 +9122,10 @@
       "military",
       "religious"
     ],
-    "caption": "A pale, fair-haired woman faces right, holding a gray machine gun across her chest. Long ammunition belts hang over her dark red clothing. Helmeted soldiers crowd beneath her, their faces partly hidden in shadow, while red and orange strokes rise behind them against a nearly black background.",
+    "caption": "A pale, fair-haired woman in profile faces right, one hand resting on a large grey machine gun held across her chest. Cartridge belts hang down over her dark red and ochre clothing, one of them marked with a red patch. Dark helmeted heads crowd below her, and red and yellow fire flares at lower right against a nearly black background.",
     "dateDisplay": "1932",
     "year": 1932,
-    "collectionURL": "https://artsandculture.google.com/story/where-contrasts-collide-quot-madonna-with-the-machine-gun-quot-national-museum-latvia/wgUR-BQGTs1WQA?hl=en"
+    "collectionURL": "https://artsandculture.google.com/asset/madonna-with-a-machine-gun/PAEKqu3aOcEbLA?hl=en"
   },
   "wikidata-Q22056364": {
     "tags": [
@@ -9116,7 +9133,7 @@
       "figure",
       "historical"
     ],
-    "caption": "A tall man in a gray suit holds a pipe near his face above a seated nursing mother and an older woman in a headscarf. Angular faces and heavy clothing fill the narrow canvas beneath a gray sky, dark branches and bands of reddish foliage.",
+    "caption": "A tall bearded man in a grey suit and black cap holds a pipe, his hand raised to his face. Below him a woman in red nurses a baby, and an older woman in a pale headscarf sits with her hands crossed. Another face is cut off at the right edge. Dark branches and bands of dark red cloud cross a grey sky.",
     "dateDisplay": "1917",
     "year": 1917,
     "collectionURL": "https://artsandculture.google.com/asset/refugees-j%C4%93kabs-kazaks/uwFznWB3-8_pqw?hl=en"
@@ -10398,12 +10415,13 @@
   },
   "wikidata-Q2438357": {
     "tags": [
-      "allegorical"
+      "allegorical",
+      "self-portrait"
     ],
-    "caption": "Two figures embrace on a crumpled white sheet surrounded by an angular brown landscape. The man wears a dark robe and holds the red-haired woman’s head and shoulder; her patterned red dress and pale legs extend across the folds. His face has wide, open eyes, rather than the exposed skull suggested by the title.",
+    "caption": "A man in a dark brown robe and a red-haired woman in a patterned red dress cling together on a crumpled white cloth. One of his hands rests on her hair, and one of his eyes is wide open. Her bare lower legs stretch across the folds. Broken brown ground surrounds them.",
     "dateDisplay": "1915",
     "year": 1915,
-    "collectionURL": "https://www.belvedere.at/en/stories/who-was-egon-schiele",
+    "collectionURL": "https://sammlung.belvedere.at/objects/1968/tod-und-madchen",
     "movement": "Expressionism"
   },
   "wikidata-Q2448065": {
@@ -11177,7 +11195,7 @@
       "work"
     ],
     "collectionURL": "https://www.clevelandart.org/art/1947.209",
-    "caption": "Huge grey-blue plane-tree trunks fill a village street, with small figures, heaps of road material and green-shuttered houses visible between them."
+    "caption": "Huge grey-blue tree trunks fill a village street beneath yellow and orange leaves. Small figures, heaps of sand and stone, cut blocks and houses with green shutters appear around and between them."
   },
   "wikidata-Q2622172": {
     "tags": [
