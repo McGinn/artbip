@@ -4118,13 +4118,14 @@
   "wikidata-Q11790258": {
     "tags": [
       "allegorical",
+      "dance",
       "flowers",
       "landscape",
       "nude",
       "religious"
     ],
-    "caption": "Two women sit beside water: one rests her cheek on a hand beneath a pink halo, while the other holds a red fruit. A large pale flower rises at right, with more figures, rocks and trees behind them.",
-    "collectionURL": "https://hermitagemuseum.org/uploads/files/publications/d41d8cd98f00b204e9800998ecf8427e1731921599.pdf"
+    "caption": "Two women in pale tops and red patterned skirts sit on dark ground beside a pool. One rests her cheek on her hand under a pink halo; the other holds up a red and green fruit. A white lily rises at right. Across the water are a nude bather and a standing woman, with small dancers and a dark idol beyond.",
+    "collectionURL": "https://www.hermitagemuseum.org/digital-collection/28178?lng=en"
   },
   "wikidata-Q11791202": {
     "tags": [
@@ -4617,9 +4618,10 @@
       "transport",
       "work"
     ],
-    "caption": "A fisherman grips his oars in a small wooden dory, turning toward a distant sailing vessel. Two large halibut lie aboard as choppy waves lift the boat beneath a grey bank of approaching fog.",
+    "caption": "A bearded fisherman in a dark sou'wester grips the oars of a wooden dory and turns his head towards a distant sailing ship. Two large halibut and a dark barrel lie in the boat. Choppy waves lift its bow, and a grey bank of fog spreads along the horizon.",
     "dateDisplay": "1885",
-    "year": 1885
+    "year": 1885,
+    "collectionURL": "https://collections.mfa.org/objects/31042"
   },
   "wikidata-Q1216387": {
     "tags": [
@@ -5013,7 +5015,7 @@
       "interior",
       "portrait"
     ],
-    "caption": "Mrs. Hammersley sits on a tan sofa in a vivid rose-coloured gown, one arm extended along its back and the other hand resting beside her. Pale strokes trace the dress’s folds and glittering trim against broadly brushed brown drapery.",
+    "caption": "Mrs. Hammersley sits at the front of a tan sofa in a rose-red velvet gown with glittering trim. One arm stretches along the sofa back and the other hand rests on the seat. Two pale pointed shoes show below the hem, above a flowered carpet.",
     "dateDisplay": "1892",
     "year": 1892,
     "collectionURL": "https://www.metmuseum.org/art/collection/search/16255"
@@ -7082,7 +7084,7 @@
     "tags": [
       "landscape"
     ],
-    "caption": "White water plunges beside a rocky cliff at the left, while further falls curve across the distance. Spray veils the river below; a faint rainbow crosses the sunlit rocks in the lower right.",
+    "caption": "A huge waterfall plunges past a dark cliff at the left, where a wooden platform holds two tiny figures. More falls curve across the distance beyond a wooded island. Spray fills the gorge, and a faint rainbow crosses the green rocks at the lower right.",
     "dateDisplay": "1867",
     "year": 1867,
     "collectionURL": "https://www.nationalgalleries.org/art-and-artists/4758",
@@ -10633,7 +10635,7 @@
       "interior",
       "religious"
     ],
-    "caption": "Solomon sits on an elevated throne between dark columns, extending both hands toward the disputants below. At left, a soldier holds a living infant upside down beside a drawn sword. One woman kneels with her arms outstretched; another points toward her while supporting a dead child.",
+    "caption": "Solomon, in a red cloak, sits on a high throne between two blue-grey columns, a finger of each hand extended. At left a bare-chested soldier holds a living baby upside down by one foot, sword in hand, while a kneeling woman throws out her arms. At right another woman points, a limp child hanging from her arm.",
     "dateDisplay": "1649",
     "year": 1649,
     "collectionURL": "https://collections.louvre.fr/ark:/53355/cl010062441",
@@ -10700,7 +10702,7 @@
     "caption": "Snow covers a low, dilapidated shelter beneath the twisted trunks and bare shoots of pollarded willows. A dark wooden door leans across the open entrance. Dead grass and fallen branches break through the snow in the foreground, and no people or animals appear.",
     "dateDisplay": "1827",
     "year": 1827,
-    "collectionURL": "https://cdfriedrich.de/chronik/verschneite-huette/"
+    "collectionURL": "https://recherche.smb.museum/detail/967264"
   },
   "wikidata-Q2520343": {
     "tags": [
@@ -12089,7 +12091,7 @@
     ],
     "collection": "Hammer Museum, Los Angeles",
     "collectionURL": "https://hammer.ucla.edu/collections/armand-hammer-collection",
-    "caption": "Dr. Pozzi stands in a scarlet dressing gown against red curtains, one hand at his collar and the other holding the waist cord, with white ruffles framing his face and hands."
+    "caption": "Dr. Pozzi stands full-length in a long red dressing gown against dark red curtains. One hand is spread on his chest and the other catches the cord at his waist. White ruffles show at his neck and wrists, and one patterned slipper shows below the hem."
   },
   "wikidata-Q28796116": {
     "tags": [
@@ -12145,7 +12147,7 @@
     "year": 1635,
     "collection": "Museo del Prado, Madrid",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/queen-elisabeth-of-france-on-horseback/81b760eb-f45d-4f9a-a6b7-cd7a8bf10df8",
-    "caption": "Elisabeth of Bourbon sits on a pale horse with a raised foreleg, her dark gold-patterned gown spreading over an ornate saddlecloth beneath a broad gray sky."
+    "caption": "Elisabeth of France looks out at us from a white horse walking to the left, one foreleg raised. She wears a pale ruff, a white feather in her dark hair and a dark brown dress patterned in gold. Its skirt spreads over the horse's back and a fringed, patterned cloth. Trees and low hills lie under a grey, cloudy sky."
   },
   "wikidata-Q28839414": {
     "tags": [
@@ -12484,13 +12486,12 @@
   "wikidata-Q3006832": {
     "tags": [
       "animals",
-      "historical",
-      "military",
-      "portrait"
+      "figure",
+      "military"
     ],
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010059200",
-    "caption": "A dismounted cuirassier turns to look back as he leads his horse down sloping ground. Light catches his helmet and breastplate against the dark sky; the horse lifts a foreleg beside his outstretched arm."
+    "caption": "A cuirassier in a crested helmet and steel breastplate leads his horse on foot down a dark slope. One hand grips the reins and the other leans on a sheathed sword. He turns his head to look up behind him, while the horse lifts a foreleg."
   },
   "wikidata-Q3012259": {
     "tags": [
@@ -12593,7 +12594,7 @@
     "dateDisplay": "c. 1635",
     "year": 1635,
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/philipp-iv-on-horseback/6fc1d82d-d984-41b3-b227-af833cfd1240",
-    "caption": "Philip IV sits upright in armor and a pink sash on a rearing chestnut horse, both facing right. The horse lifts both white-marked forelegs above the sloping ground, while a tree frames the broad blue-gray landscape and sky."
+    "caption": "Philip IV sits upright on a rearing brown horse, both in profile and facing right. He wears a black plumed hat, dark armour with gold trim and a sash that flies out behind him, and holds a baton. A tree rises at the left, with a blank sheet of paper on the stones below it. Hills stretch away under a cloudy sky."
   },
   "wikidata-Q3076965": {
     "tags": [
@@ -12815,8 +12816,8 @@
     "year": 1654,
     "collection": "Kunsthistorisches Museum, Vienna",
     "title": "Infanta Margarita Teresa in a Pink Gown",
-    "collectionURL": "https://www.khm.at/objektdb/detail/2025/?lv=list&offset=10",
-    "caption": "The young Infanta rests one hand on a blue-covered table beside a vase of flowers; pale highlights and pink patterns pick out her wide gown against the dark curtain."
+    "collectionURL": "https://www.khm.at/en/artworks/infanta-margarita-1651-1673-in-a-pink-gown-2025",
+    "caption": "A small fair-haired girl in a silver and pink dress with black lace stands on a red and black carpet. She rests one hand on a blue-covered table, beside a glass vase of flowers, and holds a closed fan in the other. A dark green curtain hangs behind her."
   },
   "wikidata-Q3205872": {
     "tags": [
@@ -13023,7 +13024,7 @@
     "title": "The Rue Montorgueil in Paris, Celebration of 30 June 1878",
     "collection": "Musée d’Orsay, Paris",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-rue-montorgueil-paris-fete-du-30-juin-1878-10896",
-    "caption": "Red, white and blue flags project from both sides of a Paris street; viewed from above, the crowd forms a dense trail of small coloured strokes between the buildings.",
+    "caption": "Blue, white and red flags hang thickly from the buildings on both sides of a street seen from above. A dense crowd of small dark and pale strokes fills the roadway below. One tricolour flies alone against a blue sky with light clouds.",
     "movement": "Impressionism"
   },
   "wikidata-Q3212684": {
@@ -13080,6 +13081,7 @@
   "wikidata-Q3220733": {
     "tags": [
       "everyday-life",
+      "music",
       "night",
       "theatre"
     ],
@@ -13088,7 +13090,7 @@
     "year": 1876,
     "collection": "Musée des Beaux-Arts, Lyon",
     "collectionURL": "https://www.mba-lyon.fr/en/fiche-oeuvre/cafe-concert-les-ambassadeurs",
-    "caption": "A singer in red extends her arm above a foreground crowded with hats, heads and an instrument neck; bright columns and round lights separate the stage from dark foliage."
+    "caption": "A singer in a red dress stands on a stage, one hand on her hip and the other arm stretched out. Women with fans sit behind her at the left. Below them, hats, heads and the scroll of a double bass crowd the dark foreground. Leaves hang from above, and round lamps glow behind."
   },
   "wikidata-Q3220982": {
     "tags": [
@@ -13346,7 +13348,6 @@
   },
   "wikidata-Q3246755": {
     "tags": [
-      "allegorical",
       "animals",
       "everyday-life",
       "landscape"
@@ -13359,7 +13360,7 @@
     "artistDeathYear": 1828,
     "collection": "Museo del Prado",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/wd/4792e788-9131-4c68-a5a9-b0ed05063ad8",
-    "caption": "Cloaked travellers huddle through falling snow beside a pack animal laden with a slaughtered pig; a black-and-white dog stands below them and a bare tree bends across the grey sky.",
+    "caption": "Three men wrapped in pale blankets huddle together in the snow, with a black-and-white dog beside them. A hooded man at the left holds a gun, and a man in a dark hat and brown cloak walks behind the three. At the right a mule carries a slaughtered pig. A bare tree bends under a grey sky.",
     "movement": "Rococo"
   },
   "wikidata-Q32496": {
@@ -13667,14 +13668,15 @@
       "animals",
       "landscape",
       "music",
-      "mythological"
+      "mythological",
+      "nsfw"
     ],
     "title": "Orpheus (Orphée)",
     "dateDisplay": "1865",
     "year": 1865,
     "collection": "Musée d’Orsay",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/orphee-1091",
-    "caption": "A young woman looks down at Orpheus’s head resting on his lyre, her richly patterned clothing set against dark rocks and a pale, distant landscape."
+    "caption": "A barefoot young woman in richly patterned clothes looks down at the severed head of Orpheus, which lies on the lyre in her hands. Dark rocks rise behind her under a yellowish sky, with three small figures at upper left and two tortoises at lower right."
   },
   "wikidata-Q3380051": {
     "tags": [
@@ -13714,7 +13716,7 @@
     "year": 1888,
     "collection": "Musée d’Orsay",
     "collectionURL": "https://www.musee-orsay.fr/fr/oeuvres/eugene-boch-744",
-    "caption": "Eugène Boch’s narrow face and yellow jacket stand out against a deep blue ground dotted with stars, the contours and brushstrokes keeping his head sharply defined."
+    "caption": "A lean man with cropped dark hair, a moustache and a short beard is shown from the chest up, turned slightly to the left. He wears a yellow jacket, a pale collar and a tie with orange-red and blue-green stripes. Behind him is a deep blue sky scattered with stars, the largest at the upper left."
   },
   "wikidata-Q3399411": {
     "tags": [
@@ -13824,7 +13826,7 @@
     "year": 1798,
     "collection": "Musée du Louvre, Paris",
     "collectionURL": "https://collections.louvre.fr/en/ark:/53355/cl010064311",
-    "caption": "Henriette de Verninac sits sideways on a decorated wooden chair, turning her face towards the viewer above a white dress and a gold-coloured shawl.",
+    "caption": "A young woman with dark curls sits sideways on a red-brown chair with gilded ornament, one bent arm over its back, and looks straight out. She wears a sleeveless white dress and a gold-yellow shawl with a dark border and fringe. The wall behind her is bare.",
     "movement": "Neoclassicism"
   },
   "wikidata-Q3399492": {
@@ -13882,8 +13884,8 @@
     "dateDisplay": "1796",
     "year": 1796,
     "collection": "Tate, London",
-    "collectionURL": "https://shop.tate.org.uk/jmw-turner-fishermen-at-sea/turner042.html",
-    "caption": "Moonlight breaks through clouds above two small fishing boats, illuminating rough waves while a lantern glows warmly in the nearer boat."
+    "collectionURL": "https://www.tate.org.uk/art/artworks/turner-fishermen-at-sea-t01585",
+    "caption": "A full moon breaks through dark cloud above a rough sea at night. Two fishing boats ride the swell, and a lantern glows among the crew of the nearer one. Dark rocks stand on the horizon at the left, and white birds fly low over the water at the right."
   },
   "wikidata-Q34191856": {
     "tags": [
@@ -14045,13 +14047,14 @@
     "tags": [
       "cityscape",
       "everyday-life",
-      "figure"
+      "figure",
+      "transport"
     ],
     "dateDisplay": "1913–1914",
     "year": 1913,
     "collection": "Neue Galerie New York and Private Collection",
     "collectionURL": "https://www.neuegalerie.org/exhibitions/kirchner-berlin-street-scene",
-    "caption": "Two women in red and blue gowns and tall feathered hats stand amid blue-coated men, their pointed outlines set against a tilted pink street and vivid green buildings."
+    "caption": "Two women in tall feathered hats, one dressed in red and one in blue, stand in a crowd of men in dark hats and coats. At the right a man turns his face away, a yellow cigarette in his red lips. Behind them are a green tram with a white sign and two brown horses, on a pinkish-orange street."
   },
   "wikidata-Q3505997": {
     "tags": [
@@ -14122,7 +14125,6 @@
   },
   "wikidata-Q3549784": {
     "tags": [
-      "everyday-life",
       "figure",
       "landscape",
       "night"
@@ -14131,7 +14133,7 @@
     "year": 1886,
     "collection": "Philadelphia Museum of Art",
     "collectionURL": "https://www.philamuseum.org/objects/59593",
-    "caption": "Two figures in pale carnival costumes stand beneath a full moon among bare trees, beside a dark hut with a small face at its edge and a lamp rising behind its roof.",
+    "caption": "A man in a loose white costume with a pointed hat and a woman in a pale skirt and pink-trimmed hat stand arm in arm before a wood of bare trees. A full moon shines in a dark blue-green sky. At left is a dark hut with a small face on its wall and a lamp behind its roof.",
     "movement": "naïve art"
   },
   "wikidata-Q3553389": {
@@ -14411,7 +14413,7 @@
     "year": 1919,
     "collection": "Museu de Arte Contemporânea da Universidade de São Paulo",
     "collectionURL": "https://acervo.mac.usp.br/acervo/index.php/Detail/objects/16761",
-    "caption": "Modigliani sits with a palette and brushes, his elongated face tilted above a blue-grey scarf and rust-red jacket against loosely painted rectangular surfaces."
+    "caption": "Modigliani sits sideways on a wooden chair, his head tilted and his eyes narrowed to dark slits. He wears a thick scarf and a long jacket, and holds a palette and a bundle of brushes."
   },
   "wikidata-Q3630731": {
     "tags": [
@@ -14489,7 +14491,7 @@
       "portrait",
       "self-portrait"
     ],
-    "caption": "Endymion Porter, dressed in white, and Van Dyck, in black, each rest a hand on the same rock. Their hands remain separate, but the shared support connects the two figures as firmly as the strong contrast between their clothes distinguishes them.",
+    "caption": "Two men with long, wavy hair look out from an oval canvas, each with a hand on the same rock. The larger one, on the left, wears pale satin and white lace before a cloudy sky. The other, in black, turns sideways in front of a dark curtain.",
     "dateDisplay": "c. 1633; alternatively c. 1635",
     "year": 1633,
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/endymion-porter-and-anthony-van-dyck/4f405157-fc39-45bd-a82f-6e70e978968b",
@@ -15114,7 +15116,7 @@
     "year": 1887,
     "artistDeathYear": 1890,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/fritillaires-couronne-imperiale-dans-un-vase-de-cuivre-741",
-    "caption": "Orange-yellow, bell-shaped flowers hang beneath crowns of narrow green leaves. Their copper vase stands on a streaked tabletop against a blue background covered with small, pale dabs of paint."
+    "caption": "Orange-yellow, bell-shaped flowers hang beneath tufts of narrow green leaves in a round copper vase. Some stems bend far out to the sides. The vase stands on a tabletop painted in slanting strokes, against a blue background covered with small pale dabs."
   },
   "wikidata-Q3766161": {
     "tags": [
@@ -15221,13 +15223,15 @@
   "wikidata-Q3778533": {
     "tags": [
       "allegorical",
+      "animals",
+      "nsfw",
       "nude"
     ],
     "dateDisplay": "c. 1894",
     "year": 1894,
     "artistDeathYear": 1910,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/la-guerre-8002",
-    "caption": "A white-clad figure carries a sword and smoking torch above a black horse with outstretched legs. Bodies and black birds fill the ground beneath, framed by broken trees and red-pink clouds.",
+    "caption": "A woman with wild dark hair and a ragged white dress rides a black horse, its legs stretched wide above the ground. She raises a sword and a smoking torch. Below lie pale, mostly naked bodies, some bloodied, with black crows among them. A black tree and a grey one frame the scene under red-pink clouds.",
     "movement": "naïve art"
   },
   "wikidata-Q3784247": {
@@ -15254,6 +15258,7 @@
   },
   "wikidata-Q3788057": {
     "tags": [
+      "cityscape",
       "everyday-life",
       "landscape"
     ],
@@ -15262,7 +15267,7 @@
     "year": 1788,
     "artistDeathYear": 1828,
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/the-san-isidro-meadow/290d61bb-59ac-49e5-a63f-390eb5bdde46",
-    "caption": "Festival crowds and carriages fill the meadow beside the Manzanares, while Madrid’s palace and domes rise across the river."
+    "caption": "A huge crowd fills a green meadow beside a wide river, with carriages, horses and tents among the people. In front, men and women sit and lie on a sandy slope, some under pale parasols. Across the water a city stretches along the skyline, with a large palace and a great dome."
   },
   "wikidata-Q3788158": {
     "tags": [
@@ -15305,8 +15310,8 @@
     "dateDisplay": "1890",
     "year": 1890,
     "artistDeathYear": 1891,
-    "collectionURL": "https://artsandculture.google.com/asset/the-channel-of-gravelines-petit-fort-philippe/HQHb5_YVlXnXcA?hl=en",
-    "caption": "Boats and slender masts line the pale channel, while a curving quay and receding mooring posts lead towards the distant waterfront."
+    "collectionURL": "https://collections.discovernewfields.org/art/artwork/54888",
+    "caption": "A pale quay wall curves away from the lower left beside an empty pinkish-orange walkway, with a blue-grey mooring post in the foreground. Several boats, one of them white, lie on the blue-green water. A tall white lighthouse stands above low houses on the far bank."
   },
   "wikidata-Q3793239": {
     "tags": [
@@ -15340,8 +15345,8 @@
     "year": 1914,
     "artistDeathYear": 1916,
     "movement": "Symbolism",
-    "collectionURL": "https://artsandculture.google.com/asset/the-cyclops-odilon-redon-1840-1916/mAFMK3NTXaN_RQ?hl=en",
-    "caption": "Polyphemus’s single large eye appears above a purple ridge, while Galatea lies asleep amid the richly coloured slope below."
+    "collectionURL": "https://www.krollermuller.nl/en/collection/odilon-redon-the-cyclops-km-103-098",
+    "caption": "A giant with a single large eye rises behind a purple ridge, his head and bare shoulder against a cloudy sky. Below him, at lower right, a small naked woman lies on a slope of many-coloured flowers, one arm bent around her head."
   },
   "wikidata-Q3793584": {
     "tags": [
@@ -15350,8 +15355,8 @@
     "collection": "Tate",
     "dateDisplay": "c. 1918",
     "year": 1918,
-    "collectionURL": "https://shop.tate.org.uk/modigliani-the-little-peasant-exhibition-print/20968.html",
-    "caption": "A youth in a broad brown hat sits on a red chair, his warm-toned face and resting hands contrasting with blue-grey clothes and a blue wall."
+    "collectionURL": "https://www.tate.org.uk/art/artworks/modigliani-the-little-peasant-n05269",
+    "caption": "A boy in a wide-brimmed brown hat sits facing us on a red chair, his large hands resting in his lap. He has flushed cheeks, narrow pale eyes without pupils and a wisp of red hair. He wears a jacket and buttoned waistcoat over a white shirt, and brownish trousers with grey patches. Behind him are a pale panelled door and a plain wall."
   },
   "wikidata-Q3794019": {
     "tags": [
@@ -15373,7 +15378,7 @@
     "year": 1889,
     "artistDeathYear": 1890,
     "collectionURL": "https://gnamc.cultura.gov.it/opera/il-giardiniere/",
-    "caption": "A bearded man in a broad green hat faces the viewer, his striped clothing set against dense strokes of grass and foliage."
+    "caption": "A young man with a short dark beard looks out from beneath a broad green hat. His open striped shirt shows a banded undershirt, and grass and trees fill the space behind him."
   },
   "wikidata-Q3794660": {
     "tags": [
@@ -15541,13 +15546,16 @@
   },
   "wikidata-Q3819661": {
     "tags": [
-      "everyday-life",
+      "dance",
+      "group-portrait",
       "interior",
-      "portrait"
+      "music",
+      "portrait",
+      "theatre"
     ],
     "dateDisplay": "c. 1870",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/lorchestre-de-lopera-10001",
-    "caption": "Musicians crowd the orchestra pit beneath a bright strip of dancers, whose heads are cut off by the upper edge; a bassoon stretches diagonally across the foreground."
+    "caption": "Musicians in black coats and white shirts crowd an orchestra pit. In front, a man plays a bassoon that slants across his body; at the right a double-bass player sits with his back to us. Above them, on a bright stage, dancers in pink and blue skirts are cut off at about shoulder height by the top edge."
   },
   "wikidata-Q3821251": {
     "tags": [
