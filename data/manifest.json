@@ -39197,6 +39197,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q21041551",
         "status" : "PD"
       },
+      "movement" : "Realism",
       "significance" : {
         "canonLists" : [
 
@@ -46015,7 +46016,7 @@
       "tags" : [
         "landscape"
       ],
-      "title" : "Snowy cottage",
+      "title" : "Cabin in the Snow",
       "wikidata" : "Q2517970",
       "year" : 1827
     },
@@ -47497,14 +47498,14 @@
       "id" : "wikidata-Q26221143",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "636c5f583eaa039a3f069164737e915da8a624a20cac3a42831743ecb5578e40",
-        "sourceMaxHeight" : 2028,
-        "sourceMaxWidth" : 2514,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Bl%C3%BChender%20Obstgarten%20mit%20Pfirsichb%C3%A4umen.jpeg?width=2514",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Bl%C3%BChender%20Obstgarten%20mit%20Pfirsichb%C3%A4umen.jpeg?width={w}"
+        "sha256" : "3fdcac45fd6c3c9af2871329ed65673da2b384c9c7e111c57ac592e4e65a305d",
+        "sourceMaxHeight" : 2569,
+        "sourceMaxWidth" : 3200,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20gogh%20verger%20avec%20cypr232s095958%29.jpg?width=3200",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20gogh%20verger%20avec%20cypr232s095958%29.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-old-100",
+        "evidence" : "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q26221143",
         "status" : "PD"
       },
@@ -47653,11 +47654,11 @@
       "id" : "wikidata-Q262360",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "26a9c5201311bbfe29e1dc8a5c9e5bd4dfb8a3be1662a2134ec338f6096eba6d",
-        "sourceMaxHeight" : 2064,
-        "sourceMaxWidth" : 2526,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Getreidefeld%20mit%20Mohnblumen%20und%20Lerche.jpeg?width=2526",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Getreidefeld%20mit%20Mohnblumen%20und%20Lerche.jpeg?width={w}"
+        "sha256" : "620b20ba4098a41d44e07243236f9118465e3c2c78c16037026c42a671bc01f2",
+        "sourceMaxHeight" : 5691,
+        "sourceMaxWidth" : 6906,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Korenveld%20met%20patrijs%20-%20s0197V1962%20-%20Van%20Gogh%20Museum.jpg?width=3840",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Korenveld%20met%20patrijs%20-%20s0197V1962%20-%20Van%20Gogh%20Museum.jpg?width={w}"
       },
       "license" : {
         "evidence" : "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
@@ -53572,6 +53573,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3211900",
         "status" : "PD"
       },
+      "movement" : "Impressionism",
       "significance" : {
         "canonLists" : [
 
@@ -54782,7 +54784,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3246755",
         "status" : "PD"
       },
-      "movement" : "Rococo",
+      "movement" : null,
       "significance" : {
         "canonLists" : [
 
@@ -55246,14 +55248,14 @@
       "id" : "wikidata-Q3292681",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "9746ba4a674187ba8374676fa864c3d719e3ac27392bb9cbaa6855b8ad932456",
-        "sourceMaxHeight" : 2810,
-        "sourceMaxWidth" : 2219,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Madame%20de%20Senonnes.jpg?width=2219",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Madame%20de%20Senonnes.jpg?width={w}"
+        "sha256" : "7e29ed8ff9348dd77773456ec7e64e2aa603609e83af4dad6aeba434b73ebe35",
+        "sourceMaxHeight" : 9682,
+        "sourceMaxWidth" : 7420,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/%28Nantes%29%20Portrait%20de%20Madame%20de%20Senonnes%20par%20Ingres%20-%20Mus%C3%A9e%20d%27Arts%20de%20Nantes.jpg?width=3840",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/%28Nantes%29%20Portrait%20de%20Madame%20de%20Senonnes%20par%20Ingres%20-%20Mus%C3%A9e%20d%27Arts%20de%20Nantes.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-old-100",
+        "evidence" : "commons:Cc-by-sa-4.0+Cc-by-sa-layout+PD-old-100",
         "sourceURL" : "https://www.wikidata.org/wiki/Q3292681",
         "status" : "PD"
       },
@@ -55721,6 +55723,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3356655",
         "status" : "PD"
       },
+      "movement" : "Symbolism",
       "significance" : {
         "canonLists" : [
 
@@ -57007,6 +57010,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3476580",
         "status" : "PD"
       },
+      "movement" : "Expressionism",
       "significance" : {
         "canonLists" : [
 
@@ -59590,6 +59594,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3699475",
         "status" : "PD"
       },
+      "movement" : "Baroque",
       "significance" : {
         "canonLists" : [
 
@@ -60905,6 +60910,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q3793238",
         "status" : "PD"
       },
+      "movement" : "Neo-Impressionism",
       "significance" : {
         "canonLists" : [
 

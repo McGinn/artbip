@@ -8733,7 +8733,8 @@
     "caption": "Peter sits in a red upholstered chair, looking up at Alexei, who stands beside a table with his head lowered. Papers, an inkwell and a quill lie on the patterned table covering; another sheet has fallen onto the black-and-white tiled floor. Framed paintings and empty wooden chairs line the dim room.",
     "dateDisplay": "1871",
     "year": 1871,
-    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8455/"
+    "collectionURL": "https://my.tretyakov.ru/app/masterpiece/8455/",
+    "movement": "Realism"
   },
   "wikidata-Q2105277": {
     "tags": [
@@ -10702,7 +10703,8 @@
     "caption": "Snow covers a low, dilapidated shelter beneath the twisted trunks and bare shoots of pollarded willows. A dark wooden door leans across the open entrance. Dead grass and fallen branches break through the snow in the foreground, and no people or animals appear.",
     "dateDisplay": "1827",
     "year": 1827,
-    "collectionURL": "https://recherche.smb.museum/detail/967264"
+    "collectionURL": "https://recherche.smb.museum/detail/967264",
+    "title": "Cabin in the Snow"
   },
   "wikidata-Q2520343": {
     "tags": [
@@ -11178,7 +11180,20 @@
     "year": 1888,
     "collection": "Private collection",
     "collectionURL": "https://www.metmuseum.org/art/collection/search/828610",
-    "caption": "Two peach trees in blossom spread their branches left of centre in an orchard, with smaller trees nearby. A tall reed fence runs behind them, and pointed cypresses rise beyond it at the right. A narrow water channel cuts down the right edge. Short, separate strokes cover the ground and the sky."
+    "caption": "Two peach trees in blossom spread their branches left of centre in an orchard, with smaller trees nearby. A tall reed fence runs behind them, and pointed cypresses rise beyond it at the right. A narrow water channel cuts down the right edge. Short, separate strokes cover the ground and the sky.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "3fdcac45fd6c3c9af2871329ed65673da2b384c9c7e111c57ac592e4e65a305d",
+      "sourceMaxHeight": 2569,
+      "sourceMaxWidth": 3200,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20gogh%20verger%20avec%20cypr232s095958%29.jpg?width=3200",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20gogh%20verger%20avec%20cypr232s095958%29.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q26221143",
+      "status": "PD"
+    }
   },
   "wikidata-Q26221175": {
     "tags": [
@@ -11221,7 +11236,20 @@
     "dateDisplay": "June–July 1887",
     "collection": "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0197V1962",
-    "caption": "A partridge flies just above a band of tall wheat that bends in the wind, with red poppies among the stalks. Cut stubble fills the foreground, and a broad, lightly clouded sky opens above."
+    "caption": "A partridge flies just above a band of tall wheat that bends in the wind, with red poppies among the stalks. Cut stubble fills the foreground, and a broad, lightly clouded sky opens above.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "620b20ba4098a41d44e07243236f9118465e3c2c78c16037026c42a671bc01f2",
+      "sourceMaxHeight": 5691,
+      "sourceMaxWidth": 6906,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korenveld%20met%20patrijs%20-%20s0197V1962%20-%20Van%20Gogh%20Museum.jpg?width=3840",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Korenveld%20met%20patrijs%20-%20s0197V1962%20-%20Van%20Gogh%20Museum.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q262360",
+      "status": "PD"
+    }
   },
   "wikidata-Q2624258": {
     "tags": [
@@ -12970,7 +12998,8 @@
     "dateDisplay": "1876–77",
     "collection": "National Gallery, London",
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/pierre-auguste-renoir-at-the-theatre-la-premiere-sortie",
-    "caption": "A young woman in a blue bonnet and dark dress sits in profile in a theatre box, holding a small bouquet. Her companion's face is partly hidden behind the bonnet, and tiers of loosely painted spectators fill the left background."
+    "caption": "A young woman in a blue bonnet and dark dress sits in profile in a theatre box, holding a small bouquet. Her companion's face is partly hidden behind the bonnet, and tiers of loosely painted spectators fill the left background.",
+    "movement": "Impressionism"
   },
   "wikidata-Q3212142": {
     "tags": [
@@ -13361,7 +13390,7 @@
     "collection": "Museo del Prado",
     "collectionURL": "https://www.museodelprado.es/en/the-collection/art-work/wd/4792e788-9131-4c68-a5a9-b0ed05063ad8",
     "caption": "Three men wrapped in pale blankets huddle together in the snow, with a black-and-white dog beside them. A hooded man at the left holds a gun, and a man in a dark hat and brown cloak walks behind the three. At the right a mule carries a slaughtered pig. A bare tree bends under a grey sky.",
-    "movement": "Rococo"
+    "movement": null
   },
   "wikidata-Q32496": {
     "tags": [
@@ -13521,7 +13550,20 @@
     "dateDisplay": "1814",
     "year": 1814,
     "collectionURL": "https://museedartsdenantes.nantesmetropole.fr/wp-content/uploads/2024/09/09/dossier-enseignants-le-portrait-cycles-23-4-oeuvres-web.pdf",
-    "caption": "Madame de Senonnes sits among yellow satin cushions in a red velvet dress and a lace ruff, with rings on both hands, gold chains and a cross. A dark mirror behind her shows the back of her head, and cards are tucked into its frame."
+    "caption": "Madame de Senonnes sits among yellow satin cushions in a red velvet dress and a lace ruff, with rings on both hands, gold chains and a cross. A dark mirror behind her shows the back of her head, and cards are tucked into its frame.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "7e29ed8ff9348dd77773456ec7e64e2aa603609e83af4dad6aeba434b73ebe35",
+      "sourceMaxHeight": 9682,
+      "sourceMaxWidth": 7420,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Nantes%29%20Portrait%20de%20Madame%20de%20Senonnes%20par%20Ingres%20-%20Mus%C3%A9e%20d%27Arts%20de%20Nantes.jpg?width=3840",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Nantes%29%20Portrait%20de%20Madame%20de%20Senonnes%20par%20Ingres%20-%20Mus%C3%A9e%20d%27Arts%20de%20Nantes.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:Cc-by-sa-4.0+Cc-by-sa-layout+PD-old-100",
+      "sourceURL": "https://www.wikidata.org/wiki/Q3292681",
+      "status": "PD"
+    }
   },
   "wikidata-Q3292964": {
     "tags": [
@@ -13676,7 +13718,8 @@
     "year": 1865,
     "collection": "Musée d’Orsay",
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/orphee-1091",
-    "caption": "A barefoot young woman in richly patterned clothes looks down at the severed head of Orpheus, which lies on the lyre in her hands. Dark rocks rise behind her under a yellowish sky, with three small figures at upper left and two tortoises at lower right."
+    "caption": "A barefoot young woman in richly patterned clothes looks down at the severed head of Orpheus, which lies on the lyre in her hands. Dark rocks rise behind her under a yellowish sky, with three small figures at upper left and two tortoises at lower right.",
+    "movement": "Symbolism"
   },
   "wikidata-Q3380051": {
     "tags": [
@@ -14054,7 +14097,8 @@
     "year": 1913,
     "collection": "Neue Galerie New York and Private Collection",
     "collectionURL": "https://www.neuegalerie.org/exhibitions/kirchner-berlin-street-scene",
-    "caption": "Two women in tall feathered hats, one dressed in red and one in blue, stand in a crowd of men in dark hats and coats. At the right a man turns his face away, a yellow cigarette in his red lips. Behind them are a green tram with a white sign and two brown horses, on a pinkish-orange street."
+    "caption": "Two women in tall feathered hats, one dressed in red and one in blue, stand in a crowd of men in dark hats and coats. At the right a man turns his face away, a yellow cigarette in his red lips. Behind them are a green tram with a white sign and two brown horses, on a pinkish-orange street.",
+    "movement": "Expressionism"
   },
   "wikidata-Q3505997": {
     "tags": [
@@ -14892,7 +14936,8 @@
     "dateDisplay": "1631–1632",
     "year": 1631,
     "collectionURL": "https://pinacotecabrera.org/en/collezioni/collezione-on-line/last-supper/",
-    "caption": "Christ looks upward and blesses a round loaf as apostles crowd around a white-covered table. In the foreground a bearded man in a golden-yellow cloak turns to look out, a hand at his mouth and a dog at his feet. An open book stands between two lit candles at the upper right."
+    "caption": "Christ looks upward and blesses a round loaf as apostles crowd around a white-covered table. In the foreground a bearded man in a golden-yellow cloak turns to look out, a hand at his mouth and a dog at his feet. An open book stands between two lit candles at the upper right.",
+    "movement": "Baroque"
   },
   "wikidata-Q3700536": {
     "tags": [
@@ -15311,7 +15356,8 @@
     "year": 1890,
     "artistDeathYear": 1891,
     "collectionURL": "https://collections.discovernewfields.org/art/artwork/54888",
-    "caption": "A pale quay wall curves away from the lower left beside an empty pinkish-orange walkway, with a blue-grey mooring post in the foreground. Several boats, one of them white, lie on the blue-green water. A tall white lighthouse stands above low houses on the far bank."
+    "caption": "A pale quay wall curves away from the lower left beside an empty pinkish-orange walkway, with a blue-grey mooring post in the foreground. Several boats, one of them white, lie on the blue-green water. A tall white lighthouse stands above low houses on the far bank.",
+    "movement": "Neo-Impressionism"
   },
   "wikidata-Q3793239": {
     "tags": [
