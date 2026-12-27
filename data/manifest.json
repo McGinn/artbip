@@ -22726,9 +22726,9 @@
       "artist" : "Georges de La Tour",
       "artistDeathYear" : 1652,
       "artistSort" : "Tour, Georges de La",
-      "caption" : "A seated woman bends over her joined hands beside a candle resting on an empty chair. Warm light falls across her exposed chest and legs, leaving her face and clothing partly in shadow.",
+      "caption" : "A barefoot woman in an open shirt sits with her head bowed, pressing her thumbs together above her bare belly. One breast and her legs are bare. Beside her a lit candle stands on an empty chair, casting a warm light.",
       "collection" : "Musée Lorrain",
-      "collectionURL" : "https://www.wikidata.org/wiki/Q11740522",
+      "collectionURL" : "https://musee-lorrain.nancy.fr/en/the-collections/major-works/major-work/la-femme-a-la-puce",
       "dateDisplay" : "1630s",
       "id" : "wikidata-Q11740522",
       "image" : {
@@ -22755,6 +22755,7 @@
       "tags" : [
         "everyday-life",
         "interior",
+        "nsfw",
         "nude"
       ],
       "title" : "Woman Catching Fleas",
@@ -25543,7 +25544,7 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "Christ holds bread at a white-covered table between two seated companions, while a young server leans forward with a platter. Pale light surrounds his head beneath a tall shadowed arch, setting the small gathering apart from the dark interior.",
+      "caption" : "Christ sits facing us behind a table with a white cloth, breaking bread, faint rays around his head. A man on the left, seen from behind, raises his hands to his face. A bearded man on the right looks towards Christ as a young servant leans in with a dish. A tall dark niche rises behind them.",
       "collection" : "Department of Paintings of the Louvre",
       "collectionURL" : "https://collections.louvre.fr/ark:/53355/cl010062023",
       "dateDisplay" : "1648",
@@ -38787,9 +38788,9 @@
       "artist" : "John Singleton Copley",
       "artistDeathYear" : 1815,
       "artistSort" : "Copley, John Singleton",
-      "caption" : "Henry Pelham looks to the left while holding a fine chain above a glass of water. A small squirrel sits on the polished table beside him, with its reflection visible below. His dark coat has a pink collar and white cuffs; broad red drapery hangs behind his head.",
+      "caption" : "Henry Pelham, shown in profile, looks to the left and holds a fine gold chain above a glass of water. The chain runs along the polished table to a small flying squirrel nibbling a nut. He wears a dark blue coat with a pink collar, a yellow waistcoat and white ruffled cuffs. Red drapery hangs behind him.",
       "collection" : "Museum of Fine Arts Boston",
-      "collectionURL" : "https://artsandculture.google.com/asset/a-boy-with-a-flying-squirrel-henry-pelham/0wEjGGuy92ad7w?hl=en",
+      "collectionURL" : "https://collections.mfa.org/objects/34280",
       "dateDisplay" : "1765",
       "id" : "wikidata-Q20772027",
       "image" : {
@@ -44240,7 +44241,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Red poppies spread across a green field beneath a blue sky crossed by broad pale strokes. Slender trees punctuate the far edge of the flowers, with a darker belt of vegetation beyond. Curved foreground strokes alternate with scattered dots of red.",
+      "caption" : "Red poppies cover a green field beneath a blue sky broken up by short pale strokes. Beyond the flowers, thin trees with reddish trunks and round, dark crowns rise above a band of bushes and low hills.",
       "collection" : "Kunstmuseum Den Haag (long-term loan, Cultural Heritage Agency of the Netherlands)",
       "collectionURL" : "https://www.kunstmuseum.nl/en/collection/poppy-field",
       "dateDisplay" : "June 1890",
@@ -44267,7 +44268,8 @@
         "sitelinks" : 5
       },
       "tags" : [
-        "portrait"
+        "flowers",
+        "landscape"
       ],
       "title" : "Poppy field",
       "wikidata" : "Q24046967",
@@ -45595,9 +45597,9 @@
       "artist" : "Gustav Klimt",
       "artistDeathYear" : 1918,
       "artistSort" : "Klimt, Gustav",
-      "caption" : "Eugenia Primavesi faces forward in a loose gown covered with red, violet and green floral shapes. Her hands hang beside the patterned fabric. A rounded green field of flowers frames her head against the yellow background, with a separate dark bird motif at upper right.",
+      "caption" : "A dark-haired woman with flushed cheeks stands facing us in a loose dress patterned in violet, red and blue-green. A green arch dotted with flowers rises behind her head and shoulders against a yellow ground. At upper right, a dark green panel holds part of an orange and blue bird.",
       "collection" : "Toyota Municipal Museum of Art",
-      "collectionURL" : "https://www.museum.toyota.aichi.jp/en/exhibition/gustav-klimt-vienna-japan-1900/",
+      "collectionURL" : "https://www.museum.toyota.aichi.jp/en/collection/author/?id=29656#33721",
       "dateDisplay" : "1913–1914",
       "id" : "wikidata-Q24860753",
       "image" : {
@@ -45632,7 +45634,7 @@
       "artist" : "Ernst Ludwig Kirchner",
       "artistDeathYear" : 1938,
       "artistSort" : "Kirchner, Ernst Ludwig",
-      "caption" : "Kirchner depicts himself in a blue military uniform with red shoulder tabs, a cigarette between his lips and his right wrist ending in a bloody stump. A nude figure stands behind him against a dark rectangle. The apparent amputation is imaginary: Kirchner did not lose his hand in the war.",
+      "caption" : "A thin-faced man in a dark blue uniform and cap, a cigarette in his mouth, raises an arm that ends in a handless stump, greenish with a raw red end. His other hand, large and bony, is lifted at the right. Behind him a nude figure with short dark hair turns its head to the left, against a dark rectangle.",
       "collection" : "Allen Memorial Art Museum",
       "collectionURL" : "https://allenartcollection.oberlin.edu/objects/3758/selfportrait-as-a-soldier",
       "dateDisplay" : "1915",
@@ -46024,7 +46026,7 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "A young man in white briefs stands with his hands on his hips and his gaze lowered. One foot steps forward across the blue-gray ground. Short patches of pink, green and blue shape both his body and the bare landscape behind him.",
+      "caption" : "A young man in white briefs stands with his hands on his hips and his eyes lowered. One bare foot is set in front of the other. Dark lines edge his body against a loosely brushed landscape with low hills and a cloudy sky.",
       "collection" : "Museum of Modern Art",
       "collectionURL" : "https://www.moma.org/collection/works/78296",
       "dateDisplay" : "c. 1885",
@@ -46051,9 +46053,7 @@
         "sitelinks" : 5
       },
       "tags" : [
-        "everyday-life",
-        "figure",
-        "nude"
+        "figure"
       ],
       "title" : "The Bather",
       "wikidata" : "Q2520343",
@@ -46537,7 +46537,7 @@
       "artist" : "Giovanni Battista Tiepolo",
       "artistDeathYear" : 1770,
       "artistSort" : "Tiepolo, Giovanni Battista",
-      "caption" : "Europa sits on a white bull kneeling beside the sea, surrounded by attendants in white, gold and blue. Above them, small winged figures gather near a dark eagle on a cloud. Rocky shadows frame the group at the left, while bright blue sky and open water stretch across the right.",
+      "caption" : "Europa, in a white dress, sits sideways on a crouching white bull on a rocky shore, while attendants see to her hair and her bare foot. Overhead, three winged children and a dark eagle gather at a small white cloud. At the right, two more women are near the sea.",
       "collection" : "Gallerie dell'Accademia",
       "collectionURL" : "https://www.gallerieaccademia.it/opera/ratto-di-europa-2/",
       "dateDisplay" : "early 1720s",
@@ -46565,8 +46565,8 @@
       },
       "tags" : [
         "animals",
-        "mythological",
-        "seascape"
+        "landscape",
+        "mythological"
       ],
       "title" : "The Rape of Europa",
       "wikidata" : "Q25442922",
@@ -50844,7 +50844,7 @@
       "artist" : "Franz Marc",
       "artistDeathYear" : 1916,
       "artistSort" : "Marc, Franz",
-      "caption" : "Two red-orange foxes overlap amid angular fields of green, blue, pink and gray, one narrow muzzle pointing downward and the other extending toward the right.",
+      "caption" : "Two red foxes overlap among angular planes of green, blue, pink and grey. One stands upright with its narrow head bowed, showing a white blaze, a black nose and whiskers. Below its muzzle the other's head points right, with one dark eye. A red tail with a dark tip hangs at the upper right.",
       "collection" : "Location undisclosed; formerly Kunstpalast, Düsseldorf",
       "collectionURL" : "https://www.duesseldorf.de/kulturamt/provenienzforschung-der-landeshauptstadt-duesseldorf/auskunfts-und-restitutionsgesuche/franz-marc-fuechse-1913",
       "dateDisplay" : "1913",
@@ -51825,9 +51825,9 @@
       "artist" : "Ernst Ludwig Kirchner",
       "artistDeathYear" : 1938,
       "artistSort" : "Kirchner, Ernst Ludwig",
-      "caption" : "Five elongated women in dark coats and sweeping feathered hats stand against yellow-green street light. Kirchner gives their faces sharp pale profiles and repeats the pointed shapes in their collars, hands and shoes.",
+      "caption" : "Five tall, narrow women in dark coats and large hats stand side by side against bright yellow-green. Their faces are pale, with red lips. The one at far left turns left while the others face right. Part of a green wheel shows at the left edge.",
       "collection" : "Museum Ludwig, Cologne",
-      "collectionURL" : "https://www.museenkoeln.de/portal/bild-der-woche.aspx?bdw=1997_33",
+      "collectionURL" : "https://museum-ludwig.kulturelles-erbe-koeln.de/documents/obj/05010387",
       "dateDisplay" : "1913",
       "id" : "wikidata-Q2972870",
       "image" : {
@@ -51853,7 +51853,6 @@
         "sitelinks" : 6
       },
       "tags" : [
-        "cityscape",
         "everyday-life",
         "figure"
       ],
@@ -52733,7 +52732,7 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "A woman rests her hand on her companion’s shoulder as they face the crescent moon; a massive leaning tree and rough foreground rocks frame the pale sky.",
+      "caption" : "Seen from behind, a woman in a dark headscarf and red skirt rests her hand on the shoulder of a man in a dark cape and hat. They face a thin crescent moon in a pale sky. To the right, a huge tree with exposed, mossy roots leans beside a large dark rock.",
       "collection" : "Alte Nationalgalerie, Berlin",
       "collectionURL" : "https://search.smb.museum/en/object/obj-964081?involved=David&objectType=Bild",
       "dateDisplay" : "c. 1824",
@@ -52762,7 +52761,8 @@
       },
       "tags" : [
         "figure",
-        "landscape"
+        "landscape",
+        "night"
       ],
       "title" : "Man and Woman Contemplating the Moon",
       "wikidata" : "Q3139782",
@@ -53440,7 +53440,7 @@
       "artist" : "Théodore Géricault",
       "artistDeathYear" : 1824,
       "artistSort" : "Géricault, Théodore",
-      "caption" : "A woman in a pale ruffled bonnet looks to the side, her face brightly lit against dark clothing and background; a red scarf opens below her chin.",
+      "caption" : "A woman in a ruffled white bonnet looks off to the left, her eyes rimmed with red. Loose grey ties hang over her red scarf, and a dark green wrap covers her shoulders against a dark brown background.",
       "collection" : "Musée des Beaux-Arts de Lyon",
       "collectionURL" : "https://www.mba-lyon.fr/fr/fiche-oeuvre/la-monomane-de-lenvie",
       "dateDisplay" : "c. 1819–22",
@@ -53985,7 +53985,7 @@
       "artist" : "Vincent van Gogh",
       "artistDeathYear" : 1890,
       "artistSort" : "Gogh, Vincent van",
-      "caption" : "Dark-outlined irises spread their pointed leaves across the foreground; beyond the yellow-green meadow, a row of trees partly conceals red roofs and pale towers beneath a textured blue-green sky.",
+      "caption" : "Dark-outlined irises with long green leaves fill a broad band across the foreground. Behind them, a yellow and green field flecked with white stretches to a row of trees. Red roofs and pale towers show between the trees, under a thickly brushed sky.",
       "collection" : "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",
       "collectionURL" : "https://www.vangoghmuseum.nl/en/collection/s0037V1962",
       "dateDisplay" : "May 1888",
@@ -55352,7 +55352,7 @@
       "artist" : "Paul Cézanne",
       "artistDeathYear" : 1906,
       "artistSort" : "Cézanne, Paul",
-      "caption" : "Eleven nude women stand, sit and recline among diagonal tree trunks, their bodies outlined in blue beneath a dense blue sky; a small dog and fruit occupy the foreground.",
+      "caption" : "Eleven nude women stand, sit and lie among leaning tree trunks, their bodies outlined in blue. White clouds rise in a deep blue sky behind them. On the ground in front are a small dark dog, a white cloth and five round fruits.",
       "collection" : "National Gallery",
       "collectionURL" : "https://www.nationalgallery.org.uk/paintings/paul-cezanne-bathers-les-grandes-baigneuses",
       "dateDisplay" : "c. 1894–1905",
@@ -55381,7 +55381,6 @@
       },
       "tags" : [
         "animals",
-        "everyday-life",
         "landscape",
         "nsfw",
         "nude"
@@ -57818,7 +57817,7 @@
       "artist" : "Wassily Kandinsky",
       "artistDeathYear" : 1944,
       "artistSort" : "Kandinsky, Wassily",
-      "caption" : "A large black disc overlaps a larger blue circle with a pale glowing edge, surrounded by smaller coloured circles that overlap or stand apart against an uneven dark ground.",
+      "caption" : "A large black disc sits inside a bigger blue circle with a pale, ragged glow around it. Smaller circles in many colours overlap it, cluster together or float alone on an uneven dark ground.",
       "collection" : "Solomon R. Guggenheim Museum, New York",
       "collectionURL" : "https://www.guggenheim.org/artwork/1992",
       "dateDisplay" : "January–February 1926",
@@ -60273,7 +60272,7 @@
       "artist" : "Rembrandt",
       "artistDeathYear" : 1669,
       "artistSort" : "Rembrandt",
-      "caption" : "A woman leans forward from white bedding and lifts a red curtain with one hand. Light picks out her face, bare shoulder and gold-trimmed headdress against the dark space behind her.",
+      "caption" : "A woman in bed leans on a white pillow and pushes back a red curtain with one hand, looking to the right. One shoulder and much of one breast are bare, and her other hand holds white cloth over the other breast. A gold-edged headdress covers the back of her hair.",
       "collection" : "National Galleries of Scotland",
       "collectionURL" : "https://www.nationalgalleries.org/art-and-artists/5353/woman-bed-1647",
       "dateDisplay" : "1647",
@@ -60301,6 +60300,7 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "figure",
         "interior"
       ],
       "title" : "A Woman in Bed",
@@ -60854,7 +60854,7 @@
       "artist" : "Edvard Munch",
       "artistDeathYear" : 1944,
       "artistSort" : "Munch, Edvard",
-      "caption" : "A couple embraces beside a pale curtain, their dark forms joined at the right of a blue-toned window overlooking the street.",
+      "caption" : "A man and a woman in dark clothes kiss at the right, beside a pale curtain that slants across a tall window. Outside is a blue street at night, with lit windows, a dark tree and a few small figures.",
       "collection" : "National Museum of Art, Architecture and Design",
       "collectionURL" : "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02812",
       "dateDisplay" : "1892",
@@ -60881,8 +60881,10 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "cityscape",
         "everyday-life",
-        "interior"
+        "interior",
+        "night"
       ],
       "title" : "Kiss by the Window",
       "wikidata" : "Q3793021",
@@ -60967,7 +60969,7 @@
       "artist" : "Jacob van Ruisdael",
       "artistDeathYear" : 1682,
       "artistSort" : "Ruisdael, Jacob van",
-      "caption" : "Bentheim’s towers rise above a steep wooded hill, with scattered houses below and bright clouds beside a darker bank of cloud.",
+      "caption" : "A castle with three towers stands on a steep, wooded hill, its walls catching the light. Houses show among the trees below, and a small windmill stands on a lower hill to the right. Rocks and rough grass fill the foreground, with a cut log beside a broken tree at the right. White and grey clouds fill much of the sky, darkest at upper right.",
       "collection" : "National Gallery of Ireland",
       "collectionURL" : "https://onlinecollection.nationalgallery.ie/objects/8703/the-castle-of-bentheim",
       "dateDisplay" : "1653",
@@ -60994,6 +60996,7 @@
         "sitelinks" : 7
       },
       "tags" : [
+        "architecture",
         "landscape"
       ],
       "title" : "The Castle of Bentheim",
@@ -61081,7 +61084,7 @@
       "artist" : "Edgar Degas",
       "artistDeathYear" : 1917,
       "artistSort" : "Degas, Edgar",
-      "caption" : "Dancers practise and wait in the Opéra’s dance foyer, with a raised leg at the barre, a music stand and an empty chair on the broad floor.",
+      "caption" : "Ballet dancers in pale, full skirts practise and wait in a high room with a red barre along the wall. At the right, a man in a pale suit raises one hand beside a seated man and a music stand. In front, an empty chair holds a red fan and a white cloth.",
       "collection" : "Musée d'Orsay",
       "collectionURL" : "https://www.musee-orsay.fr/en/artworks/le-foyer-de-la-danse-lopera-de-la-rue-le-peletier-1152",
       "dateDisplay" : "1872",
@@ -61108,6 +61111,7 @@
         "sitelinks" : 6
       },
       "tags" : [
+        "dance",
         "everyday-life",
         "interior"
       ],
@@ -61812,9 +61816,9 @@
       "artist" : "Caspar David Friedrich",
       "artistDeathYear" : 1840,
       "artistSort" : "Friedrich, Caspar David",
-      "caption" : "Branching channels reflect the evening sky between dark banks, while rows of trees and a small sailboat lie beneath the wide yellow-blue horizon.",
+      "caption" : "Pools and channels wind between dark mudbanks on a river plain at evening. Right of centre, a small barge with a tall pale sail lies on the water. Dark, rounded trees stand in rows across the meadow, with low hills at the right, under a wide sky of yellow and blue.",
       "collection" : "Staatliche Kunstsammlungen Dresden",
-      "collectionURL" : "https://guide.skd.museum/de/Tour/Object?guideId=2328&objectId=144891",
+      "collectionURL" : "https://skd-online-collection.skd.museum/Details/Index/855071",
       "dateDisplay" : "1832",
       "id" : "wikidata-Q3822640",
       "image" : {
