@@ -12184,7 +12184,8 @@
     ],
     "collection": "Location undisclosed; formerly Kunstpalast, Düsseldorf",
     "collectionURL": "https://www.duesseldorf.de/kulturamt/provenienzforschung-der-landeshauptstadt-duesseldorf/auskunfts-und-restitutionsgesuche/franz-marc-fuechse-1913",
-    "caption": "Two red foxes overlap among angular planes of green, blue, pink and grey. One stands upright with its narrow head bowed, showing a white blaze, a black nose and whiskers. Below its muzzle the other's head points right, with one dark eye. A red tail with a dark tip hangs at the upper right."
+    "caption": "Two red foxes overlap among angular planes of green, blue, pink and grey. One stands upright with its narrow head bowed, showing a white blaze, a black nose and whiskers. Below its muzzle the other's head points right, with one dark eye. A red tail with a dark tip hangs at the upper right.",
+    "movement": "Expressionism"
   },
   "wikidata-Q2884896": {
     "tags": [
@@ -13132,7 +13133,20 @@
     "year": 1888,
     "collection": "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",
     "collectionURL": "https://www.vangoghmuseum.nl/en/collection/s0037V1962",
-    "caption": "Dark-outlined irises with long green leaves fill a broad band across the foreground. Behind them, a yellow and green field flecked with white stretches to a row of trees. Red roofs and pale towers show between the trees, under a thickly brushed sky."
+    "caption": "Dark-outlined irises with long green leaves fill a broad band across the foreground. Behind them, a yellow and green field flecked with white stretches to a row of trees. Red roofs and pale towers show between the trees, under a thickly brushed sky.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "8424d96126228800e6e0f8ca24a18845a62c4982f50feee8ba8b2f9d05e6c403",
+      "sourceMaxHeight": 3350,
+      "sourceMaxWidth": 4000,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Veld%20met%20irissen%20bij%20Arles%20-%20s0037V1962%20-%20Van%20Gogh%20Museum.jpg?width=3840",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Veld%20met%20irissen%20bij%20Arles%20-%20s0037V1962%20-%20Van%20Gogh%20Museum.jpg?width={w}"
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q3220982",
+      "status": "PD"
+    }
   },
   "wikidata-Q3221348": {
     "tags": [

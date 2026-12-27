@@ -50862,6 +50862,7 @@
         "sourceURL" : "https://www.wikidata.org/wiki/Q28839414",
         "status" : "PD"
       },
+      "movement" : "Expressionism",
       "significance" : {
         "canonLists" : [
 
@@ -53992,11 +53993,11 @@
       "id" : "wikidata-Q3220982",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "78ff7df77847a199eedc359938e17c126314c209734b6dd4ea82730fd3563dc2",
-        "sourceMaxHeight" : 4000,
-        "sourceMaxWidth" : 4758,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Veld%20met%20bloemen%20bij%20Arles%20-%20Google%20Art%20Project.jpg?width=3840",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Veld%20met%20bloemen%20bij%20Arles%20-%20Google%20Art%20Project.jpg?width={w}"
+        "sha256" : "8424d96126228800e6e0f8ca24a18845a62c4982f50feee8ba8b2f9d05e6c403",
+        "sourceMaxHeight" : 3350,
+        "sourceMaxWidth" : 4000,
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Veld%20met%20irissen%20bij%20Arles%20-%20s0037V1962%20-%20Van%20Gogh%20Museum.jpg?width=3840",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Veld%20met%20irissen%20bij%20Arles%20-%20s0037V1962%20-%20Van%20Gogh%20Museum.jpg?width={w}"
       },
       "license" : {
         "evidence" : "commons:PD-Art+PD-old-X-expired+PD-old-auto-expired",
