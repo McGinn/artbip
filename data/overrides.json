@@ -558,9 +558,13 @@
   },
   "cleveland-110180": {
     "tags": [
-      "allegorical"
+      "allegorical",
+      "animals",
+      "landscape",
+      "supernatural"
     ],
-    "caption": "A skeleton, standing for Death, rides a pale horse at full gallop to the left around the fenced curve of an empty racecourse, raising a long curved scythe. A snake rears its head in the dark foreground at lower left, and a bare, dead tree stands by the rail at right. Heavy dark clouds hang over low hills beyond."
+    "caption": "A skeleton holding up a long, curved scythe rides a pale horse to the left along a fenced, empty racetrack. The horse's legs are stretched out in front and behind. A snake raises its head in the dark foreground at lower left, and a bare tree trunk stands beyond the rail at right. Low hills lie under a sky of pale and dark clouds.",
+    "collectionURL": "https://www.clevelandart.org/art/1928.8"
   },
   "cleveland-117808": {
     "tags": [
@@ -11555,7 +11559,7 @@
     ],
     "dateDisplay": "c. 1656",
     "collectionURL": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-philip-iv-of-spain",
-    "caption": "Philip IV’s pale face and upturned moustache emerge above a broad collar, with a fine gold chain catching light against his black clothing.",
+    "caption": "Head and shoulders of a pale man with long light-brown hair and an upturned moustache, set against a dark background. His eyes are puffy and his cheeks heavy. He wears black, with a stiff, plain pale collar. Gold glints on a row of buttons, on both sleeves and on a long chain with a pendant at the bottom edge.",
     "movement": "Spanish Baroque painting"
   },
   "wikidata-Q2680589": {
@@ -12432,7 +12436,7 @@
     "title": "Boulevard des Capucines, Paris",
     "collection": "Pushkin State Museum of Fine Arts, Moscow",
     "collectionURL": "https://artmaecenas.pushkinmuseum.art/data/authors/m/monet_claude/boulevar_des_capucines.php",
-    "caption": "From a high window, Monet looks across a crowded Paris boulevard, with bare branches against sunlit façades and two cropped men watching from a balcony at the right.",
+    "caption": "A wide view down onto a crowded Paris boulevard. Cabs and bare trees stand before tall sunlit buildings on the left. On the right, a dense crowd of small dark figures fills the shaded pavement. Two men in top hats look on from high up, cut off by the picture's right edge.",
     "movement": "Impressionism"
   },
   "wikidata-Q2943415": {
@@ -13214,14 +13218,15 @@
   "wikidata-Q3223929": {
     "tags": [
       "everyday-life",
-      "flowers"
+      "flowers",
+      "work"
     ],
     "title": "Laundry (Le Linge)",
     "dateDisplay": "1875",
     "year": 1875,
     "collection": "Barnes Foundation, Philadelphia",
     "collectionURL": "https://collection.barnesfoundation.org/objects/4722/Laundry-%28Le-Linge%29/information",
-    "caption": "A woman squeezes wet cloth above a wooden pail while a child holds its handle; hanging white laundry, dense flowers and her blue dress fill the garden scene."
+    "caption": "A woman in a blue dress and pale hat wrings out wet cloth over a wooden tub on a chair. A small child in a red-trimmed straw hat holds the tub's handle and looks on. White laundry hangs on lines behind them among dense leaves. Red, pink and white flowers grow in front, and a large yellow sunflower is in the upper right corner."
   },
   "wikidata-Q3224308": {
     "tags": [
@@ -13974,7 +13979,7 @@
     "dateDisplay": "1909",
     "year": 1909,
     "collectionURL": "https://www.clevelandart.org/art/1922.1133",
-    "caption": "Two boxers lean into a close struggle above the ring ropes, their brightly painted bodies surrounded by spectators emerging from a dark room.",
+    "caption": "Two bare-chested boxers strain against each other in a roped ring, their heads pressed together. Behind them a referee in a pale shirt leans in, one arm stretched out to the right. Spectators crowd round the ring floor, a few faces brightly lit and the nearest heads mostly dark.",
     "movement": "Ashcan School"
   },
   "wikidata-Q3428040": {
@@ -14342,7 +14347,7 @@
     "year": 1909,
     "collection": "Lenbachhaus, Munich",
     "collectionURL": "https://www.lenbachhaus.de/digital/sammlung-online/detail/improvisation-6-afrikanisches-30018823",
-    "caption": "Two simplified figures in long garments stand amid broad areas of white, blue, yellow, green and red, their heads and clothing bounded by dark contours."
+    "caption": "Two faceless figures in long robes stand at the front, outlined in dark paint. The one on the left, in white, has a large white wall behind; the one on the right wears blue and yellow. Loose shapes in red, orange, pink, green and blue fill the space around them."
   },
   "wikidata-Q3607539": {
     "tags": [
@@ -15362,7 +15367,7 @@
     "year": 1872,
     "artistDeathYear": 1926,
     "collectionURL": "https://www.musee-orsay.fr/en/artworks/le-bassin-dargenteuil-1092",
-    "caption": "Clouds fill the sky above Argenteuil’s riverbank, where walkers, small boats and white sails gather beside the tree-lined promenade.",
+    "caption": "A tree-lined path striped with shadows runs beside a river under a wide, cloudy sky. People stroll, sit on the grass and gather by small boats. White sails and a smoking steamboat pass in front of a long arched bridge.",
     "movement": "Impressionism"
   },
   "wikidata-Q3793021": {
@@ -15390,14 +15395,15 @@
   },
   "wikidata-Q3793239": {
     "tags": [
-      "landscape"
+      "landscape",
+      "seascape"
     ],
     "title": "The Channel of Gravelines, in the Direction of the Sea",
     "dateDisplay": "summer 1890",
     "year": 1890,
     "artistDeathYear": 1891,
     "collectionURL": "https://www.krollermuller.nl/en/collection/georges-seurat-the-channel-of-gravelines-in-the-direction-of-the-sea-km-100-736",
-    "caption": "A pale sail and dark fishing boats occupy the broad blue-green basin, with a white lighthouse rising on the far-right bank."
+    "caption": "A wide blue-green harbour basin under a hazy, pale sky. A boat with a tall pink sail floats left of centre, and dark boats with bare, leaning masts lie at the right. Behind them a white lighthouse rises over low houses with red and dark roofs. A grassy bank slopes across the lower right corner. Small dots of colour cover the whole surface."
   },
   "wikidata-Q3793357": {
     "tags": [
@@ -15475,7 +15481,7 @@
     "dateDisplay": "1903",
     "artistDeathYear": 1926,
     "collectionURL": "https://hermitagemuseum.org/digital-collection/28490",
-    "caption": "A blue-violet bridge stretches across the misty Thames, with small dark boats below and distant buildings barely emerging through the haze.",
+    "caption": "A broad arched bridge crosses a misty river, its arches growing fainter towards the right. Two tall chimneys rise behind it, smoke drifting left from one of them. Two boats carry figures on the water below.",
     "movement": "Impressionism"
   },
   "wikidata-Q3796150": {
