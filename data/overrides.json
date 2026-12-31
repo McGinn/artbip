@@ -11212,7 +11212,26 @@
     "dateDisplay": "October 1889",
     "collection": "Norton Simon Museum, Pasadena",
     "collectionURL": "https://www.nortonsimon.org/art/detail/M.1976.09.P",
-    "caption": "A mulberry tree with thick, curling yellow leaves spreads across a blue sky. Its dark trunk rises from pale, stony ground beside a grey block, and a long shadow falls to the lower right. Behind the tree are dark green bushes, and a smaller yellow-leaved tree rising from an orange bush."
+    "caption": "A mulberry tree with thick, curling yellow leaves spreads across a blue sky. Its dark trunk rises from pale, stony ground beside a grey block, and a long shadow falls to the lower right. Behind the tree are dark green bushes, and a smaller yellow-leaved tree rising from an orange bush.",
+    "image": {
+      "format": "jpeg",
+      "sha256": "c11edb148d8ef0153a5956926954068fd4abecdfc0ed7dd9b8059160afbe90bd",
+      "sourceMaxHeight": 1631,
+      "sourceMaxWidth": 1962,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Moerbeiboom.jpg?width=1962",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Moerbeiboom.jpg?width={w}",
+      "trim": [
+        0.0015,
+        0.0025,
+        0,
+        0.0025
+      ]
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-100-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q26221175",
+      "status": "PD"
+    }
   },
   "wikidata-Q26221185": {
     "tags": [
@@ -12437,7 +12456,26 @@
     "collection": "Pushkin State Museum of Fine Arts, Moscow",
     "collectionURL": "https://artmaecenas.pushkinmuseum.art/data/authors/m/monet_claude/boulevar_des_capucines.php",
     "caption": "A wide view down onto a crowded Paris boulevard. Cabs and bare trees stand before tall sunlit buildings on the left. On the right, a dense crowd of small dark figures fills the shaded pavement. Two men in top hats look on from high up, cut off by the picture's right edge.",
-    "movement": "Impressionism"
+    "movement": "Impressionism",
+    "image": {
+      "format": "jpeg",
+      "sha256": "ae8abab16cc507312d78ed4d912ef0eea567324ad8fa642781249da12382d6ea",
+      "sourceMaxHeight": 2048,
+      "sourceMaxWidth": 2692,
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cluade%20Monet%20-%20Boulevard%20des%20Capucines%20%28Puschkin%20Museum%29.jpg?width=2692",
+      "urlTemplate": "https://commons.wikimedia.org/wiki/Special:FilePath/Cluade%20Monet%20-%20Boulevard%20des%20Capucines%20%28Puschkin%20Museum%29.jpg?width={w}",
+      "trim": [
+        0.0055,
+        0.0125,
+        0.005,
+        0.012
+      ]
+    },
+    "license": {
+      "evidence": "commons:PD-Art+PD-old-auto-expired+PD-old-95-expired",
+      "sourceURL": "https://www.wikidata.org/wiki/Q2939683",
+      "status": "PD"
+    }
   },
   "wikidata-Q2943415": {
     "tags": [

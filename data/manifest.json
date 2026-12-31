@@ -47540,14 +47540,20 @@
       "id" : "wikidata-Q26221175",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "58402ee9e4b5e640a6688bfb135ce85412d5cf01b5311262fa4a715dd092f4f7",
-        "sourceMaxHeight" : 1648,
-        "sourceMaxWidth" : 2000,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Maulbeerbaum.jpeg?width=2000",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Maulbeerbaum.jpeg?width={w}"
+        "sha256" : "c11edb148d8ef0153a5956926954068fd4abecdfc0ed7dd9b8059160afbe90bd",
+        "sourceMaxHeight" : 1631,
+        "sourceMaxWidth" : 1962,
+        "trim" : [
+          0.0015,
+          0.0025,
+          0,
+          0.0025
+        ],
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Moerbeiboom.jpg?width=1962",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Moerbeiboom.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art+PD-old-100-1923+PD-old-100-expired+PD-old-X-expired",
+        "evidence" : "commons:PD-Art+PD-old-100-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q26221175",
         "status" : "PD"
       },
@@ -51641,14 +51647,20 @@
       "id" : "wikidata-Q2939683",
       "image" : {
         "format" : "jpeg",
-        "sha256" : "70498989d7c915b3cffdad8df9cda8b08f5c31515ded8db11a4e0afeb4d182d3",
-        "sourceMaxHeight" : 1889,
-        "sourceMaxWidth" : 2536,
-        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20009.jpg?width=2536",
-        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20009.jpg?width={w}"
+        "sha256" : "ae8abab16cc507312d78ed4d912ef0eea567324ad8fa642781249da12382d6ea",
+        "sourceMaxHeight" : 2048,
+        "sourceMaxWidth" : 2692,
+        "trim" : [
+          0.0055,
+          0.0125,
+          0.005,
+          0.012
+        ],
+        "url" : "https://commons.wikimedia.org/wiki/Special:FilePath/Cluade%20Monet%20-%20Boulevard%20des%20Capucines%20%28Puschkin%20Museum%29.jpg?width=2692",
+        "urlTemplate" : "https://commons.wikimedia.org/wiki/Special:FilePath/Cluade%20Monet%20-%20Boulevard%20des%20Capucines%20%28Puschkin%20Museum%29.jpg?width={w}"
       },
       "license" : {
-        "evidence" : "commons:PD-Art-YorckProject+PD-old-70",
+        "evidence" : "commons:PD-Art+PD-old-auto-expired+PD-old-95-expired",
         "sourceURL" : "https://www.wikidata.org/wiki/Q2939683",
         "status" : "PD"
       },
